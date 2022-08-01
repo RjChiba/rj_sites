@@ -1,0 +1,129 @@
+@charset "UTF-8";
+
+html {
+	font-size: 16px;
+	font-family: "Times New Roman";
+	color: black;
+}
+
+body {
+	background: url("./img/blarimg.png");
+}
+
+h1,h2,h3,h4 {
+	font-weight: normal;
+	margin-bottom: 0rem;
+}
+
+h1 {
+	text-align: center;
+	margin: 1rem;
+}
+
+
+a { 
+	text-decoration: underline; 
+	color: black;
+}
+
+a:hover { text-decoration: underline; }
+
+p.description {
+	margin-top: 0rem;
+	color: gray;
+	font-size: 0.8rem;
+}
+
+/* header */
+header {
+	height: 4rem;
+	display: inline-flex;
+	flex-direction: column;
+	justify-content: center;
+	padding-left: 2rem;
+}
+
+header ul {
+	display: flex;
+}
+
+header li {
+	list-style: none;
+}
+
+header li::before {
+	content: '>';
+	margin: 0 1rem 0 1rem;
+}
+
+
+
+footer p {
+	font-size: 0.8rem;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.mainView {
+	margin: 0 10rem 0 10rem;
+	padding: 1rem;
+	min-height: 90vh;
+	background-color: white;
+	box-shadow: 0 10px 25px 0 rgba(0, 0, 0, .5);
+	z-index: 0;
+}
+
+.mainBox {
+	width: 80%;
+	margin: 0 auto;
+}
+
+.topList li {
+	margin: 1rem 0 1rem 0;
+	font-size: 1.5rem;
+}
+
+
+table.history {
+	width: 100%;
+}
+
+.td1 {
+	width: 25%;
+	padding-right: 1rem;
+	text-align: right;
+}
+
+.td2 {
+	width: 75%;
+}
+
+tr.sub *{
+	font-size: 0.8rem;
+	color: gray;
+}
+
+a.article {}
+
+.article_description {
+	font-size: 0.8rem;
+	padding: 0 5rem 0 5rem;
+}
+
+
+/* article */
+.h1description {
+	max-width: 80%;
+	margin: 0 auto;
+	text-align: center;
+	font-size: 0.8rem;
+}
+
+.container {
+	padding: 1rem 10rem 1rem 10rem;
+}
+
+iframe {
+	width: 100%;
+	padding: 0 1rem 0 1rem;
+}
