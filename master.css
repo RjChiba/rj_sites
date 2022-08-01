@@ -6,6 +6,13 @@ html {
 	color: black;
 }
 
+@media (max-width:1000px){
+	html {
+		font-size: 10px;
+	}
+}
+
+
 body {
 	background: url("./img/blarimg.png");
 }
@@ -57,6 +64,15 @@ header li::before {
 }
 
 
+@media (max-width: 1300px){
+	header {
+		height: 3rem;
+		padding-left: 1rem;
+	}
+	header {
+		font-size: 0.8rem;
+	}
+}
 
 footer p {
 	font-size: 0.8rem;
@@ -77,6 +93,17 @@ footer p {
 	width: 80%;
 	margin: 0 auto;
 }
+
+@media (max-width: 1300px){
+		.mainView {
+			margin: 0 1rem 0 1rem;
+		}
+
+		.mainBox {
+			width: 90%;
+		}
+	}
+
 
 .topList li {
 	margin: 1rem 0 1rem 0;
@@ -121,6 +148,12 @@ a.article {}
 
 .container {
 	padding: 1rem 10rem 1rem 10rem;
+}
+
+@media (max-width: 1300px){
+	.container {
+		padding: 1rem 1rem 1rem 1rem;
+	}
 }
 
 iframe {
