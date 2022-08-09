@@ -1,20 +1,20 @@
 @charset "UTF-8";
 
 html {
-	font-size: 14px;
+	font-size: 16px;
 	font-family: "Times New Roman";
 	color: black;
 }
 
 @media (max-width:1000px){
 	html {
-		font-size: 8px;
+		font-size: 10px;
 	}
 }
 
 
 body {
-	background: #80989b;
+	background: url("./img/blarimg.png");
 }
 
 h1,h2,h3,h4 {
@@ -37,7 +37,7 @@ a:hover { text-decoration: underline; }
 
 p.description {
 	margin-top: 0rem;
-	color: #80989b;
+	color: gray;
 	font-size: 0.8rem;
 }
 
@@ -81,7 +81,7 @@ footer p {
 }
 
 .mainView {
-	margin: 0 5rem 0 5rem;
+	margin: 0 10rem 0 10rem;
 	padding: 1rem;
 	min-height: 90vh;
 	background-color: white;
@@ -100,7 +100,7 @@ footer p {
 		}
 
 		.mainBox {
-			width: 95%;
+			width: 90%;
 		}
 	}
 
@@ -108,12 +108,6 @@ footer p {
 .topList li {
 	margin: 1rem 0 1rem 0;
 	font-size: 1.5rem;
-}
-
-@media (max-width: 1000px){
-	ol {
-		padding-inline-start: 20px;
-	}
 }
 
 
@@ -133,14 +127,14 @@ table.history {
 
 tr.sub *{
 	font-size: 0.8rem;
-	color: #80989b;
+	color: gray;
 }
 
+a.article {}
 
 .article_description {
 	font-size: 0.8rem;
 	padding: 0 5rem 0 5rem;
-	color: #80989b;
 }
 
 
@@ -167,11 +161,3 @@ iframe {
 	padding: 0 1rem 0 1rem;
 }
 
-.document {
-	font-size: 0.8rem;
-	padding-top: 1rem;
-}
-
-.document p {
-	line-height: 1.5rem;
-}
