@@ -14,7 +14,7 @@ html {
 
 
 body {
-	background: url("./img/blarimg.png");
+	background: #80989b;
 }
 
 h1,h2,h3,h4 {
@@ -81,7 +81,7 @@ footer p {
 }
 
 .mainView {
-	margin: 0 10rem 0 10rem;
+	margin: 0 5rem 0 5rem;
 	padding: 1rem;
 	min-height: 90vh;
 	background-color: white;
@@ -89,20 +89,16 @@ footer p {
 	z-index: 0;
 }
 
-.mainBox {
-	width: 80%;
-	margin: 0 auto;
+@media (max-width: 1000px){
+	.mainView {
+		margin: 0 1rem 0 1rem;
+	}
 }
 
-@media (max-width: 1000px){
-		.mainView {
-			margin: 0 1rem 0 1rem;
-		}
-
-		.mainBox {
-			width: 90%;
-		}
-	}
+.mainBox {
+	width: 90%;
+	margin: 0 auto;
+}
 
 
 .topList li {
