@@ -64,7 +64,7 @@ header li::before {
 }
 
 
-@media (max-width: 1000px){
+@media (max-width: 1300px){
 	header {
 		height: 3rem;
 		padding-left: 1rem;
@@ -94,7 +94,7 @@ footer p {
 	margin: 0 auto;
 }
 
-@media (max-width: 1000px){
+@media (max-width: 1300px){
 		.mainView {
 			margin: 0 1rem 0 1rem;
 		}
@@ -150,7 +150,7 @@ a.article {}
 	padding: 1rem 10rem 1rem 10rem;
 }
 
-@media (max-width: 1000px){
+@media (max-width: 1300px){
 	.container {
 		padding: 1rem 1rem 1rem 1rem;
 	}
