@@ -64,7 +64,7 @@ header li::before {
 }
 
 
-@media (max-width: 1000px){
+@media (max-width: 1300px){
 	header {
 		height: 3rem;
 		padding-left: 1rem;
@@ -99,7 +99,6 @@ footer p {
 	width: 90%;
 	margin: 0 auto;
 }
-
 
 .topList li {
 	margin: 1rem 0 1rem 0;
@@ -146,7 +145,7 @@ a.article {}
 	padding: 1rem 10rem 1rem 10rem;
 }
 
-@media (max-width: 1000px){
+@media (max-width: 1300px){
 	.container {
 		padding: 1rem 1rem 1rem 1rem;
 	}
