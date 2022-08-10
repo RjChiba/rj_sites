@@ -44,14 +44,14 @@ p.description {
 /* header */
 header {
 	height: 4rem;
+	padding-left: 1rem;
 	display: inline-flex;
 	flex-direction: column;
 	justify-content: center;
-	padding-left: 2rem;
 }
 
 header ul {
-	display: flex;
+	display: inline-flex;
 }
 
 header li {
@@ -74,6 +74,10 @@ header li::before {
 	}
 }
 
+footer {
+	padding: 1rem;
+}
+
 footer p {
 	font-size: 0.8rem;
 	margin: 0 auto;
@@ -82,23 +86,21 @@ footer p {
 
 .mainView {
 	margin: 0 5rem 0 5rem;
-	padding: 1rem;
 	min-height: 90vh;
 	background-color: white;
 	box-shadow: 0 10px 25px 0 rgba(0, 0, 0, .5);
 	z-index: 0;
 }
 
-.mainBox {
-	width: 90%;
-	margin: 0 auto;
-}
-
-
 @media (max-width: 1000px){
 	.mainView {
 		margin: 0 1rem 0 1rem;
 	}
+}
+
+.mainBox {
+	width: 90%;
+	margin: 0 auto;
 }
 
 .topList li {
