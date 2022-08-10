@@ -35,10 +35,15 @@ a {
 
 a:hover { text-decoration: underline; }
 
+p {	margin: 0; }
+
 p.description {
-	margin-top: 0rem;
 	color: gray;
 	font-size: 0.8rem;
+}
+
+li + p.description {
+	margin: .5rem 0 .5rem 0;
 }
 
 /* header */
@@ -133,7 +138,7 @@ a.article {}
 
 .article_description {
 	font-size: 0.8rem;
-	padding: 0 5rem 0 5rem;
+	padding: 1rem 5rem 0 5rem;
 }
 
 
@@ -158,5 +163,26 @@ a.article {}
 iframe {
 	width: 100%;
 	padding: 0 1rem 0 1rem;
+}
+
+/* document */
+.document p {
+	font-size: 0.8rem;
+}
+
+p.question, p.answer {
+	font-size: 1rem;
+}
+
+p.answer + p.description {
+	margin: .5rem 3rem 0 3rem;
+}
+
+p.question:before {
+	content: 'Q.　';
+}
+
+p.answer:before {
+	content: 'A.　';
 }
 
