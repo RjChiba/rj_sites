@@ -89,6 +89,12 @@ footer p {
 	z-index: 0;
 }
 
+.mainBox {
+	width: 90%;
+	margin: 0 auto;
+}
+
+
 @media (max-width: 1000px){
 	.mainView {
 		margin: 0 1rem 0 1rem;
