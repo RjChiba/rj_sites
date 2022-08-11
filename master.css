@@ -110,8 +110,14 @@ footer p {
 
 
 .topList li {
-	margin: 1rem 0 1rem 0;
+	margin: 2rem 0 1rem 0;
 	font-size: 1.5rem;
+}
+
+.eng_caption {
+	font-size: 0.8rem;
+	letter-spacing: 0.2rem;
+	padding-left: 0.5rem;
 }
 
 
