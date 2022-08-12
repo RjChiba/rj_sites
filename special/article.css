@@ -65,7 +65,7 @@ h1,h2,h3 {
 }
 
 .quote {
-	margin: 0 10% !important;
+	margin: 1rem 10% !important;
 }
 
 .quote:before {
