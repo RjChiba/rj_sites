@@ -142,7 +142,7 @@ img {
 }
 
 .index {
-	display: inline-flex;
+	display: flex;
 	flex-direction: column;
 	justify-content: start;
 	align-content: space-around;
@@ -167,4 +167,24 @@ img {
 .index_title {
 	font-size: 1.2rem;
 	padding-left: 1rem !important;
+}
+
+/* SNS Share */
+.share {
+	width: 100%;
+	margin: 1rem 0;
+	display: inline-flex;
+	flex-direction: row;
+	justify-content: center;
+	align-content: center;
+}
+
+.share p{
+	color: white;
+	width: 5rem;
+	margin: 0 3rem;
+	padding: 0.5rem;
+	text-align: center;
+	border: 1px solid white;
+	border-radius: 0 1rem 1rem 0;
 }
