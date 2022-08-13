@@ -8,7 +8,7 @@ html {
 
 @media (max-width:1000px){
 	html {
-		font-size: 10px;
+		font-size: 14px;
 	}
 }
 
@@ -29,7 +29,8 @@ h1 {
 
 
 a { 
-	text-decoration: underline; 
+	text-decoration: underline;
+	text-underline-offset:0.2rem;
 	color: black;
 }
 
@@ -49,10 +50,11 @@ li + p.description {
 /* header */
 header {
 	height: 4rem;
-	padding-left: 1rem;
+	width: 100%;
 	display: inline-flex;
 	flex-direction: column;
 	justify-content: center;
+	border-bottom: .5px solid black;
 }
 
 header ul {
@@ -82,6 +84,7 @@ header li::before {
 
 footer {
 	padding: 1rem;
+	background-color: white;
 }
 
 footer p {
@@ -109,9 +112,23 @@ footer p {
 	margin: 0 auto;
 }
 
-.topList li {
-	margin: 2rem 0 1rem 0;
-	font-size: 1.5rem;
+.mainList {
+	padding: 1rem 8rem;
+	min-height: 10rem;
+}
+
+.mainList h2 {
+	margin: 0;
+	padding-bottom: 1rem;
+}
+
+.mainList h3 {
+	padding-left: 2rem;
+}
+
+.blue {
+	background-color: #324B4E;
+	position: relative;
 }
 
 .eng_caption {
