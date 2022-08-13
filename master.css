@@ -117,6 +117,10 @@ footer p {
 	min-height: 10rem;
 }
 
+@media (max-width:1000px){
+	.mainList { padding: 1rem 1rem; }
+}
+
 .mainList h2 {
 	margin: 0;
 	padding-bottom: 1rem;
