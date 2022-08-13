@@ -38,6 +38,10 @@ h1,h2,h3 {
 	font-weight: normal;
 }
 
+a {
+	color: #cca28f;
+}
+
 .mainHead {
 	display: inline-flex;
 	flex-direction: column;
@@ -76,7 +80,7 @@ h1,h2,h3 {
 
 @media (max-width: 1000px){
 	.r_container p {
-		padding: 0 ;
+		padding: 0 1rem ;
 	}
 }
 
@@ -103,13 +107,13 @@ h1,h2,h3 {
 img {
 	object-fit: cover;
 	margin: 0 auto;
-	height: 70vh;
+	max-height: 70vh;
 }
 
 @media (max-width:1000px){
 	img {
 		padding: 0 10%;
-		height: 50vh;
+		max-height: 50vh;
 		width: 80%;
 	}	
 }
