@@ -140,3 +140,31 @@ img {
 		max-width: 80%;
 	}	
 }
+
+.index {
+	display: inline-flex;
+	flex-direction: column;
+	justify-content: start;
+	align-content: space-around;
+	padding: 0 1rem 1rem 5rem;
+}
+
+.index h2 {
+	color: #ffcbb3;
+}
+
+
+@media (max-width: 1000px){
+	.index {
+		padding: 0 1rem 1rem 1rem;
+	}
+}
+
+.index p {
+	padding-left: 2rem;
+}
+
+.index_title {
+	font-size: 1.2rem;
+	padding-left: 1rem !important;
+}
