@@ -31,7 +31,7 @@ footer p{
 	text-align: center;
 	font-size: 0.8rem;
 	margin: 0;
-	color: #332823;
+	color: white;
 }
 
 h1,h2,h3 {
@@ -187,4 +187,82 @@ img {
 	text-align: center;
 	border: 1px solid white;
 	border-radius: 0 1rem 1rem 0;
+}
+
+
+/* SNS Share */
+.SS {
+  height: 15vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Twitter */
+.SS .btn {
+	display: flex;
+	padding: 1rem 2rem;
+	margin-right: 1rem;
+	min-width: 110px;
+	text-decoration: none;
+	color: #1DA1F2;
+	border: 1px solid white;
+}
+
+.btn i {
+  color: #1DA1F2;
+  font-size: 1.5rem;
+  padding-right: 1rem;
+}
+
+.btn span {
+	font-family: "Roboto", sans-serif;
+	align-self: center;
+	transform: translateX(0px);
+	opacity: 1;
+}
+
+.fa-twitter:before{
+	content: "";
+	display: inline-block;
+	width: 1.5rem;
+	height: 1.5rem;
+	background-image: url("https://cdn.usbrandcolors.com/images/logos/twitter-logo.svg");
+	background-size: contain;
+} 
+
+/* Facebook */
+ .SS .btn-f {
+ 	display: flex;
+  padding: 1rem 2rem;
+  min-width: 110px;
+  text-decoration: none;
+  color: #4267B2;
+  border: 1px solid white;
+ }
+
+.btn-f i {
+  color: #4267B2;
+  font-size: 1.5rem;
+  padding-right: 1rem;
+}
+
+.btn-f span {
+font-family: "Roboto", sans-serif;
+align-self: center;
+transform: translateX(0px);
+opacity: 1;
+}
+
+.fab {
+	font-family: "Font Awesome 5 Brands";
+}
+
+.fa-facebook:before{
+	content: "";
+	display: inline-block;
+	width: 1.5rem;
+	height: 1.5rem;
+	background-image: url("https://cdn.usbrandcolors.com/images/logos/facebook-logo.svg");
+	background-size: contain;
 }
