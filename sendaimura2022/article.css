@@ -191,36 +191,50 @@ img {
 
 
 /* SNS Share */
+.fab { font-family: "Font Awesome 5 Brands"; }
+
 .SS {
-  height: 15vh;
+  height: 10rem;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-/* Twitter */
-.SS .btn {
+.SS .btn,
+.SS .btn-f{
 	display: flex;
-	padding: 1rem 2rem;
-	margin-right: 1rem;
+	padding: 0.5rem 2rem;
+	margin: 0 0.5rem;
 	min-width: 110px;
 	text-decoration: none;
-	color: #1DA1F2;
 	border: 1px solid white;
 }
 
-.btn i {
-  color: #1DA1F2;
+.SS .btn { color: #1DA1F2; }
+.SS .btn-f { color: #4267B2; }
+
+.btn:hover,
+.btn-f:hover {
+	background-color: white;
+	transition: .5s;
+}
+
+.btn i,
+.btn-f i {
   font-size: 1.5rem;
   padding-right: 1rem;
 }
 
-.btn span {
+.btn span,
+.btn-f span {
 	font-family: "Roboto", sans-serif;
 	align-self: center;
 	transform: translateX(0px);
 	opacity: 1;
 }
+
+.btn i { color: #1DA1F2; }
+.btn-f i { color: #4267B2; }
 
 .fa-twitter:before{
 	content: "";
@@ -229,33 +243,6 @@ img {
 	height: 1.5rem;
 	background-image: url("https://cdn.usbrandcolors.com/images/logos/twitter-logo.svg");
 	background-size: contain;
-} 
-
-/* Facebook */
- .SS .btn-f {
- 	display: flex;
-  padding: 1rem 2rem;
-  min-width: 110px;
-  text-decoration: none;
-  color: #4267B2;
-  border: 1px solid white;
- }
-
-.btn-f i {
-  color: #4267B2;
-  font-size: 1.5rem;
-  padding-right: 1rem;
-}
-
-.btn-f span {
-font-family: "Roboto", sans-serif;
-align-self: center;
-transform: translateX(0px);
-opacity: 1;
-}
-
-.fab {
-	font-family: "Font Awesome 5 Brands";
 }
 
 .fa-facebook:before{

@@ -157,13 +157,18 @@ table.history {
 }
 
 @media (max-width: 1000px){
-	.td1 { width: 30%; }
-	.td2 { width: 70%; }
+	.td1 { width: 35%; }
+	.td2 { width: 65%; }
 }
 
 tr.sub *{
 	font-size: 0.8rem;
 	color: gray;
+}
+
+@media (max-width: 1000px){
+	tr * { font-size: 0.8rem !important; }
+	td { vertical-align: super; }
 }
 
 .article {
