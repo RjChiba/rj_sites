@@ -54,7 +54,7 @@ header {
 	display: inline-flex;
 	flex-direction: column;
 	justify-content: center;
-	border-bottom: .5px solid black;
+	border-bottom: 1px solid black;
 }
 
 header ul {
@@ -75,7 +75,6 @@ header li::before {
 @media (max-width: 1000px){
 	header {
 		height: 3rem;
-		padding-left: 1rem;
 	}
 	header {
 		font-size: 0.8rem;
@@ -178,6 +177,12 @@ tr.sub *{
 
 .article .description {
 	padding: 0rem 5rem 1rem 5rem;
+}
+
+@media (max-width: 1000px){
+	.article .description {
+		padding: 0rem 2rem 1rem 2rem;
+	}
 }
 
 
