@@ -1,0 +1,3 @@
+User-agent: Googlebot
+Allow: /home/
+Allow: /sendaimura2022/
