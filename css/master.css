@@ -204,6 +204,10 @@ tr.sub *{
 	}
 }
 
+.container li {
+	font-size: 0.8rem;
+}
+
 section p{
 	font-size: 0.8rem;
 	padding-left: 1rem;
