@@ -14,7 +14,7 @@ html {
 
 
 body {
-	background: #80989b;
+	background-color: white;
 }
 
 h1,h2,h3,h4 {
@@ -54,7 +54,6 @@ header {
 	display: inline-flex;
 	flex-direction: column;
 	justify-content: center;
-	border-bottom: 1px solid black;
 }
 
 header ul {
@@ -83,7 +82,6 @@ header li::before {
 
 footer {
 	padding: 1rem;
-	background-color: white;
 }
 
 footer p {
@@ -95,9 +93,6 @@ footer p {
 .mainView {
 	margin: 0 5rem 0 5rem;
 	min-height: 90vh;
-	background-color: white;
-	box-shadow: 0 10px 25px 0 rgba(0, 0, 0, .5);
-	z-index: 0;
 }
 
 @media (max-width: 1000px){
