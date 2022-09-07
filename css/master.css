@@ -14,7 +14,7 @@ html {
 
 
 body {
-	background: #80989b;
+	background-color: white;
 }
 
 h1,h2,h3,h4 {
@@ -54,7 +54,6 @@ header {
 	display: inline-flex;
 	flex-direction: column;
 	justify-content: center;
-	border-bottom: .5px solid black;
 }
 
 header ul {
@@ -75,7 +74,6 @@ header li::before {
 @media (max-width: 1000px){
 	header {
 		height: 3rem;
-		padding-left: 1rem;
 	}
 	header {
 		font-size: 0.8rem;
@@ -84,7 +82,6 @@ header li::before {
 
 footer {
 	padding: 1rem;
-	background-color: white;
 }
 
 footer p {
@@ -96,9 +93,6 @@ footer p {
 .mainView {
 	margin: 0 5rem 0 5rem;
 	min-height: 90vh;
-	background-color: white;
-	box-shadow: 0 10px 25px 0 rgba(0, 0, 0, .5);
-	z-index: 0;
 }
 
 @media (max-width: 1000px){
@@ -172,14 +166,38 @@ tr.sub *{
 }
 
 .article {
-	padding-left: 1rem;
-	margin-bottom: 1rem;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-content: center;
+	min-height: 5rem;
+	max-width: 100%;
+	margin: 1rem;
+	padding: 1rem;
+	border: 1px solid black;
+	border-radius: 5px;
+	box-shadow: 3px 3px 3px 1px gray;
+}
+
+.article img {
+	width: 5rem;
+	height: 5rem;
+	margin-right: 1rem;
+	object-fit: contain;
+}
+
+.article .description_card {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-content: center;
 }
 
 .article .description {
-	padding: 0rem 5rem 1rem 5rem;
+	padding: 1rem 2rem 1rem 2rem;
 }
-
 
 /* inside of the article */
 .h1description {
@@ -197,6 +215,10 @@ tr.sub *{
 	.container {
 		padding: 1rem 1rem 1rem 1rem;
 	}
+}
+
+.container li {
+	font-size: 0.8rem;
 }
 
 section p{
