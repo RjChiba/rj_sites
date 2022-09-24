@@ -83,6 +83,8 @@ header a {
 
 /* footer */
 footer {
+	position: sticky;
+  top: 100vh;
 	padding: 1rem;
 }
 
@@ -318,8 +320,8 @@ a.linkcard > div {
 	flex-direction: row;
 	justify-content: center;
 	align-content: center;
-	width: 80%;
-	min-height: 5rem;
+	width: 40%;
+	min-height: 3rem;
 	margin: 1rem auto;
 	padding: 1rem;
 	border-radius: 5px;
