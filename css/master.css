@@ -55,6 +55,7 @@ header {
 	height: 3rem;
 	display: flex;
 	background-color: #302833;
+	z-index: 1;
 }
 
 header ul {
@@ -185,18 +186,35 @@ tr.sub *{
 	grid-auto-rows: minmax(10rem, auto);
 }
 
-.article {
-	display: flex;
-	flex-direction: row;
-	justify-content: center;
-	align-content: center;
-	max-width: 100%;
+@media (max-width: 1000px){
+	.articleArea {
+		grid-template-columns: repeat(1, 1fr);
+	}
+}
+
+a.article {
+	display: block;
+	margin: 1rem;
+}
+
+a.article:hover {
+	text-decoration: none;
+	transform: scale(1.01, 1.01);
+  transition: 0.5s; 
+}
+
+div.article {
+	width: auto;
+	min-height: 10rem;
 	margin: 1rem;
 	padding-top: 1rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-content: center;
 	border-radius: 5px;
 	box-shadow: 0 0 10px gray;
 }
-
 
 @media (max-width: 1000px){
 	.article img {
@@ -213,7 +231,7 @@ tr.sub *{
 	align-content: center;
 }
 
-.description_card > *:first-child {
+div.article > *:first-child {
 	width: 90%;
 	margin: 0 auto;
 	text-align: center;
