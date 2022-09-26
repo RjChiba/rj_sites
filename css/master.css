@@ -172,3 +172,12 @@ tr.sub *{
 }
 
 /* mainView in article */
+.mainView {
+	margin: 0 5rem;
+	min-height: 90vh;
+}
+
+@media (max-width: 1000px){
+	.mainView {
+		margin: 0 1rem;}
+}
