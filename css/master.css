@@ -2,13 +2,11 @@
 
 html {
 	font-size: 16px;
-	font-family: "Times New Roman";
-}
+	font-family: "Times New Roman";}
 
 @media (max-width:1000px){
 	html {
-		font-size: 12px;
-	}
+		font-size: 12px;}
 }
 
 body {
@@ -29,21 +27,11 @@ a {
 	color: white !important;
 	text-decoration: none;
 	text-underline-offset:0.2rem;}
-
-a:hover {
-	text-decoration: underline;}
+	a:hover {
+		text-decoration: underline;}
 
 p {
 	margin: 0;}
-
-.description {
-	color: lightgray;
-	font-size: 0.8rem;
-}
-
-li + p.description {
-	margin: .5rem 0 .5rem 0;
-}
 
 /* header */
 header {
@@ -53,51 +41,38 @@ header {
 	display: flex;
 	border-bottom: 1px solid white;
 	background-color: #232323;
-	z-index: 1;
-}
-
-header ul {
-	width: 100%;
-	margin: 0.5rem auto;
-	display: flex;
-	flex-direction: row;
-	justify-content: center;
-	align-content: center;
-	padding-inline-start: 0;
-}
-
-header li {
-	list-style: none;
-	width: 8rem;
-	margin: 1rem 0;
-	text-align: center;
-}
-
-header a {
-	text-decoration: none;
-}
-
-header a.current {
-	color: goldenrod;
-}
+	z-index: 1;}
+	header ul {
+		width: 100%;
+		margin: 0.5rem auto;
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		align-content: center;
+		padding-inline-start: 0;}
+	header li {
+		list-style: none;
+		width: 8rem;
+		margin: 1rem 0;
+		text-align: center;}
+	header a {
+		text-decoration: none;}
+		header a.current {
+			color: goldenrod;}
 
 /* main */
 main {
 	min-height: calc(100vh - 10rem);
-	z-index: 0;}
+	z-index: 0;
+	scroll-snap-type: y mandatory;}
 
 /* footer */
 footer {
-	position: sticky;
-  top: 100vh;
-	padding: 2rem 0;
-}
-
-footer p {
-	font-size: 0.8rem;
-	margin: 0 auto;
-	text-align: center;
-}
+	padding: 2rem 0;}
+	footer p {
+		font-size: 0.8rem;
+		margin: 0 auto;
+		text-align: center;}
 
 /* mainHead */
 .mainHead {
@@ -106,16 +81,11 @@ footer p {
 	display: flex;
 	flex-direction: row;
 	justify-content: center;
-	align-content: center;
-}
-
-.mainHead h1 {
-	display: block;
-}
-
-.mainHead img {
-	height: 50%;
-}
+	align-content: center;}
+	.mainHead h1 {
+		display: block;}
+	.mainHead img {
+		height: 50%;}
 
 /* mainBody */
 .mainBody {
@@ -127,25 +97,21 @@ footer p {
 	justify-content: start;
 	align-content: center;
 	background-color: rgba(0,0,0,0.8);
-	background-size: cover;
 	background-blend-mode: darken;
+	background-size: cover;
 	background-position: center;}
+	.mainBody#CAREER {
+		background-image: url(/img/intro/takaokaHS.jpg);}
+	.mainBody#PHYSICS {
+		background-image: url(/img/intro/physnote.png);}
+	.mainBody#TECH {
+		background-image: url(/img/intro/codes.jpg);}
+	.mainBody#MANCHURIA {
+		background-image: url(/img/intro/newsdig220816.jpg);
+		background-position: bottom;}
 
-.mainBody#CAREER {
-	background-image: url(/img/intro/takaokaHS.jpg);
-}
-
-.mainBody#PHYSICS {
-	background-image: url(/img/intro/physnote.png);
-}
-
-.mainBody#TECH {
-	background-image: url(/img/intro/codes.jpg);
-}
-
-.mainBody#MANCHURIA {
-	background-image: url(/img/intro/newsdig220816.jpg);
-	background-position: bottom;
+.mainBody--Fit {
+	height: auto;
 }
 
 .mainBody__Title {
@@ -153,12 +119,10 @@ footer p {
 	margin: 0 auto;
 	border-bottom: 1px solid white;
 	text-align: center;}
-
-.mainBody__Title h2 span {
-	font-size: 1rem;
-	vertical-align: middle;
-	margin-left: 1rem;
-}
+	.mainBody__Title h2 span {
+		font-size: 1rem;
+		vertical-align: middle;
+		margin-left: 1rem;}
 
 .mainBody__Content {
 	width: 60%;
@@ -168,14 +132,11 @@ footer p {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	align-content: center;
-}
-
-@media(max-width: 1000px){
-	.mainBody__Content {
-		width: 90%;
+	align-content: center;}
+	@media(max-width: 1000px){
+		.mainBody__Content {
+			width: 90%;}
 	}
-}
 
 .mainBody__More {
 	text-align: center;}
