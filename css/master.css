@@ -139,6 +139,8 @@ footer {
 	}
 
 .mainBody__More {
+	width: 50%;
+	margin: 0 auto;
 	text-align: center;}
 
 /* table in mainBody */
@@ -168,3 +170,5 @@ tr.sub *{
 	tr * { font-size: 0.8rem !important; }
 	td { vertical-align: super; }
 }
+
+/* mainView in article */
