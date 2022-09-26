@@ -1,0 +1,53 @@
+@charset 'UTF-8';
+
+body {
+	color: black;
+	background-color: white;}
+
+.h1description {
+	max-width: 80%;
+	margin: 0 auto;
+	text-align: center;
+	font-size: 0.8rem;
+}
+
+.container {
+	padding: 1rem 10rem 1rem 10rem;
+}
+
+@media (max-width: 1000px){
+	.container {
+		padding: 1rem 1rem 1rem 1rem;
+	}
+}
+
+a {
+	color: black;}
+
+section p{
+	font-size: 0.8rem;
+	padding-left: 1rem;
+	text-indent: 1rem;
+	color: gray;
+}
+
+.description {
+	color: gray;
+	font-size: 0.8rem;
+}
+
+li + p.description {
+	margin: .5rem 0 .5rem 0;
+}
+
+iframe {
+	width: 100%;
+	height: 50vh;
+	padding: 1rem;
+}
+
+.quote {
+	margin: 1rem;
+	margin-left: 2rem;
+	border-left: 0.2rem solid gray;
+}

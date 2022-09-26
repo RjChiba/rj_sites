@@ -24,11 +24,8 @@ h1 {
 	margin: 1rem;}
 
 a { 
-	color: white !important;
-	text-decoration: none;
+	text-decoration: underline;
 	text-underline-offset:0.2rem;}
-	a:hover {
-		text-decoration: underline;}
 
 p {
 	margin: 0;}
@@ -56,7 +53,10 @@ header {
 		margin: 1rem 0;
 		text-align: center;}
 	header a {
-		text-decoration: none;}
+		text-decoration: none;
+		color: white;}
+		header a:hover {
+			text-decoration: underline;}
 		header a.current {
 			color: goldenrod;}
 
@@ -90,7 +90,7 @@ footer {
 /* mainBody */
 .mainBody {
 	width: 100%;
-	height: calc(100vh - 4rem);
+	min-height: calc(100vh - 4rem);
 	padding: 2rem 0;
 	display: flex;
 	flex-direction: column;
@@ -109,6 +109,8 @@ footer {
 	.mainBody#MANCHURIA {
 		background-image: url(/img/intro/newsdig220816.jpg);
 		background-position: bottom;}
+	.mainBody a {
+		color: white;}
 
 .mainBody--Fit {
 	height: auto;
