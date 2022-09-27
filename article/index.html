@@ -24,7 +24,15 @@
 		<noscript>JavaScriptを有効にしてください</noscript>
 	</main>
 
-	<script type="text/javascript">listpage();</script>
+	<script type="text/javascript">
+		var que = getUrlQueries();
+		if("id" in que){
+	    var key_ = que["id"];
+	    articleLoad(key_);
+	  }else{
+	    alert("Invarid Query");
+	  }
+	</script>
 
 	<footer>
 		<p>Rj.CHIBA</p>

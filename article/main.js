@@ -16,7 +16,7 @@ function getUrlQueries() {
 
 function articleLoad(pageID){
 	$.ajax({
-		url : `/article/${pageID}.html`,
+		url : `/article/articleSet/${pageID}.html`,
 		type: 'GET',
     cache: false,
     async: false,
@@ -28,13 +28,13 @@ function articleLoad(pageID){
 	})
 	.fail(function(jqXHR, textStatus, errorThrown){
     console.log(errorThrown);
-    alert(errorThrown);
+    document.getElementsByTagName("main")[0].innerHTML = `<h1>${errorThrown}</h1> <p style="display:block; text-align:center;"><a href="/">トップページ</a>に戻る</p>`;
   })
 }
 
 function listPageLoad(key_){
 	$.ajax({
-		url: `/article/${key_}.json`,
+		url: `/article/articleSet/${key_}.json`,
 		type: 'GET',
 		cache: false,
 		async: false,
@@ -45,16 +45,6 @@ function listPageLoad(key_){
 	})
 	.fail(function(jqXHR, textStatus, errorThrown){
     console.log(errorThrown);
-    alert(errorThrown);
+    document.getElementsByTagName("main")[0].innerHTML = `<h1>${errorThrown}</h1> <p style="display:block; text-align:center;"><a href="/">トップページ</a>に戻る</p>`;
   })
-}
-
-function listpage(){
-	var que = getUrlQueries();
-	if("id" in que){
-    var key_ = que["id"];
-    articleLoad(key_);
-  }else{
-    alert("Invarid Query");
-  }
 }
