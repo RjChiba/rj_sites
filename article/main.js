@@ -32,16 +32,42 @@ function articleLoad(pageID){
   })
 }
 
-function listPageLoad(key_){
+function listPageLoad(category){
+	var category_name = {
+		"phys": "物理関連",
+		"tech": "IT関連",
+		"manchuria": "満蒙開拓関連",
+		"news": "お知らせ"
+	};
 	$.ajax({
-		url: `/article/articleSet/${key_}.json`,
+		url: `/article/articleList.json`,
 		type: 'GET',
 		cache: false,
 		async: false,
 		dataType: `json`
 	})
 	.done(function(json){
-
+		if(!json[category]){
+			document.getElementsByTagName('main')[0].innerHTML = "<h1>404 File Not Found</h1><p style='text-align:center;'><a href='/'>トップページ</a>に戻る</p>";
+			return 0;
+		}
+		var feedHTML = ``;
+		var articles = json[category];
+		articles.forEach(function(article, index){
+			feedHTML += `
+				<div class="articleCard__Card">
+					<a href="/article/article.html?id=${article["id"]}">
+						<div class="articleCard__Container">
+							<h3 class="articleCard__Title">${article["title"]}</h3>
+							<p class="articleCard__Timestamp">${article["modefied"]}</p>
+							<p class="articleCard__Description">${article["description"]}</p>
+						</div>
+					</a>
+				</div>
+			`;
+			document.getElementsByTagName("main")[0].innerHTML = `<h1>${category_name[category]}</h1><div class="articleCard">${feedHTML}</div>`;
+			document.getElementsByTagName('title')[0].innerHTML = `${category_name[category]} | Rj.Chiba's Site`;
+		})
 	})
 	.fail(function(jqXHR, textStatus, errorThrown){
     console.log(errorThrown);

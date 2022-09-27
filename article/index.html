@@ -21,18 +21,18 @@
 	</header>
 
 	<main>
-		<noscript>JavaScriptを有効にしてください</noscript>
+		<noscript><h1>JavaScriptを有効にしてください</h1></noscript>
 	</main>
 
 	<script type="text/javascript">
 		var que = getUrlQueries();
 		if("id" in que){
-	    var key_ = que["id"];
-	    articleLoad(key_);
+	    var category = que["id"];
+	    listPageLoad(category);
 	  }else{
 	    alert("Invarid Query");
 	  }
-	</script>
+	</script> 
 
 	<footer>
 		<p>Rj.CHIBA</p>
