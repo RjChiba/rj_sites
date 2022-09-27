@@ -4,13 +4,6 @@ body {
 	color: black;
 	background-color: white;}
 
-.h1description {
-	max-width: 80%;
-	margin: 0 auto;
-	text-align: center;
-	font-size: 0.8rem;
-}
-
 .container {
 	padding: 1rem 10rem 1rem 10rem;
 }
@@ -33,12 +26,17 @@ section p{
 
 .description {
 	color: gray;
-	font-size: 0.8rem;
-}
+	font-size: 0.8rem;}
+
+h1 + p.description {
+	max-width: 80%;
+	margin: 0 auto;
+	text-align: center;
+	color: black;
+	font-size: 0.8rem;}
 
 li + p.description {
-	margin: .5rem 0 .5rem 0;
-}
+	margin: .5rem 0 .5rem 0;}
 
 iframe {
 	width: 100%;
