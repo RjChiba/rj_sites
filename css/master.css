@@ -103,14 +103,18 @@ footer {
 	scroll-snap-align: start;
 	overflow-y: scroll;}
 	.mainBody#CAREER {
-		background-image: url(/img/intro/takaokaHS.jpg);}
+		background-image: url(/img/intro/takaokaHS.jpg);
+		background-color: rgba(0,0,0,0.6);}
 	.mainBody#PHYSICS {
-		background-image: url(/img/intro/physnote.png);}
+		background-image: url(/img/intro/physnote.png);
+		background-color: rgba(0,0,0,0.8);}
 	.mainBody#TECH {
-		background-image: url(/img/intro/codes.jpg);}
+		background-image: url(/img/intro/codes.jpg);
+		background-color: rgba(0,0,0,0.6);}
 	.mainBody#MANCHURIA {
 		background-image: url(/img/intro/newsdig220816.jpg);
-		background-position: bottom;}
+		background-position: bottom;
+		background-color: rgba(0,0,0,0.6);}
 	.mainBody a {
 		color: white;}
 
