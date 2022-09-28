@@ -6,11 +6,22 @@ body {
 
 .container {
 	padding: 1rem 10rem 1rem 10rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-content: center;
 }
 
 @media (max-width: 1000px){
 	.container {
 		padding: 1rem 1rem 1rem 1rem;}
+}
+
+.container img {
+	width: 20rem;
+	height: 20rem;
+	object-fit: contain;
+	margin: 1rem auto;
 }
 
 a {
