@@ -43,5 +43,24 @@
 			"modefied": "2022年8月16日",
 			"description":"2022年8月16日放送の「Nスタみやぎ」において、私の取り組みを取り上げていただきました。"
 		}
+	],
+	"tech": [
+		{
+			"id": 11211452,
+			"type": "internal",
+			"title": "COVID19 Japan Info.",
+			"created": "2022年9月28日",
+			"modefied": "2022年9月28日",
+			"description": "2021年5月から、日本国内の新型コロナウイルス感染症の状況を配信するLINE Botを運営しています。"
+		},
+		{
+			"id": 34965023,
+			"type": "external",
+			"title": "技術記事（Qiita）",
+			"created": "2022年9月28日",
+			"modefied": "2022年9月28日",
+			"description": "",
+			"link": "https://qiita.com/RjChiba"
+		}
 	]
 }
