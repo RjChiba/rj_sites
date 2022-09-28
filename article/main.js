@@ -34,7 +34,7 @@ function articleLoad(pageID){
 
 function listPageLoad(category){
 	var category_name = {
-		"phys": "物理関連",
+		"physics": "物理関連",
 		"tech": "IT関連",
 		"manchuria": "満蒙開拓関連",
 		"news": "お知らせ"
@@ -48,7 +48,8 @@ function listPageLoad(category){
 	})
 	.done(function(json){
 		if(!json[category]){
-			document.getElementsByTagName('main')[0].innerHTML = "<h1>404 File Not Found</h1><p style='text-align:center;'><a href='/'>トップページ</a>に戻る</p>";
+			document.getElementsByTagName('main')[0].innerHTML = `<h1>${category_name[category]}</h1><p style='text-align:center;'>登録された記事がありません。<br><a href='/'>トップページ</a>に戻る</p>`;
+			document.getElementsByTagName('title')[0].innerHTML = "登録された記事がありません | Rj.Chiba's Site";
 			return 0;
 		}
 		var feedHTML = ``;
