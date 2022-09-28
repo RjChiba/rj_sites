@@ -54,9 +54,16 @@ function listPageLoad(category){
 		var feedHTML = ``;
 		var articles = json[category];
 		articles.forEach(function(article, index){
+			var articleOptions = "";
+			if(article["type"] == "internal"){
+				var articleURI = `/article/article.html?category=${category}&page=${article["id"]}`;
+			}else{
+				var articleURI = article["link"];
+				articleOptions += `target="blank" class="external"`;
+			}
 			feedHTML += `
 				<div class="articleCard__Card">
-					<a href="/article/article.html?category=${category}&page=${article["id"]}">
+					<a href="${articleURI}" ${articleOptions}>
 						<div class="articleCard__Container">
 							<h3 class="articleCard__Title">${article["title"]}</h3>
 							<p class="articleCard__Timestamp">${article["modefied"]}</p>
