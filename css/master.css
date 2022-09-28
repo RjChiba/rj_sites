@@ -1,154 +1,178 @@
 @charset "UTF-8";
 
 html {
-	font-size: 18px;
-	font-family: "Times New Roman";
-	color: black;
-}
+	font-size: 16px;
+	font-family: "Times New Roman";}
 
 @media (max-width:1000px){
 	html {
-		font-size: 12px;
-	}
+		font-size: 12px;}
 }
-
 
 body {
-	background-color: white;
-}
+	color: white;
+	background-color: #232323;
+	min-height: 100%;
+	margin: 0 !important;}
 
 h1,h2,h3,h4 {
 	font-weight: normal;
-	margin-bottom: 0rem;
-}
+	margin-bottom: 0rem;}
 
 h1 {
 	text-align: center;
-	margin: 1rem;
-}
+	margin: 1rem;}
 
+a { text-decoration: underline; text-underline-offset:0.2rem;}
 
-a { 
-	text-decoration: underline;
-	text-underline-offset:0.2rem;
-	color: black;
-}
-
-a:hover { text-decoration: underline; }
-
-p {	margin: 0; }
-
-.description {
-	color: gray;
-	font-size: 0.8rem;
-}
-
-li + p.description {
-	margin: .5rem 0 .5rem 0;
-}
+p {
+	margin: 0;}
 
 /* header */
 header {
-	height: 4rem;
+	top: 0;
 	width: 100%;
-	display: inline-flex;
+	height: 3rem;
+	display: flex;
+	border-bottom: 1px solid white;
+	background-color: #232323;
+	z-index: 1;}
+	header ul {
+		width: 100%;
+		margin: 0.5rem auto;
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		align-content: center;
+		padding-inline-start: 0;}
+	header li {
+		list-style: none;
+		width: 8rem;
+		margin: 1rem 0;
+		text-align: center;}
+	header a {
+		text-decoration: none;
+		color: white;}
+		header a:hover {
+			text-decoration: underline;}
+		header a.current {
+			color: goldenrod;}
+
+/* main */
+.main {
+	position:relative;
+	height: 100%;
+	z-index: 0;
+	scroll-snap-type: y mandatory;
+	overflow-y: scroll;}
+
+/* footer */
+footer {
+	padding: 2rem 0;}
+	footer p {
+		font-size: 0.8rem;
+		margin: 0 auto;
+		text-align: center;}
+
+/* mainHead */
+.mainHead {
+	width: 100%;
+	height: 50vh;
+	display: flex;
 	flex-direction: column;
 	justify-content: center;
-}
+	align-content: center;}
+	.mainHead h1 {
+		font-size: 4rem;}
+	.mainHead img {
+		height: 50%;}
 
-header ul {
-	display: inline-flex;
-}
-
-header li {
-	list-style: none;
-	font-size: 0.8rem;
-}
-
-header li::before {
-	content: '>';
-	margin: 0 1rem 0 1rem;
-}
-
-
-@media (max-width: 1000px){
-	header {
-		height: 3rem;
-	}
-	header {
-		font-size: 0.8rem;
-	}
-}
-
-footer {
-	padding: 1rem;
-}
-
-footer p {
-	font-size: 0.8rem;
-	margin: 0 auto;
-	text-align: center;
-}
-
-.mainView {
-	margin: 0 5rem 0 5rem;
-	min-height: 90vh;
-}
-
-@media (max-width: 1000px){
-	.mainView {
-		margin: 0 1rem 0 1rem;
-	}
-}
-
-.mainBox {
-	width: 90%;
-	margin: 0 auto;
-}
-
-.mainList {
-	padding: 1rem 8rem;
-	min-height: 10rem;
-}
-
-@media (max-width:1000px){
-	.mainList { padding: 1rem 1rem; }
-}
-
-.mainList h2 {
-	margin: 0;
-	padding-bottom: 1rem;
-}
-
-.mainList h3 {
-	padding-left: 2rem;
-}
-
-.blue {
-	background-color: #324B4E;
-	position: relative;
-}
-
-.eng_caption {
-	font-size: 0.8rem;
-	letter-spacing: 0.2rem;
-	padding-left: 0.5rem;
-}
-
-
-table.history {
+/* mainBody */
+.mainBody {
 	width: 100%;
+	height: calc(100vh - 4rem);
+	padding: 2rem 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: start;
+	align-content: center;
+	background-color: rgba(0,0,0,0.8);
+	background-blend-mode: darken;
+	background-size: cover;
+	background-position: center;
+	scroll-snap-align: start;
+	overflow-y: scroll;}
+	.mainBody#CAREER {
+		background-image: url(/img/intro/takaokaHS.jpg);
+		background-color: rgba(0,0,0,0.6);}
+	.mainBody#PHYSICS {
+		background-image: url(/img/intro/physnote.png);
+		background-color: rgba(0,0,0,0.8);}
+	.mainBody#TECH {
+		background-image: url(/img/intro/codes.jpg);
+		background-color: rgba(0,0,0,0.6);}
+	.mainBody#MANCHURIA {
+		background-image: url(/img/intro/newsdig220816.jpg);
+		background-position: bottom;
+		background-color: rgba(0,0,0,0.6);}
+	.mainBody a {
+		color: white;}
+
+.mainBody--Fit {
+	height: auto;
 }
+
+.mainBody__Title {
+	width: 50%;
+	margin: 0 auto;
+	border-bottom: 1px solid white;
+	text-align: center;}
+	.mainBody__Title h2 span {
+		font-size: 1rem;
+		vertical-align: middle;
+		margin-left: 1rem;}
+
+.mainBody__Content {
+	font-style: normal;
+	width: 60%;
+	min-height: 30vh;
+	margin: 0 auto;
+	padding: 1rem 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-content: center;}
+	@media(max-width: 1000px){
+		.mainBody__Content {
+			width: 90%;}
+	}
+
+address.mainBody__Content p {
+	font-style: italic;
+}
+
+.mainBody__More {
+	width: 50%;
+	margin: 0 auto;
+	text-align: center;}
+
+img.h3title {
+	margin: 2rem auto .5rem 0;
+	height: 1.17rem;
+}
+
+/* table in mainBody */
+
+.history {
+	width: 100%;}
 
 .td1 {
 	width: 25%;
 	padding-right: 1rem;
-	text-align: right;
-}
+	text-align: right;}
 
 .td2 {
-	width: 75%;
-}
+	width: 75%;}
 
 @media (max-width: 1000px){
 	.td1 { width: 35%; }
@@ -157,7 +181,7 @@ table.history {
 
 tr.sub *{
 	font-size: 0.8rem;
-	color: gray;
+	color: lightgray !important;
 }
 
 @media (max-width: 1000px){
@@ -165,107 +189,13 @@ tr.sub *{
 	td { vertical-align: super; }
 }
 
-.article {
-	display: flex;
-	flex-direction: row;
-	justify-content: center;
-	align-content: center;
-	min-height: 5rem;
-	max-width: 100%;
-	margin: 1rem;
-	padding: 1rem;
-	border-radius: 5px;
-	box-shadow: 0 0 10px gray;
-}
-
-.article img {
-	width: 5rem;
-	height: 5rem;
-	margin-right: 1rem;
-	object-fit: contain;
+/* mainView in article */
+.mainView {
+	margin: 0 5rem;
+	min-height: 90vh;
 }
 
 @media (max-width: 1000px){
-	.article img {
-		display: none;
-	}
-}
-
-.article .description_card {
-	width: 100%;
-	height: 100%;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-content: center;
-}
-
-.article .description {
-	padding: 1rem 2rem 1rem 2rem;
-}
-
-/* inside of the article */
-.h1description {
-	max-width: 80%;
-	margin: 0 auto;
-	text-align: center;
-	font-size: 0.8rem;
-}
-
-.container {
-	padding: 1rem 10rem 1rem 10rem;
-}
-
-@media (max-width: 1000px){
-	.container {
-		padding: 1rem 1rem 1rem 1rem;
-	}
-}
-
-.container li {
-	font-size: 0.8rem;
-}
-
-section p{
-	font-size: 0.8rem;
-	padding-left: 1rem;
-	text-indent: 1rem;
-	color: gray;
-}
-
-iframe {
-	width: 100%;
-	height: 50vh;
-	padding: 1rem;
-}
-
-.quote {
-	margin: 1rem;
-	margin-left: 2rem;
-	border-left: 0.2rem solid gray;
-}
-
-/* document */
-.document p {
-	font-size: 0.8rem;
-}
-
-p.question, p.answer {
-	font-size: 1rem;
-}
-
-p.answer + p.description {
-	margin: .5rem 3rem 0 3rem;
-}
-
-p.question:before {
-	content: 'Q.　';
-}
-
-p.answer:before {
-	content: 'A.　';
-}
-
-span.spacing {
-	line-height: 1rem;
+	.mainView {
+		margin: 0 1rem;}
 }
