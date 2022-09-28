@@ -13,10 +13,10 @@
 	<header>
 		<ul>
 			<li><a href="/">HOME</a></li>
-			<li><a href="#physics" id="PHYS">PHYSICS</a></li>
-			<li><a href="#tech" id="TECH">TECH.</a></li>
-			<li><a href="#manchuria" id="MANCHURIA">MANCHURIA</a></li>
-			<li><a href="#news" id="NEWS">NEWS</a></li>
+			<li><a href="/article/index.html?category=physics" id="phys">PHYSICS</a></li>
+			<li><a href="/article/index.html?category=tech" id="tech">TECH.</a></li>
+			<li><a href="/article/index.html?category=manchuria" id="manchuria">MANCHURIA</a></li>
+			<li><a href="/article/index.html?category=news" id="news">NEWS</a></li>
 		</ul>
 	</header>
 
@@ -26,11 +26,12 @@
 
 	<script type="text/javascript">
 		var que = getUrlQueries();
-		if("id" in que){
-	    var category = que["id"];
+		if("category" in que){
+	    var category = que["category"];
 	    listPageLoad(category);
+	    document.getElementById(category).classList.add("current");
 	  }else{
-	    alert("Invarid Query");
+	  	document.getElementsByTagName("main")[0].innerHTML = "<h1>URLが不正です。</h1><p style='margin:0 auto; text-align:center;'><a href='/'>トップページ</a>から操作をやり直してください。<br>ご不明な点がありましたら、満洲開拓資料館 manchuria.museum (at) gmail.com までご連絡ください。</p>"
 	  }
 	</script> 
 

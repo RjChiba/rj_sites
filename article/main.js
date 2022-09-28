@@ -56,7 +56,7 @@ function listPageLoad(category){
 		articles.forEach(function(article, index){
 			feedHTML += `
 				<div class="articleCard__Card">
-					<a href="/article/article.html?id=${article["id"]}">
+					<a href="/article/article.html?category=${category}&page=${article["id"]}">
 						<div class="articleCard__Container">
 							<h3 class="articleCard__Title">${article["title"]}</h3>
 							<p class="articleCard__Timestamp">${article["modefied"]}</p>

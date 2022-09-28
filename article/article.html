@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="../css/master.css">
+	<link rel="stylesheet" type="text/css" href="../css/article.css">
+	<script src="/article/main.js"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<title></title>
+</head>
+<body>
+	<header>
+		<ul>
+			<li><a href="/">HOME</a></li>
+			<li><a href="/article/index.html?category=physics" id="phys">PHYSICS</a></li>
+			<li><a href="/article/index.html?category=tech" id="tech">TECH.</a></li>
+			<li><a href="/article/index.html?category=manchuria" id="manchuria">MANCHURIA</a></li>
+			<li><a href="/article/index.html?category=news" id="news">NEWS</a></li>
+		</ul>
+	</header>
+
+	<main>
+		<noscript><h1>JavaScriptを有効にしてください</h1></noscript>
+	</main>
+
+	<script type="text/javascript">
+		var que = getUrlQueries();
+		if("page" in que && "category" in que){
+	    var pageID = que["page"];
+	    articleLoad(pageID);
+	    var category = que["category"];
+	    document.getElementById(category).classList.add("current");
+	  }else{
+	  	document.getElementsByTagName("main")[0].innerHTML = "<h1>URLが不正です。</h1><p style='margin:0 auto; text-align:center;'><a href='/'>トップページ</a>から操作をやり直してください。<br>ご不明な点がありましたら、満洲開拓資料館 manchuria.museum (at) gmail.com までご連絡ください。</p>"
+	  }
+	</script> 
+
+	<footer>
+		<p>Rj.CHIBA</p>
+		<p>2022 (C) All Copyrights Reserved</p>
+	</footer>
+</body>
+</html>

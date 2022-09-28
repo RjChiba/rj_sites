@@ -128,6 +128,7 @@ footer {
 		margin-left: 1rem;}
 
 .mainBody__Content {
+	font-style: normal;
 	width: 60%;
 	min-height: 30vh;
 	margin: 0 auto;
@@ -141,10 +142,19 @@ footer {
 			width: 90%;}
 	}
 
+address.mainBody__Content p {
+	font-style: italic;
+}
+
 .mainBody__More {
 	width: 50%;
 	margin: 0 auto;
 	text-align: center;}
+
+img.h3title {
+	margin: 2rem auto .5rem 0;
+	height: 1.17rem;
+}
 
 /* table in mainBody */
 
