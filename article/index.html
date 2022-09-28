@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="../css/master.css">
+	<link rel="stylesheet" type="text/css" href="../css/article.css">
+	<script src="/article/main.js"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<title></title>
+</head>
+<body>
+	<header>
+		<ul>
+			<li><a href="/">HOME</a></li>
+			<li><a href="/article/index.html?category=physics" id="physics">PHYSICS</a></li>
+			<li><a href="/article/index.html?category=tech" id="tech">TECH.</a></li>
+			<li><a href="/article/index.html?category=manchuria" id="manchuria">MANCHURIA</a></li>
+			<li><a href="/article/index.html?category=news" id="news">NEWS</a></li>
+		</ul>
+	</header>
+
+	<main>
+		<noscript><h1>JavaScriptを有効にしてください</h1></noscript>
+	</main>
+
+	<script type="text/javascript">
+		var que = getUrlQueries();
+		if("category" in que){
+	    var category = que["category"];
+	    listPageLoad(category);
+	    document.getElementById(category).classList.add("current");
+	  }else{
+	  	errorDisplay("File Not Found");
+	  }
+	</script> 
+
+	<footer>
+		<p>Rj.CHIBA</p>
+		<p>2022 (C) All Copyrights Reserved</p>
+	</footer>
+</body>
+</html>

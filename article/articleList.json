@@ -1,0 +1,66 @@
+{
+	"manchuria":[
+		{
+			"id": 2843966,
+			"type": "internal",
+			"title": "第十一次　仙台村開拓団",
+			"created": "2022年10月1日",
+			"modefied": "2022年10月1日",
+			"description":"1942年ごろに仙台市から満州に渡った転業開拓団「仙台村開拓団」についての資料です。2022年2月にNotionに投稿したものを、一部編集して掲載しています。"
+		},
+		{
+			"id": 5993923,
+			"type": "internal",
+			"title": "「第十一次　仙台村開拓団」<br>関連資料",
+			"created": "2022年6月1日",
+			"modefied": "2022年8月16日",
+			"description": "仙台村開拓団についての資料をまとめています。随時更新しています。"
+		},
+		{
+			"id": 8453743,
+			"type": "internal",
+			"title": "tbc東北放送「終戦77年特集」で取組みを取り上げていただきました",
+			"created": "2022年8月16日",
+			"modefied": "2022年8月16日",
+			"description":"2022年8月16日放送の「Nスタみやぎ」において、私の取り組みを取り上げていただきました。"
+		},
+		{
+			"id": 2388208,
+			"type": "external",
+			"title": "満州「仙台村」80年間の記憶",
+			"created": "2022年8月15日",
+			"modefied": "2022年8月15日",
+			"description": "1942年に仙台市から満州に渡った「仙台村開拓団」についてです。終戦から77年、仙台村送出から80年の終戦の日・2022年8月15日に公開したものです。",
+			"link": "http://rjchiba.herokuapp.com/sendaimura2022/"
+		}
+	],
+	"news": [
+		{
+			"id": 8453743,
+			"type": "internal",
+			"title": "tbc東北放送「終戦77年特集」で取組みを取り上げていただきました",
+			"created": "2022年8月16日",
+			"modefied": "2022年8月16日",
+			"description":"2022年8月16日放送の「Nスタみやぎ」において、私の取り組みを取り上げていただきました。"
+		}
+	],
+	"tech": [
+		{
+			"id": 11211452,
+			"type": "internal",
+			"title": "COVID19 Japan Info.",
+			"created": "2022年9月28日",
+			"modefied": "2022年9月28日",
+			"description": "2021年5月から、日本国内の新型コロナウイルス感染症の状況を配信するLINE Botを運営しています。"
+		},
+		{
+			"id": 34965023,
+			"type": "external",
+			"title": "技術記事（Qiita）",
+			"created": "2022年9月28日",
+			"modefied": "2022年9月28日",
+			"description": "",
+			"link": "https://qiita.com/RjChiba"
+		}
+	]
+}
