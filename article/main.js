@@ -14,6 +14,17 @@ function getUrlQueries() {
   return queries;
 }
 
+function errorDisplay(errorThrown) {
+	switch (errorThrown) {
+		case "File not found":
+			document.getElementsByTagName('main')[0].innerHTML = `<h1>指定されたページは存在しません...</h1><p style="display:block; text-align:center;"><a href="/">トップページ</a>に戻る</p>`;
+			break;
+		case "Invalid Query":
+			document.getElementsByTagName('main')[0].innerHTML = `<h1>指定されたURLが不正です...</h1><p style="display:block; text-align:center;">満蒙開拓資料館 manchuria.museum [at] gmail.comまでご連絡ください。<a href="/">トップページ</a>に戻る</p>`
+			break;
+	}
+}
+
 function articleLoad(pageID){
 	$.ajax({
 		url : `/article/articleSet/${pageID}.html`,
@@ -28,7 +39,7 @@ function articleLoad(pageID){
 	})
 	.fail(function(jqXHR, textStatus, errorThrown){
     console.log(errorThrown);
-    document.getElementsByTagName("main")[0].innerHTML = `<h1>${errorThrown}</h1> <p style="display:block; text-align:center;"><a href="/">トップページ</a>に戻る</p>`;
+    errorDisplay(errorThrown);
   })
 }
 
@@ -47,6 +58,10 @@ function listPageLoad(category){
 		dataType: `json`
 	})
 	.done(function(json){
+		if(!category_name[category]){
+			errorDisplay("File not found");
+			return 0;
+		}
 		if(!json[category]){
 			document.getElementsByTagName('main')[0].innerHTML = `<h1>${category_name[category]}</h1><p style='text-align:center;'>登録された記事がありません。<br><a href='/'>トップページ</a>に戻る</p>`;
 			document.getElementsByTagName('title')[0].innerHTML = "登録された記事がありません | Rj.Chiba's Site";
@@ -79,6 +94,6 @@ function listPageLoad(category){
 	})
 	.fail(function(jqXHR, textStatus, errorThrown){
     console.log(errorThrown);
-    document.getElementsByTagName("main")[0].innerHTML = `<h1>${errorThrown}</h1> <p style="display:block; text-align:center;"><a href="/">トップページ</a>に戻る</p>`;
+    errorDisplay(errorThrown);
   })
 }

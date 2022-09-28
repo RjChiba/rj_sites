@@ -59,11 +59,12 @@ header {
 			color: goldenrod;}
 
 /* main */
-main {
-	min-height: calc(100vh - 10rem);
+.main {
+	position:relative;
+	height: 100%;
 	z-index: 0;
 	scroll-snap-type: y mandatory;
-	overflow: auto;}
+	overflow-y: scroll;}
 
 /* footer */
 footer {
@@ -80,8 +81,7 @@ footer {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	align-content: center;
-	scroll-snap-align: start;}
+	align-content: center;}
 	.mainHead h1 {
 		font-size: 4rem;}
 	.mainHead img {
@@ -100,7 +100,8 @@ footer {
 	background-blend-mode: darken;
 	background-size: cover;
 	background-position: center;
-	scroll-snap-align: start;}
+	scroll-snap-align: start;
+	overflow-y: scroll;}
 	.mainBody#CAREER {
 		background-image: url(/img/intro/takaokaHS.jpg);}
 	.mainBody#PHYSICS {
