@@ -23,7 +23,9 @@ h1 {
 	text-align: center;
 	margin: 1rem;}
 
-a { text-decoration: underline; text-underline-offset:0.2rem;}
+a { 
+	text-decoration: underline;
+	text-underline-offset:0.2rem;}
 
 p {
 	margin: 0;}
@@ -61,7 +63,6 @@ header {
 /* main */
 .main {
 	position:relative;
-	height: 100%;
 	z-index: 0;
 	scroll-snap-type: y mandatory;
 	overflow-y: scroll;}
@@ -96,12 +97,10 @@ footer {
 	flex-direction: column;
 	justify-content: start;
 	align-content: center;
-	background-color: rgba(0,0,0,0.8);
 	background-blend-mode: darken;
 	background-size: cover;
 	background-position: center;
-	scroll-snap-align: start;
-	overflow-y: scroll;}
+	scrall-snap-align: start;}
 	.mainBody#CAREER {
 		background-image: url(/img/intro/takaokaHS.jpg);
 		background-color: rgba(0,0,0,0.6);}
@@ -110,6 +109,7 @@ footer {
 		background-color: rgba(0,0,0,0.8);}
 	.mainBody#TECH {
 		background-image: url(/img/intro/codes.jpg);
+		background-position: left;
 		background-color: rgba(0,0,0,0.6);}
 	.mainBody#MANCHURIA {
 		background-image: url(/img/intro/newsdig220816.jpg);
@@ -119,8 +119,10 @@ footer {
 		color: white;}
 
 .mainBody--Fit {
-	height: auto;
-}
+	height: auto;}
+
+.mainBody--BottomFit {
+	height: calc(100vh - 10rem) !important;}
 
 .mainBody__Title {
 	width: 50%;
@@ -141,6 +143,7 @@ footer {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
+	scroll-snap-align: center;
 	align-content: center;}
 	@media(max-width: 1000px){
 		.mainBody__Content {

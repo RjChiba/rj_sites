@@ -47,7 +47,6 @@ function listPageLoad(category){
 	var category_name = {
 		"physics": "物理関連",
 		"tech": "IT関連",
-		"manchuria": "満蒙開拓関連",
 		"news": "お知らせ"
 	};
 	$.ajax({
