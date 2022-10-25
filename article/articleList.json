@@ -17,5 +17,15 @@
 			"description": "",
 			"link": "https://qiita.com/RjChiba"
 		}
+	],
+	"physics": [
+		{
+			"id": 9776202,
+			"type": "internal",
+			"title": "資料置き場",
+			"created": "2022年10月25日",
+			"modefied": "2022年10月25日",
+			"description": "専門分野に関する資料です。"
+		}
 	]
 }

@@ -216,6 +216,6 @@ tr.sub *{
 .mainBody__iconList img {
 	margin: 0 1rem;
 	height: 2rem;
-	border-radius: 4px;
+	border-radius: 50%;
 	background-color: white;
 }
