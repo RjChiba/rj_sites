@@ -170,6 +170,8 @@ img.h3title {
 .history {
 	width: 100%;}
 
+td { vertical-align: super; }
+
 .td1 {
 	width: 25%;
 	padding-right: 1rem;
@@ -190,7 +192,6 @@ tr.sub *{
 
 @media (max-width: 1000px){
 	tr * { font-size: 0.8rem !important; }
-	td { vertical-align: super; }
 }
 
 /* mainView in article */
