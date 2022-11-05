@@ -1,10 +1,12 @@
 
 $maincolor: #165e83;
 $headerheight: 6rem;
+$footerheight: 5rem;
 
 html {
 	font-size: 16px;
 	font-family: serif;
+	color: $maincolor;
 }
 
 body {
@@ -59,9 +61,32 @@ header {
 		text-align: center;
 		border-left: 1px solid $maincolor;}
 
+	& li:last-child {
+		border-right: 1px solid $maincolor;}
+
 	& a {
 		display: block;
-		line-height: 200%;}
+		line-height: 200%;
+	}
+
+	& a:hover {
+		background-color: $maincolor;
+		color: white; 
+		transition: 0.5s all;
+		text-decoration: none;}
+}
+
+main {
+	& .mainFill {
+		width: 100%;
+		height: calc(100vh - $headerheight);}
+
+	& h1 {
+		position: relative;
+		top: 10%;
+		left: 10%;
+		font-size: 3rem;
+		font-weight: normal;}
 }
 
 @keyframes extend {
@@ -70,6 +95,7 @@ header {
 }
 
 footer {
+	height: $footerheight;
 	padding: 1rem 0;
 	display: flex;
 	flex-direction: column;

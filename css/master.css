@@ -1,6 +1,7 @@
 html {
   font-size: 16px;
-  font-family: serif; }
+  font-family: serif;
+  color: #165e83; }
 
 body {
   margin: 0; }
@@ -45,9 +46,26 @@ header {
     list-style: none;
     text-align: center;
     border-left: 1px solid #165e83; }
+  header li:last-child {
+    border-right: 1px solid #165e83; }
   header a {
     display: block;
     line-height: 200%; }
+  header a:hover {
+    background-color: #165e83;
+    color: white;
+    transition: 0.5s all;
+    text-decoration: none; }
+
+main .mainFill {
+  width: 100%;
+  height: calc(100vh - $headerheight); }
+main h1 {
+  position: relative;
+  top: 10%;
+  left: 10%;
+  font-size: 3rem;
+  font-weight: normal; }
 
 @keyframes extend {
   0% {
@@ -55,6 +73,7 @@ header {
   100% {
     width: 100%; } }
 footer {
+  height: 5rem;
   padding: 1rem 0;
   display: flex;
   flex-direction: column;
