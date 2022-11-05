@@ -1,9 +1,11 @@
 html {
+  height: 100%;
   font-size: 16px;
   font-family: serif;
   color: #165e83; }
 
 body {
+  height: 100%;
   margin: 0; }
 
 a {
@@ -45,9 +47,19 @@ header {
     width: 10rem;
     list-style: none;
     text-align: center;
-    border-left: 1px solid #165e83; }
+    opacity: 0; }
+  header li:nth-child(1) {
+    border-left: 1px solid white;
+    animation: op_appear 0.5s ease-in-out forwards 1s, bl_appear 0.5s ease-in-out forwards 3s; }
+  header li:nth-child(2) {
+    border-left: 1px solid white;
+    animation: op_appear 0.5s ease-in-out forwards 1.5s, bl_appear 0.5s ease-in-out forwards 3s; }
+  header li:nth-child(3) {
+    border-left: 1px solid white;
+    animation: op_appear 0.5s ease-in-out forwards 2s, bl_appear 0.5s ease-in-out forwards 3s; }
   header li:last-child {
-    border-right: 1px solid #165e83; }
+    border-right: 1px solid white;
+    animation: op_appear 0.5s ease-in-out forwards 2.5s, bl_appear 0.5s ease-in-out forwards 3s, br_appear 0.5s ease-in-out forwards 3s; }
   header a {
     display: block;
     line-height: 200%; }
@@ -57,21 +69,45 @@ header {
     transition: 0.5s all;
     text-decoration: none; }
 
-main .mainFill {
-  width: 100%;
-  height: calc(100vh - $headerheight); }
-main h1 {
-  position: relative;
-  top: 10%;
-  left: 10%;
-  font-size: 3rem;
-  font-weight: normal; }
-
 @keyframes extend {
   0% {
     width: 0; }
   100% {
     width: 100%; } }
+@keyframes op_appear {
+  100% {
+    opacity: 1; } }
+@keyframes bl_appear {
+  100% {
+    border-left: 1px solid #165e83; } }
+@keyframes br_appear {
+  100% {
+    border-right: 1px solid #165e83; } }
+main {
+  height: 100%; }
+  main .mainFill {
+    width: 100%; }
+    main .mainFill ul {
+      margin: 5rem 0 0 10rem;
+      inline-padding-start: 0;
+      list-style: none; }
+    main .mainFill li:nth-child(1) {
+      opacity: 0;
+      animation: op_appear 1s ease-in-out forwards 3.5s; }
+    main .mainFill li:nth-child(2) {
+      opacity: 0;
+      animation: op_appear 1s ease-in-out forwards 4.5s; }
+    main .mainFill li:nth-child(3) {
+      opacity: 0;
+      animation: op_appear 1s ease-in-out forwards 5.5s; }
+    main .mainFill li:nth-child(4) {
+      opacity: 0;
+      animation: op_appear 1s ease-in-out forwards 6.5s; }
+  main h1 {
+    margin: 10rem 0 0 10rem;
+    font-size: 3rem;
+    font-weight: normal; }
+
 footer {
   height: 5rem;
   padding: 1rem 0;

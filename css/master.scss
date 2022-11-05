@@ -1,15 +1,18 @@
 
 $maincolor: #165e83;
+$backcolor: white;
 $headerheight: 6rem;
 $footerheight: 5rem;
 
 html {
+	height: 100%;
 	font-size: 16px;
 	font-family: serif;
 	color: $maincolor;
 }
 
 body {
+	height: 100%;
 	margin: 0;
 }
 
@@ -59,15 +62,21 @@ header {
 		width: 10rem;
 		list-style: none;
 		text-align: center;
-		border-left: 1px solid $maincolor;}
+		opacity: 0;}
+
+	@for $n from 1 through 3 {
+		& li:nth-child(#{$n}){
+			border-left: 1px solid $backcolor;
+			animation: op_appear 0.5s ease-in-out forwards (1+$n)*0.5s, bl_appear 0.5s ease-in-out forwards 3s;}
+	}
 
 	& li:last-child {
-		border-right: 1px solid $maincolor;}
+		border-right: 1px solid $backcolor;
+		animation: op_appear 0.5s ease-in-out forwards 2.5s, bl_appear 0.5s ease-in-out forwards 3s, br_appear 0.5s ease-in-out forwards 3s;}
 
 	& a {
 		display: block;
-		line-height: 200%;
-	}
+		line-height: 200%;}
 
 	& a:hover {
 		background-color: $maincolor;
@@ -76,22 +85,48 @@ header {
 		text-decoration: none;}
 }
 
-main {
-	& .mainFill {
-		width: 100%;
-		height: calc(100vh - $headerheight);}
-
-	& h1 {
-		position: relative;
-		top: 10%;
-		left: 10%;
-		font-size: 3rem;
-		font-weight: normal;}
-}
-
 @keyframes extend {
 	0% { width: 0; }
 	100% { width: 100%; }
+}
+
+@keyframes op_appear {
+	0% { }
+	100% { opacity: 1;}
+}
+
+@keyframes bl_appear {
+	0% { }
+	100% { border-left: 1px solid $maincolor; }
+}
+
+@keyframes br_appear {
+	0% { }
+	100% { border-right: 1px solid $maincolor; }
+}
+
+main {
+	height: 100%;
+
+	& .mainFill {
+		width: 100%;
+
+		& ul {
+			margin: 5rem 0 0 10rem;
+			inline-padding-start:0;
+			list-style: none;}
+
+		@for $i from 1 through 4{
+			& li:nth-child(#{$i}) {
+				opacity: 0;
+				animation: op_appear 1s ease-in-out forwards (2.5+$i)*1s;}
+		}
+	}
+
+	& h1 {
+		margin: 10rem 0 0 10rem;
+		font-size: 3rem;
+		font-weight: normal;}
 }
 
 footer {
