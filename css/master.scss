@@ -31,18 +31,7 @@ header {
 	justify-content: space-between;
 	align-content: center;
 	padding: 0 2rem;
-
-	&:after {
-		display: block;
-	  position: absolute;
-	  top: $headerheight;
-		content: "";
-		margin-left: -2rem;
-		height: 1px;
-		border-top: 1px solid $maincolor;
-		animation: extend 1s ease-in-out;
-		animation-fill-mode: forwards;
-	}
+	border-top: 1px solid $backcolor;
 
 	& h1 {
 		font-weight: normal;}
@@ -61,7 +50,7 @@ header {
 		text-align: center;
 		opacity: 0;}
 
-	@for $n from 1 through 3 {
+	@for $n from 1 through 4 {
 		& li:nth-child(#{$n}){
 			border-left: 1px solid $backcolor;
 			animation: op_appear 0.5s ease-in-out forwards (1+$n)*0.5s, bl_appear 0.5s ease-in-out forwards 3s;}
@@ -80,6 +69,18 @@ header {
 		color: white; 
 		transition: 0.5s all;
 		text-decoration: none;}
+}
+
+.bottom_extention:after {
+	display: block;
+  position: absolute;
+  top: $headerheight;
+	content: "";
+	margin-left: -2rem;
+	height: 1px;
+	border-top: 1px solid $maincolor;
+	animation: extend 1s ease-in-out;
+	animation-fill-mode: forwards;
 }
 
 @keyframes extend {
@@ -128,16 +129,6 @@ header {
 				padding-top: 2rem;
 				padding-left: 1rem;
 				margin: 0 10rem;
-
-				&:after {
-					content: "";
-					display: block;
-					position: absolute;
-					width: 0%;
-					margin-left: -1rem;
-					border-bottom: 1px solid $backcolor;
-					animation: sub_extend 1s ease-in-out forwards;
-				}
 			}
 		}
 

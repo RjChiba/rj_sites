@@ -21,17 +21,8 @@ header {
   flex-direction: row;
   justify-content: space-between;
   align-content: center;
-  padding: 0 2rem; }
-  header:after {
-    display: block;
-    position: absolute;
-    top: 6rem;
-    content: "";
-    margin-left: -2rem;
-    height: 1px;
-    border-top: 1px solid #165e83;
-    animation: extend 1s ease-in-out;
-    animation-fill-mode: forwards; }
+  padding: 0 2rem;
+  border-top: 1px solid white; }
   header h1 {
     font-weight: normal; }
   header ul {
@@ -55,6 +46,9 @@ header {
   header li:nth-child(3) {
     border-left: 1px solid white;
     animation: op_appear 0.5s ease-in-out forwards 2s, bl_appear 0.5s ease-in-out forwards 3s; }
+  header li:nth-child(4) {
+    border-left: 1px solid white;
+    animation: op_appear 0.5s ease-in-out forwards 2.5s, bl_appear 0.5s ease-in-out forwards 3s; }
   header li:last-child {
     border-right: 1px solid white;
     animation: op_appear 0.5s ease-in-out forwards 2.5s, bl_appear 0.5s ease-in-out forwards 3s, br_appear 0.5s ease-in-out forwards 3s; }
@@ -66,6 +60,17 @@ header {
     color: white;
     transition: 0.5s all;
     text-decoration: none; }
+
+.bottom_extention:after {
+  display: block;
+  position: absolute;
+  top: 6rem;
+  content: "";
+  margin-left: -2rem;
+  height: 1px;
+  border-top: 1px solid #165e83;
+  animation: extend 1s ease-in-out;
+  animation-fill-mode: forwards; }
 
 @keyframes extend {
   0% {
@@ -101,14 +106,6 @@ header {
       padding-top: 2rem;
       padding-left: 1rem;
       margin: 0 10rem; }
-      .main .main__Fill--sub h2:after {
-        content: "";
-        display: block;
-        position: absolute;
-        width: 0%;
-        margin-left: -1rem;
-        border-bottom: 1px solid white;
-        animation: sub_extend 1s ease-in-out forwards; }
     .main .main__Fill--black {
       background-color: #05131a;
       color: white; }
