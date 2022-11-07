@@ -71,21 +71,33 @@ header {
 		text-decoration: none;}
 }
 
-.bottom_extention:after {
-	display: block;
-  position: absolute;
-  top: $headerheight;
-	content: "";
-	margin-left: -2rem;
-	height: 1px;
-	border-top: 1px solid $maincolor;
-	animation: extend 1s ease-in-out;
-	animation-fill-mode: forwards;
+.bottom_extention {
+	&:after {
+		display: block;
+	  position: relative;
+	  top: 0%;
+	  width: 0%;
+		content: "";
+		height: 1px;
+		animation: extend 1s ease-in-out;
+		animation-fill-mode: forwards;}
+
+	&--main:after {
+		border-top: 1px solid $maincolor;}
+
+	&--backcolor:after {
+		border-top: 1px solid $backcolor;}
 }
 
+
 @keyframes extend {
-	0% { width: 0; }
+	0% { }
 	100% { width: 100%; }
+}
+
+@keyframes sub_extend {
+	0% { }
+	100% {width: calc(100% - 20rem);}
 }
 
 @keyframes op_appear {
@@ -122,16 +134,6 @@ header {
 			font-size: 3rem;
 			font-weight: normal;}
 
-		&--sub {
-			& h2 {
-				font-size: 2rem;
-				font-weight: normal;
-				padding-top: 2rem;
-				padding-left: 1rem;
-				margin: 0 10rem;
-			}
-		}
-
 		&--black {
 			background-color: $subcolor;
 			color: white;
@@ -150,6 +152,18 @@ header {
 				opacity: 0;
 				animation: op_appear 1s ease-in-out forwards (2.5+$i)*1s;}
 		}
+	}
+
+	.titleBox {
+		width: 80%;
+		margin: 0 auto;
+		padding: 1rem 0;
+
+		& h2 {
+			font-size: 2rem;
+			font-weight: normal;
+			margin: 0;
+			padding-left: 1rem;}
 	}
 
 	&__profile {
@@ -174,14 +188,7 @@ header {
 				border-radius: 1rem;
 			}
 		}
-	}
-
-	
-}
-
-@keyframes sub_extend {
-	0% {width: 0%;}
-	100% {width: calc(100% - 20rem);}
+	}	
 }
 
 footer {

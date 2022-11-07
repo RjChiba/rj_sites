@@ -63,20 +63,24 @@ header {
 
 .bottom_extention:after {
   display: block;
-  position: absolute;
-  top: 6rem;
+  position: relative;
+  top: 0%;
+  width: 0%;
   content: "";
-  margin-left: -2rem;
   height: 1px;
-  border-top: 1px solid #165e83;
   animation: extend 1s ease-in-out;
   animation-fill-mode: forwards; }
+.bottom_extention--main:after {
+  border-top: 1px solid #165e83; }
+.bottom_extention--backcolor:after {
+  border-top: 1px solid white; }
 
 @keyframes extend {
-  0% {
-    width: 0; }
   100% {
     width: 100%; } }
+@keyframes sub_extend {
+  100% {
+    width: calc(100% - 20rem); } }
 @keyframes op_appear {
   100% {
     opacity: 1; } }
@@ -100,12 +104,6 @@ header {
       margin: 0;
       font-size: 3rem;
       font-weight: normal; }
-    .main .main__Fill--sub h2 {
-      font-size: 2rem;
-      font-weight: normal;
-      padding-top: 2rem;
-      padding-left: 1rem;
-      margin: 0 10rem; }
     .main .main__Fill--black {
       background-color: #05131a;
       color: white; }
@@ -127,6 +125,15 @@ header {
     .main .main__Fill li:nth-child(4) {
       opacity: 0;
       animation: op_appear 1s ease-in-out forwards 6.5s; }
+  .main .titleBox {
+    width: 80%;
+    margin: 0 auto;
+    padding: 1rem 0; }
+    .main .titleBox h2 {
+      font-size: 2rem;
+      font-weight: normal;
+      margin: 0;
+      padding-left: 1rem; }
   .main__profile {
     height: calc(100% - 5rem);
     display: flex;
@@ -146,11 +153,6 @@ header {
         object-fit: contain;
         border-radius: 1rem; }
 
-@keyframes sub_extend {
-  0% {
-    width: 0%; }
-  100% {
-    width: calc(100% - 20rem); } }
 footer {
   height: calc 5rem - 2rem;
   padding: 2rem 0; }
