@@ -150,6 +150,7 @@ header {
 		@for $i from 1 through 4{
 			& li:nth-child(#{$i}) {
 				opacity: 0;
+				padding-left: $i*1rem;
 				animation: op_appear 1s ease-in-out forwards (2.5+$i)*1s;}
 		}
 	}
