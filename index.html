@@ -15,7 +15,6 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" type="text/css" href="./css/master.css">
 	<script type="text/javascript" src="/js/main.js"></script>
-	<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
 	<title>TOP - Rj.CHIBA's Web Site</title>
 	<!-- meta name="google-site-verification" content="mtsGXT1YIn5iihmr50gM6J3igA4bMG7LLPRpJDjoq2U" /-->
 </head>
@@ -35,7 +34,6 @@
 	<div class="main">
 		<div class="main__Fill">
 			<h1>Rj.Chiba's WebSite</h1>
-			<div id="output"></div>
 			<ul>
 				<li>Bachelor of Science (Physics)</li>
 				<li>Master-Degree Student in Tohoku University</li>
@@ -44,23 +42,33 @@
 			</ul>
 		</div>
 
-
-
 		<div class="main__Fill main__Fill--black">
 			<div id="about" class="titleBox">
 				<h2>About</h2>
 			</div>
-			<script type="text/javascript">scroll_triger(`about`,`bottom_extention`,`bottom_extention--backcolor`);</script>
-			<div class="main__profile">
+			<div id="profile" class="main__profile">
 				<div class="main__profile__minipage">
-					<img src="/img/face.JPG"/>
+					<img src="/img/face.JPG" alt="profile image"/>
 				</div>
 				<div class="main__profile__minipage">
-					<p>aaaaaaaaaaaa</p>
+					<h3>千葉 隆司</h3>
+					<p>
+						2000年生まれ。東北大学理学部を卒業し、現在は理学研究科物理学専攻の修士課程所属。PythonやC++、Juliaでの数値計算に加え、HTML/CSS、JavaScriptやPHPの開発経験もある。趣味は移民社会学の調査研究とサイクリング、写真。
+					</p>
 				</div>
 			</div>
 		</div>
 	</div>
+
+	<script type="text/javascript">
+		scroll_triger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
+		scroll_triger(`profile`,-100,`ani_appear`);
+	</script>
+	<!--script type="text/javascript">
+		pt1 = new PositionTriger(`about`, 80, `bottom_extention`, `bottom_extention--main`);
+		pt2 = new PositionTriger('profile', 0, `ani_appear`);
+		scroll_triger_v2(pt1);
+	</script-->
 
 	<footer>
 		<p>Rj.CHIBA</p>
