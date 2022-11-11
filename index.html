@@ -13,8 +13,8 @@
 	-->
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="./css/master.css">
-	<script type="text/javascript" src="/js/main.js"></script>
+	<link rel="stylesheet" type="text/css" href="/lib/css/master.css">
+	<script type="text/javascript" src="/lib/js/main.js"></script>
 	<title>TOP - Rj.CHIBA's Web Site</title>
 	<!-- meta name="google-site-verification" content="mtsGXT1YIn5iihmr50gM6J3igA4bMG7LLPRpJDjoq2U" /-->
 </head>
@@ -55,20 +55,19 @@
 					<p>
 						2000年生まれ。東北大学理学部を卒業し、現在は理学研究科物理学専攻の修士課程所属。PythonやC++、Juliaでの数値計算に加え、HTML/CSS、JavaScriptやPHPの開発経験もある。趣味は移民社会学の調査研究とサイクリング、写真。
 					</p>
+					<div class="main__profile__detail">
+						<a href="/profile">See More</a>
+					</div>
 				</div>
 			</div>
 		</div>
 	</div>
 
 	<script type="text/javascript">
-		scroll_triger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
-		scroll_triger(`profile`,-100,`ani_appear`);
+		pt1 = new PositionTriger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
+		pt2 = new PositionTriger(`profile`, -200, 'ani_appear');
+		scroll_triger_v2(pt1,pt2);
 	</script>
-	<!--script type="text/javascript">
-		pt1 = new PositionTriger(`about`, 80, `bottom_extention`, `bottom_extention--main`);
-		pt2 = new PositionTriger('profile', 0, `ani_appear`);
-		scroll_triger_v2(pt1);
-	</script-->
 
 	<footer>
 		<p>Rj.CHIBA</p>
