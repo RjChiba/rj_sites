@@ -1,0 +1,140 @@
+@charset 'UTF-8';
+
+body {
+	color: black;
+	background-color: white;}
+
+.container {
+	padding: 1rem 10rem 1rem 10rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-content: center;}
+
+@media (max-width: 1000px){
+	.container {
+		padding: 1rem 1rem 1rem 1rem;}
+}
+
+.container img {
+	width: 20rem;
+	height: 20rem;
+	object-fit: contain;
+	margin: 1rem auto;
+}
+
+.container p {;
+	text-indent: 1rem;
+}
+
+ol > li {
+	font-size: 1.15rem;
+	margin-top: 1rem;
+}
+
+a {
+	color: black;}
+
+section p{
+	font-size: 0.8rem;
+	padding-left: 1rem;
+	text-indent: 1rem;
+	color: gray;
+}
+
+.description {
+	color: gray;
+	padding: 0.2rem;
+	font-size: 0.8rem;}
+
+h1 + p.description {
+	max-width: 80%;
+	margin: 0 auto;
+	text-align: center;
+	color: black;
+	font-size: 0.8rem;}
+
+li + p.description {
+	margin: .5rem 0 .5rem 0;}
+
+iframe {
+	width: 100%;
+	height: 50vh;
+	padding: 1rem;
+}
+
+.quote {
+	margin: 1rem;
+	margin-left: 2rem;
+	border-left: 0.2rem solid gray;
+}
+
+/* articleCard */
+@media (min-width: 1000px){
+	.articleCard {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+	  grid-auto-rows: minmax(200px,auto);
+	  row-gap: 2rem;
+	  height: auto;
+	  margin: 0 auto;
+	  padding: 5rem 10rem;}
+}
+
+.articleCard__Card {
+	width: 80%;
+	padding: 0 1rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-content: center;
+	border-radius: 1rem;
+	box-shadow: 0 0 10px gray;}
+
+.articleCard__Card:hover {
+	transform: scale(1.01, 1.01);
+	transition: all 0.5s;}
+
+.articleCard__Card a {
+	height: 100%;
+	text-decoration: none;
+	text-align: center;}
+
+.articleCard__Card a.external:after {
+	content: '<外部サイト>';
+	font-size: 0.8rem;
+}
+
+.articleCard__Title {}
+
+.articleCard__Timestamp {
+	text-align: right;
+	font-size: 0.8rem;
+	opacity: 0.8;}
+
+.articleCard__Description {
+	margin-top: 1rem;
+	font-size: 0.9rem;
+	text-indent: 1rem;
+	text-align: left;}
+
+
+@media (max-width: 1000px){
+	.articleCard {
+		margin: 0 auto;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-around;
+		align-content: center;}
+
+	.articleCard__Card {
+		width: 80%;
+		margin: 0 auto;
+		padding: 1rem 0;
+		box-shadow: none;
+		border-radius: 0;
+		border-bottom: 1px solid black;}
+
+	.articleCard__Timestamp {
+		text-align: left;}
+}
