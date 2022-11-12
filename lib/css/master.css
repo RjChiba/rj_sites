@@ -132,15 +132,6 @@ header {
       opacity: 0;
       padding-left: 4rem;
       animation: op_appear 1s ease-in-out forwards 6.5s; }
-  .main .titleBox {
-    width: 80%;
-    margin: 0 auto;
-    padding: 1rem 0; }
-    .main .titleBox h2 {
-      font-size: 2rem;
-      font-weight: normal;
-      margin: 0;
-      padding-left: 1rem; }
   .main__profile {
     opacity: 0;
     height: calc(100% - 5rem);
@@ -182,13 +173,37 @@ header {
         .main__profile__detail a:hover {
           text-decoration: none; }
 
+.titleBox {
+  width: 80%;
+  margin: 0 auto;
+  padding: 1rem 0; }
+  .titleBox h2 {
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0;
+    padding-left: 1rem; }
+
 footer {
-  height: calc 5rem - 2rem;
-  padding: 2rem 0; }
-  footer * {
-    font-size: 0.8rem;
-    height: 1rem;
-    margin: 0 auto;
-    text-align: center; }
+  height: 100vh; }
+  footer address {
+    width: 80%;
+    height: 50vh;
+    margin: 0 auto; }
+    footer address h3 {
+      margin: 1rem 0 0 0;
+      font-weight: normal; }
+    footer address p {
+      padding-left: 0.85rem;
+      font-size: 0.85rem;
+      margin: 0; }
+  footer .copyrights {
+    margin: 2rem 0;
+    position: relative;
+    bottom: 0%; }
+    footer .copyrights p {
+      font-size: 0.8rem;
+      height: 1rem;
+      margin: auto;
+      text-align: center; }
 
 /*# sourceMappingURL=master.css.map */

@@ -158,18 +158,6 @@ header {
 		}
 	}
 
-	.titleBox {
-		width: 80%;
-		margin: 0 auto;
-		padding: 1rem 0;
-
-		& h2 {
-			font-size: 2rem;
-			font-weight: normal;
-			margin: 0;
-			padding-left: 1rem;}
-	}
-
 	&__profile {
 		opacity: 0;
 		height: calc(100% - 5rem);
@@ -225,14 +213,45 @@ header {
 	}	
 }
 
-footer {
-	height: calc (#{$footerheight} - 2rem);
-	padding: 2rem 0;
+.titleBox {
+	width: 80%;
+	margin: 0 auto;
+	padding: 1rem 0;
 
-	& * {
-		font-size: 0.8rem;
-		height: 1rem;
+	& h2 {
+		font-size: 2rem;
+		font-weight: normal;
+		margin: 0;
+		padding-left: 1rem;}
+}
+
+footer {
+	height: 100vh;
+
+	& address {
+		width: 80%;
+		height: 50vh;
 		margin: 0 auto;
-		text-align: center;
+
+		& h3 {
+			margin: 1rem 0 0 0;
+			font-weight: normal;}
+
+		& p {
+			padding-left: 0.85rem;
+			font-size: 0.85rem;
+			margin: 0;}
+	}
+
+	& .copyrights {
+		margin: 2rem 0;
+		position: relative;
+		bottom: 0%;
+
+		& p {
+			font-size: 0.8rem;
+			height: 1rem;
+			margin:  auto;
+			text-align: center;}
 	}
 }
