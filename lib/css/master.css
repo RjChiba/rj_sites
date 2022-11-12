@@ -37,19 +37,24 @@ header {
     list-style: none;
     text-align: center;
     opacity: 0; }
-  header li:nth-child(1) {
+    header li.list--fixed {
+      opacity: 1 !important;
+      border-left: 1px solid #165e83; }
+      header li.list--fixed:last-child {
+        border-right: 1px solid #165e83; }
+  header li:not(.list--fixed):nth-child(1) {
     border-left: 1px solid white;
     animation: op_appear 0.5s ease-in-out forwards 1s, bl_appear 0.5s ease-in-out forwards 3s; }
-  header li:nth-child(2) {
+  header li:not(.list--fixed):nth-child(2) {
     border-left: 1px solid white;
     animation: op_appear 0.5s ease-in-out forwards 1.5s, bl_appear 0.5s ease-in-out forwards 3s; }
-  header li:nth-child(3) {
+  header li:not(.list--fixed):nth-child(3) {
     border-left: 1px solid white;
     animation: op_appear 0.5s ease-in-out forwards 2s, bl_appear 0.5s ease-in-out forwards 3s; }
-  header li:nth-child(4) {
+  header li:not(.list--fixed):nth-child(4) {
     border-left: 1px solid white;
     animation: op_appear 0.5s ease-in-out forwards 2.5s, bl_appear 0.5s ease-in-out forwards 3s; }
-  header li:last-child {
+  header li:not(.list--fixed):last-child {
     border-right: 1px solid white;
     animation: op_appear 0.5s ease-in-out forwards 2.5s, bl_appear 0.5s ease-in-out forwards 3s, br_appear 0.5s ease-in-out forwards 3s; }
   header a {
@@ -70,6 +75,13 @@ header {
   height: 1px;
   animation: extend 1s ease-in-out;
   animation-fill-mode: forwards; }
+.bottom_extention--fixed:after {
+  display: block;
+  position: relative;
+  top: 0%;
+  width: 100%;
+  content: "";
+  height: 1px; }
 .bottom_extention--main:after {
   border-top: 1px solid #165e83; }
 .bottom_extention--backcolor:after {
@@ -183,26 +195,26 @@ header {
     margin: 0;
     padding-left: 1rem; }
 
-footer {
+footer.main__Fill {
   height: 100vh; }
-  footer address {
-    width: 80%;
-    height: calc(100vh - 11rem - 2px);
-    margin: 0 auto; }
-    footer address h3 {
-      margin: 1rem 0 0 0;
-      font-weight: normal; }
-    footer address p {
-      padding-left: 0.85rem;
-      font-size: 0.85rem;
-      margin: 0; }
-  footer .copyrights {
-    margin: 2rem 0;
-    height: 2rem; }
-    footer .copyrights p {
-      font-size: 0.8rem;
-      height: 1rem;
-      margin: auto;
-      text-align: center; }
+footer address {
+  width: 80%;
+  height: calc(100vh - 11rem - 2px);
+  margin: 0 auto; }
+  footer address h3 {
+    margin: 1rem 0 0 0;
+    font-weight: normal; }
+  footer address p {
+    padding-left: 0.85rem;
+    font-size: 0.85rem;
+    margin: 0; }
+footer .copyrights {
+  margin: 2rem 0;
+  height: 2rem; }
+  footer .copyrights p {
+    font-size: 0.8rem;
+    height: 1rem;
+    margin: auto;
+    text-align: center; }
 
 /*# sourceMappingURL=master.css.map */

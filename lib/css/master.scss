@@ -48,15 +48,25 @@ header {
 		width: 10rem;
 		list-style: none;
 		text-align: center;
-		opacity: 0;}
+		opacity: 0;
+
+		&.list--fixed {
+			opacity: 1 !important;
+			border-left: 1px solid $maincolor;
+
+			&:last-child {
+				border-right: 1px solid $maincolor;}
+		}
+
+	}
 
 	@for $n from 1 through 4 {
-		& li:nth-child(#{$n}){
+		& li:not(.list--fixed):nth-child(#{$n}){
 			border-left: 1px solid $backcolor;
 			animation: op_appear 0.5s ease-in-out forwards (1+$n)*0.5s, bl_appear 0.5s ease-in-out forwards 3s;}
 	}
 
-	& li:last-child {
+	& li:not(.list--fixed):last-child {
 		border-right: 1px solid $backcolor;
 		animation: op_appear 0.5s ease-in-out forwards 2.5s, bl_appear 0.5s ease-in-out forwards 3s, br_appear 0.5s ease-in-out forwards 3s;}
 
@@ -81,6 +91,16 @@ header {
 		height: 1px;
 		animation: extend 1s ease-in-out;
 		animation-fill-mode: forwards;}
+
+	&--fixed {
+		&:after {
+			display: block;
+		  position: relative;
+		  top: 0%;
+		  width: 100%;
+			content: "";
+			height: 1px;}
+	}
 
 	&--main:after {
 		border-top: 1px solid $maincolor;}
@@ -226,7 +246,8 @@ header {
 }
 
 footer {
-	height: 100vh;
+	&.main__Fill {
+		height: 100vh;}
 
 	& address {
 		width: 80%;
