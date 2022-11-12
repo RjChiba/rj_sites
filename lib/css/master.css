@@ -170,18 +170,21 @@ header {
         box-shadow: 0 0 2rem white;
         border-radius: 0.5rem; }
     .main__profile__detail {
-      display: flex;
-      flex-direction: row;
-      justify-content: flex-end;
-      align-content: center; }
+      display: block;
+      width: 11rem;
+      margin: 0;
+      border-bottom: 1px solid transparent;
+      transition: border-bottom 1s; }
+      .main__profile__detail:hover {
+        border-bottom: 1px solid white;
+        transition: border-bottom 1s; }
       .main__profile__detail a {
         line-height: 2rem;
         padding: 0.5rem;
         color: white;
         display: inline-block;
         width: 10rem;
-        text-align: center;
-        border-bottom: 1px solid white; }
+        text-align: center; }
         .main__profile__detail a:hover {
           text-decoration: none; }
 

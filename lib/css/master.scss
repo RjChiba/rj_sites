@@ -211,10 +211,16 @@ header {
 		}
 
 		&__detail {
-			display: flex;
-			flex-direction: row;
-			justify-content: flex-end;
-			align-content: center;
+			display: block;
+			width: 11rem;
+			margin: 0;
+			border-bottom: 1px solid transparent;
+			transition: border-bottom 1s;
+
+			&:hover {
+				border-bottom: 1px solid white;
+				transition: border-bottom 1s;
+			}
 
 			& a {
 				line-height: 2rem;
@@ -223,15 +229,14 @@ header {
 				display: inline-block;
 				width: 10rem;
 				text-align: center;
-				border-bottom: 1px solid white;
 
 				&:hover {
 					text-decoration: none;}
 			}
-
 		}
 	}	
 }
+
 
 .titleBox {
 	width: 80%;
