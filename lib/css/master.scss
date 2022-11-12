@@ -230,7 +230,7 @@ footer {
 
 	& address {
 		width: 80%;
-		height: 50vh;
+		height: calc(100vh - 11rem - 2px);
 		margin: 0 auto;
 
 		& h3 {
@@ -245,8 +245,7 @@ footer {
 
 	& .copyrights {
 		margin: 2rem 0;
-		position: relative;
-		bottom: 0%;
+		height: 2rem;
 
 		& p {
 			font-size: 0.8rem;
