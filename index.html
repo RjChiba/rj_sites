@@ -63,14 +63,8 @@
 		</div>
 	</div>
 
-	<script type="text/javascript">
-		pt1 = new PositionTriger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
-		pt2 = new PositionTriger(`profile`, -200, 'ani_appear');
-		scroll_triger_v2(pt1,pt2);
-	</script>
-
 	<footer>
-		<div class="titleBox bottom_extention bottom_extention--main">
+		<div id ="contact" class="titleBox">
 			<h2>お問合せ</h2>
 		</div>
 		<address>
@@ -91,3 +85,10 @@
 	</footer>
 </body>
 </html>
+
+<script type="text/javascript">
+		pt1 = new PositionTriger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
+		pt2 = new PositionTriger(`profile`, -200, 'ani_appear');
+		pt3 = new PositionTriger(`contact`, 80, `bottom_extention`, `bottom_extention--main`);
+		scroll_triger_v2(pt1,pt2,pt3);
+	</script>
