@@ -19,17 +19,9 @@
 	<!-- meta name="google-site-verification" content="mtsGXT1YIn5iihmr50gM6J3igA4bMG7LLPRpJDjoq2U" /-->
 </head>
 <body>
-	<header id="header">
-		<h1>Rj.Chiba</h1>
-		<ul>
-			<!-- set this list by js -->
-			<li><a href="#">Home</a></li>
-			<li><a href="#">Physics</a></li>
-			<li><a href="#">Tech.</a></li>
-			<li><a href="#">News</a></li>
-		</ul>
-	</header>
+	<header id="header"></header>
 	<div class="bottom_extention bottom_extention--main"></div>
+	<script>header_show();</script>
 
 	<div class="main">
 		<div class="main__Fill">
@@ -87,8 +79,8 @@
 </html>
 
 <script type="text/javascript">
-		pt1 = new PositionTriger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
-		pt2 = new PositionTriger(`profile`, -200, 'ani_appear');
-		pt3 = new PositionTriger(`contact`, 80, `bottom_extention`, `bottom_extention--main`);
-		scroll_triger_v2(pt1,pt2,pt3);
-	</script>
+	pt1 = new PositionTriger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
+	pt2 = new PositionTriger(`profile`, -200, 'ani_appear');
+	pt3 = new PositionTriger(`contact`, 80, `bottom_extention`, `bottom_extention--main`);
+	scroll_triger_v2(pt1,pt2,pt3);
+</script>
