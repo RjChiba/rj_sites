@@ -21,7 +21,9 @@
   },
   "homepage": "https://github.com/RjChiba/rj_sites#readme",
   "dependencies": {
-    "babel-cli": "^6.26.0",
     "babel-preset-react-app": "^3.1.2"
+  },
+  "devDependencies": {
+    "babel-cli": "^6.26.0"
   }
 }
