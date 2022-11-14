@@ -38,5 +38,7 @@
       .profile__element__right span {
         display: inline-block;
         font-size: .85rem; }
+      .profile__element__right p {
+        font-size: .85rem; }
 
 /*# sourceMappingURL=profile.css.map */

@@ -42,12 +42,14 @@
 		&__right {
 			width: 70%;
 
-			 h4 {margin: 0;}
+			h4 {margin: 0;}
 
 			span {
 				display: inline-block;
-			 	font-size: .85rem;
-			}
+			 	font-size: .85rem;}
+
+			 p {
+			 	font-size: .85rem}
 		}
 	}
 }
