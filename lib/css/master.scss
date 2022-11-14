@@ -162,19 +162,21 @@ header {
 			color: white;
 		}
 
-		& ul {
-			margin: 5rem 0 0 10rem;
-			padding-inline-start:0;
-			list-style: none;}
+		&--top {
+			& ul {
+				margin: 5rem 0 0 10rem;
+				padding-inline-start:0;
+				list-style: none;}
 
-		& li {
-			margin: 0.5rem 0; }
+			& li {
+				margin: 0.5rem 0; }
 
-		@for $i from 1 through 4{
-			& li:nth-child(#{$i}) {
-				opacity: 0;
-				padding-left: $i*1rem;
-				animation: op_appear 1s ease-in-out forwards (2.5+$i)*1s;}
+			@for $i from 1 through 4{
+				& li:not(.list--fixed):nth-child(#{$i}) {
+					opacity: 0;
+					padding-left: $i*1rem;
+					animation: op_appear 1s ease-in-out forwards (2.5+$i)*1s;}
+			}
 		}
 	}
 
