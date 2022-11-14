@@ -1,0 +1,49 @@
+.profile {
+	width: 80%;
+	margin: 0 auto;
+
+	&__about {
+		margin: 2rem auto 1rem auto;
+		border-bottom: 1px solid gray;
+		font-weight: normal;
+		padding-left: 1rem;}
+
+	&__description {
+		text-indent: 1rem;}
+
+	&__box {
+		display: flex;
+		flex-direction: column;
+		justify-content: start;
+		align-content: flex-end;
+
+		 h3 {
+		display: block;
+		width: calc(70% - 1rem);
+		margin-left: auto;
+		margin-bottom: 2rem;
+		padding-left: 1rem;
+		border-bottom: 1px solid gray;}
+	}
+
+	&__element {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		align-content: center;
+
+		&__left {
+			margin: 0;
+			margin-right: 1rem;
+			padding-right: 1rem;
+			width: calc(30% - 2rem);
+			text-align: right;}
+
+		&__right {
+			width: 70%;
+
+			 h4 {
+				margin: 0;}
+			}
+	}
+}
