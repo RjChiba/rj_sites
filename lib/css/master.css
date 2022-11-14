@@ -146,7 +146,7 @@ header {
       animation: op_appear 1s ease-in-out forwards 6.5s; }
   .main__profile {
     opacity: 0;
-    height: calc(100% - 5rem);
+    height: calc(100vh - 5rem);
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
