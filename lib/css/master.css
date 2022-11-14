@@ -97,6 +97,7 @@ header {
   100% {
     border-right: 1px solid #165e83; } }
 .ani_appear {
+  opacity: 0;
   animation: op_appear 1s ease-in-out forwards; }
 
 .main {
