@@ -146,10 +146,10 @@ header {
 		width: 100%;
 		
 		&:first-child {
-			height: calc(100vh - #{$headerheight});}
+			min-height: calc(100vh - #{$headerheight});}
 
 		&:not(:first-child){
-			height: 100vh;}
+			min-height: 100vh;}
 
 		& h1 {
 			padding: 5rem 0 0 10rem;

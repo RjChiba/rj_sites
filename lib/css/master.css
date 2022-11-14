@@ -111,9 +111,9 @@ header {
   .main .main__Fill {
     width: 100%; }
     .main .main__Fill:first-child {
-      height: calc(100vh - 6rem); }
+      min-height: calc(100vh - 6rem); }
     .main .main__Fill:not(:first-child) {
-      height: 100vh; }
+      min-height: 100vh; }
     .main .main__Fill h1 {
       padding: 5rem 0 0 10rem;
       margin: 0;
