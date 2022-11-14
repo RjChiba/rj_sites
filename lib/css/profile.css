@@ -35,5 +35,8 @@
       width: 70%; }
       .profile__element__right h4 {
         margin: 0; }
+      .profile__element__right span {
+        display: inline-block;
+        font-size: .85rem; }
 
 /*# sourceMappingURL=profile.css.map */

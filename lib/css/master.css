@@ -8,6 +8,9 @@ body {
   min-height: 100%;
   margin: 0 !important; }
 
+p {
+  color: black; }
+
 a {
   color: #165e83;
   text-decoration: none; }
@@ -122,6 +125,8 @@ header {
     .main .main__Fill--black {
       background-color: #05131a;
       color: white; }
+      .main .main__Fill--black p {
+        color: white; }
     .main .main__Fill--top ul {
       margin: 5rem 0 0 10rem;
       padding-inline-start: 0;
