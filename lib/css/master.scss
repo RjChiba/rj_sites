@@ -178,7 +178,7 @@ header {
 				& li:not(.list--fixed):nth-child(#{$i}) {
 					opacity: 0;
 					padding-left: $i*1rem;
-					animation: op_appear 1s ease-in-out forwards (0.5+$i)*1s;}
+					animation: op_appear 1s ease-in-out forwards (1+$i)*0.75s;}
 			}
 		}
 	}

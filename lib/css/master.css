@@ -132,15 +132,15 @@ header {
     .main .main__Fill--top li:not(.list--fixed):nth-child(2) {
       opacity: 0;
       padding-left: 2rem;
-      animation: op_appear 1s ease-in-out forwards 2.5s; }
+      animation: op_appear 1s ease-in-out forwards 2.25s; }
     .main .main__Fill--top li:not(.list--fixed):nth-child(3) {
       opacity: 0;
       padding-left: 3rem;
-      animation: op_appear 1s ease-in-out forwards 3.5s; }
+      animation: op_appear 1s ease-in-out forwards 3s; }
     .main .main__Fill--top li:not(.list--fixed):nth-child(4) {
       opacity: 0;
       padding-left: 4rem;
-      animation: op_appear 1s ease-in-out forwards 4.5s; }
+      animation: op_appear 1s ease-in-out forwards 3.75s; }
   .main__profile {
     opacity: 0;
     height: calc(100vh - 5rem);
