@@ -54,11 +54,11 @@ header {
   header a {
     display: block;
     line-height: 200%; }
-  header a:hover {
-    background-color: #165e83;
-    color: white;
-    transition: 0.5s all;
-    text-decoration: none; }
+    header a:hover {
+      background-color: #165e83;
+      color: white;
+      transition: 0.5s all;
+      text-decoration: none; }
 
 .bottom_extention:after {
   display: block;

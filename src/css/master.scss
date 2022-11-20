@@ -59,7 +59,6 @@ header {
 			&:last-child {
 				border-right: 1px solid $maincolor;}
 		}
-
 	}
 
 	& li:not(.list--fixed):not(:last-child){
@@ -72,13 +71,15 @@ header {
 
 	& a {
 		display: block;
-		line-height: 200%;}
+		line-height: 200%;
 
-	& a:hover {
-		background-color: $maincolor;
-		color: white; 
-		transition: 0.5s all;
-		text-decoration: none;}
+		&:hover {
+			background-color: $maincolor;
+			color: white; 
+			transition: 0.5s all;
+			text-decoration: none;
+		}
+	}
 }
 
 .bottom_extention {
