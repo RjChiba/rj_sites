@@ -13,8 +13,8 @@
 	-->
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="/css/master.css">
-	<script type="text/javascript" src="/js/main.js"></script>
+	<link rel="stylesheet" type="text/css" href="/lib/css/master.css">
+	<script type="text/javascript" src="/lib/js/main.js"></script>
 	<script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
 	<title>TOP - Rj.CHIBA's Web Site</title>
 	<!-- meta name="google-site-verification" content="mtsGXT1YIn5iihmr50gM6J3igA4bMG7LLPRpJDjoq2U" /-->
@@ -72,7 +72,6 @@
 			<p>Web : </p>
 		</address>
 
-		<div id="like_button_container"></div>
 
 		<div class="copyrights">
 			<p>Rj.CHIBA</p>
@@ -88,8 +87,3 @@
 	pt3 = new PositionTriger(`contact`, 80, `bottom_extention`, `bottom_extention--main`);
 	scroll_triger_v2(pt1,pt2,pt3);
 </script>
-<!-- Note: when deploying, replace "development.js" with "production.min.js". -->
-<script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
-<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
-<!-- Load our React component. -->
-<script src="/js/like_button.js"></script>
