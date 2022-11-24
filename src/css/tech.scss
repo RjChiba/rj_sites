@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+.tech__container {
+	width: 80%;
+	margin: 0 auto;
+
+	h2 {
+		margin: 2rem auto 1rem auto;
+		border-bottom: 1px solid gray;
+		font-weight: normal;
+		padding-left: 1rem;}
+
+	&__skills {
+		width: 50%;
+		height: auto;
+		margin: 0 auto;
+		padding: 1rem;
+
+		&__box {
+			box-sizing: border-box;
+			width: 100%;
+
+			& p:first-child,
+				p:nth-child(2) {
+				display: inline-block;
+				width: 49%;
+		    padding: 0;
+		    letter-spacing: 1px;
+
+		    &:first-child {
+		    	text-align: left;
+		    }
+		    &:nth-child(2) {
+		    	text-align: right;
+		    }
+			}
+
+			&__bar {
+		    background: #173033;
+		    padding: 4px;
+		    box-sizing: border-box;
+		    border-radius: 2px;
+
+		    &__level {
+    	    background: #59b9c6;
+			    width: 100%;
+				  height: 10px;
+		    }
+			}
+		}
+	}
+}
