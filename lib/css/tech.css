@@ -6,34 +6,5 @@
     border-bottom: 1px solid gray;
     font-weight: normal;
     padding-left: 1rem; }
-  .tech__container__skills {
-    width: 50%;
-    height: auto;
-    margin: 0 auto;
-    padding: 1rem; }
-    .tech__container__skills__box {
-      box-sizing: border-box;
-      width: 100%; }
-      .tech__container__skills__box p:first-child,
-      .tech__container__skills__box p:nth-child(2) {
-        display: inline-block;
-        width: 49%;
-        padding: 0;
-        letter-spacing: 1px; }
-        .tech__container__skills__box p:first-child:first-child,
-        .tech__container__skills__box p:nth-child(2):first-child {
-          text-align: left; }
-        .tech__container__skills__box p:first-child:nth-child(2),
-        .tech__container__skills__box p:nth-child(2):nth-child(2) {
-          text-align: right; }
-      .tech__container__skills__box__bar {
-        background: #173033;
-        padding: 4px;
-        box-sizing: border-box;
-        border-radius: 2px; }
-        .tech__container__skills__box__bar__level {
-          background: #59b9c6;
-          width: 100%;
-          height: 10px; }
 
 /*# sourceMappingURL=tech.css.map */
