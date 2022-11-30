@@ -1,14 +1,45 @@
 @charset "UTF-8";
 
-.tech__container {
-	width: 80%;
-	margin: 0 auto;
+.main__tech {
+	background-color: black;
+	color: white;
+} 
 
-	h2 {
-		margin: 2rem auto 1rem auto;
-		border-bottom: 1px solid gray;
-		font-weight: normal;
-		padding-left: 1rem;
+.tech {
+	&__container {
+		width: 70%;
+		margin: 0 auto;
+		height: auto;
+		display: flex;
+		flex-direction: column;
+
+		h2 {
+			font-weight: normal;
+		}
 	}
-	
+
+	&__product {
+		width: 100%;
+		min-height: 30vh;
+		margin: 2rem 0;
+		border: 1px solid gray;
+		box-shadow: 0 0 2rem white;
+
+		h3 {
+			font-weight: normal;
+			padding-left: 2rem;
+			font: italic 1.2rem serif;
+
+			&::before,
+			&::after {
+				content: " --- ";
+			}
+		}
+
+		ul {
+			padding-inline-start: 4rem;
+			list-style: none;
+			line-height: 2rem;
+		}
+	}
 }

@@ -166,19 +166,24 @@ header {
         object-fit: contain;
         box-shadow: 0 0 2rem white;
         border-radius: 0.5rem; }
-    .main__profile__detail {
-      display: block;
-      width: 11rem;
-      margin: 0; }
-      .main__profile__detail a {
-        line-height: 2rem;
-        padding: 0.5rem;
-        color: white;
-        display: inline-block;
-        width: 10rem;
-        text-align: center; }
-        .main__profile__detail a:hover {
-          text-decoration: none; }
+
+.__detail {
+  display: block;
+  width: 11rem;
+  margin: 1rem auto; }
+  .__detail a {
+    line-height: 2rem;
+    padding: 0.5rem;
+    color: white;
+    display: inline-block;
+    width: 10rem;
+    text-align: center; }
+    .__detail a:hover {
+      text-decoration: none; }
+  .__detail:hover .bottun__proceed {
+    width: 10%;
+    margin-left: auto;
+    transition: 0.5s; }
 
 .bottun__proceed {
   display: block;
@@ -186,11 +191,6 @@ header {
   height: 3rem;
   margin-top: -3rem;
   border-bottom: 1px solid white;
-  transition: 0.5s; }
-
-.main__profile__detail:hover .bottun__proceed {
-  width: 10%;
-  margin-left: auto;
   transition: 0.5s; }
 
 .titleBox {

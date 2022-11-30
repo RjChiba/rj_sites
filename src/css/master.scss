@@ -215,25 +215,30 @@ header {
 				border-radius: 0.5rem;
 			}
 		}
-
-		&__detail {
-			display: block;
-			width: 11rem;
-			margin: 0;
-
-			a {
-				line-height: 2rem;
-				padding: 0.5rem;
-				color: white;
-				display: inline-block;
-				width: 10rem;
-				text-align: center;
-
-				&:hover {
-					text-decoration: none;}
-			}
-		}
 	}	
+}
+.__detail {
+	display: block;
+	width: 11rem;
+	margin: 1rem auto;
+
+	a {
+		line-height: 2rem;
+		padding: 0.5rem;
+		color: white;
+		display: inline-block;
+		width: 10rem;
+		text-align: center;
+
+		&:hover {
+			text-decoration: none;}
+	}
+
+	&:hover .bottun__proceed {
+		width: 10%;
+		margin-left: auto;
+		transition: 0.5s;
+	}
 }
 
 .bottun__proceed {
@@ -242,13 +247,8 @@ header {
 	height: 3rem;
 	margin-top: -3rem;
 	border-bottom: 1px solid white;
-	transition: 0.5s;}
-
-.main__profile__detail:hover .bottun__proceed {
-	width: 10%;
-	margin-left: auto;
-	transition: 0.5s;}
-
+	transition: 0.5s;
+}
 
 .titleBox {
 	width: 80%;
