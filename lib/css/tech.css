@@ -8,14 +8,14 @@
     font-weight: normal; }
 .tech__product {
   width: 100%;
-  margin: 2rem 0;
-  border: 1px solid #165e83; }
+  margin: 2rem 0; }
   .tech__product h3 {
     font-weight: normal;
     padding-left: 2rem;
-    font: italic 1.2rem serif; }
-    .tech__product h3::before, .tech__product h3::after {
-      content: " --- "; }
+    font: italic 1.2rem serif;
+    border-bottom: 1px solid;
+    border-image: linear-gradient(to right, #165e83 10%, white 80%);
+    border-image-slice: 1; }
   .tech__product ul {
     padding-inline-start: 4rem;
     list-style: none;
