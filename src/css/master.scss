@@ -222,10 +222,25 @@ header {
 	width: 11rem;
 	margin: 1rem auto;
 
+	&--normal {
+		.bottun__proceed {
+			border-bottom: 1px solid $maincolor;
+		}
+	}
+
+	&--white {
+		a {
+			color: white;
+		}
+
+		.bottun__proceed {
+			border-bottom: 1px solid white;
+		}
+	}
+
 	a {
 		line-height: 2rem;
 		padding: 0.5rem;
-		color: white;
 		display: inline-block;
 		width: 10rem;
 		text-align: center;
@@ -241,12 +256,16 @@ header {
 	}
 }
 
+span.smallFont {
+	font-size: 0.8rem;
+	font-weight: normal;
+}
+
 .bottun__proceed {
 	display: block;
 	width: 100%;
 	height: 3rem;
 	margin-top: -3rem;
-	border-bottom: 1px solid white;
 	transition: 0.5s;
 }
 
