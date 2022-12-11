@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="/lib/css/master.css">
+	<link rel="stylesheet" type="text/css" href="/lib/css/tech.css">
+	<script type="text/javascript" src="/lib/js/main.js"></script>
+	<title>COVID19 Japan Info. - Rj.CHIBA's Web Site</title>
+</head>
+<body>
+	<header id="header"></header>
+	<div class="bottom_extention--fixed bottom_extention--main"></div>
+	<script>header_show(`list--fixed`);</script>
+
+	<div class="main ani_appear">
+		<div class="main__Fill main__tech">
+			<h1>COVID19 Japan Info.</h1>
+			<div class="tech__container">
+				<div class="timeline">
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--system">
+							<h3>2021年4月18日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>開発開始</h3>
+							<p></p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2021年5月14日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>運用開始</h3>
+							<p>感染者数（新規、現在、累計）、死亡者数を配信</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2021年6月12日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>配信情報追加</h3>
+							<p>「緊急事態宣言」「まん延防止等重点措置」の発出状況と期間を追加</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--warn">
+							<h3>2021年6月28日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>システム障害</h3>
+							<p>データ取得用サーバーの故障によりデータ取得・分析ができず、サービスを一時停止（7月12日に再開）</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--system">
+							<h3>2021年7月5日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>システム改修</h3>
+							<p>データ取得用サーバーの一部機能をローカルコンピュータからGoogle Apps Scriptに移転</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2021年7月12日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>配信情報追加</h3>
+							<p>各都道府県の主要地における人流変化を追加</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--system">
+							<h3>2021年7月20日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>メッセージ表示をFlex Messageに変更</h3>
+							<p></p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2021年7月21日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>初めての号外を配信</h3>
+							<p>「東京で1832人の新規感染者 1800人を超えるのは1ヶ月ぶり」 以降2021年末までに10回程度の号外・速報を配信</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2021年8月1日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>配信情報追加</h3>
+							<p>医療等の状況（6指標）と「ステージ指標」を追加</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--system">
+							<h3>2021年10月</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>システム改修</h3>
+							<p>配信毎にデータベースからメッセージを作成していたものを、あらかじめメッセージを作成しておくように変更</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--system">
+							<h3>2022年1月</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>システム改修</h3>
+							<p>ローカルで実行していた「医療等の状況」のデータ抽出（厚労省サイトからExcelをダウンロードし分析）を、Google Apps Script上で実行するように変更</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2022年1月2日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>一部情報の配信停止</h3>
+							<p>「感染者数の週間比」「重症者数」を追加、「医療等の状況（6指標）」の位置付け変更に伴い、「10万人あたりの感染者数」「ステージ指標」を停止</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--system">
+							<h3>2022年2月</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>システム改修</h3>
+							<p>データ収集・処理システムの大規模変更。過去7日間のデータを保持する仕様に変更した（配信頻度を選択できるようにする計画だったが実現せず）</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2022年4月1日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>一部情報の配信停止</h3>
+							<p>情報提供終了に伴い「主要地点における人流変化」を停止</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2022年9月15日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>一部情報の配信停止</h3>
+							<p>感染者数全数把握見直しを受けて、「現在の感染者数」を停止</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date">
+							<h3>2022年10月23日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>一部情報の配信停止</h3>
+							<p>「経路不明者の割合」を停止</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__item__date timeline__item__date--warn">
+							<h3>2022年11月30日</h3>
+						</div>
+						<div class="timeline__item__content">
+							<h3>サービス提供終了</h3>
+							<p>感染者数全数把握見直し、新型コロナウイルス感染症接触追跡アプリ「COCOA」の運用停止に伴い、サービスの提供終了</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<footer>
+		<div class="copyrights">
+			<p>Rj.CHIBA</p>
+			<p>2022 (C) All Copyrights Reserved</p>
+		</div>
+	</footer>
+</body>
+</html>

@@ -1,9 +1,8 @@
 .tech__container {
-  width: 70%;
-  margin: 0 auto;
-  height: auto;
   display: flex;
-  flex-direction: column; }
+  flex-direction: column;
+  width: 70%;
+  margin: 0 15%; }
   .tech__container h2 {
     font-weight: normal; }
 .tech__product {
