@@ -15,7 +15,8 @@ body {
 	min-height: 100%;
 	margin: 0 !important;}
 
-p { color: black; }
+p,
+li { color: black; }
 
 h3 {
 	font-size: 1.2rem;
@@ -297,11 +298,13 @@ span.smallFont {
 	  content: '';
 	  position: absolute;
 	  width: 4px;
-	  background-color: gray;
+	  background-color: $maincolor;
+	  opacity: 0.5;
 	  top: 0;
 	  bottom: 0;
 	  left: 12.5rem;
 	  margin-left: -2px;
+	  border-radius: 50%;
 	}
 
 	&__item {
