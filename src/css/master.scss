@@ -13,12 +13,29 @@ body {
 	color: $maincolor;
 	background-color: $backcolor;
 	min-height: 100%;
-	margin: 0 !important;}
+	margin: 0 !important;
+}
 
 p,
-li { color: black; }
+li {
+	color: black;
+}
+
+h1,
+h2 {
+	font-weight: normal;
+}
+
+h1 {
+	font-size: 2.5rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+}
 
 h3 {
+	font-weight: bold;
 	font-size: 1.2rem;
 }
 
@@ -27,7 +44,8 @@ a {
 	text-decoration: none;
 
 	&:hover {
-		text-decoration: underline;}
+		text-decoration: underline;
+	}
 }
 
 header {
@@ -41,7 +59,8 @@ header {
 	border-top: 1px solid $backcolor;
 
 	& h1 {
-		font-weight: normal;}
+		font-size: 2rem;
+	}
 
 	& ul {
 		height: auto;
@@ -67,12 +86,14 @@ header {
 	}
 
 	& li:not(.list--fixed):not(:last-child){
-		border-left: 1px solid $backcolor;
-		animation: op_appear 0.5s ease-in-out forwards 0.5s, bl_appear 0.5s ease-in-out forwards 0.5s;}
+			border-left: 1px solid $backcolor;
+			animation: op_appear 0.5s ease-in-out forwards 0.5s, bl_appear 0.5s ease-in-out forwards 0.5s;
+		}
 
 	& li:last-child:not(.list--fixed) {
-		border-right: 1px solid $backcolor;
-		animation: op_appear 0.5s ease-in-out forwards 0.5s, bl_appear 0.5s ease-in-out forwards 0.5s, br_appear 0.5s ease-in-out forwards 0.5s;}
+			border-right: 1px solid $backcolor;
+			animation: op_appear 0.5s ease-in-out forwards 0.5s, bl_appear 0.5s ease-in-out forwards 0.5s, br_appear 0.5s ease-in-out forwards 0.5s;
+		}
 
 	& a {
 		display: block;
@@ -149,42 +170,51 @@ header {
 	position: relative;
 	z-index: 0;
 
-	& .main__Fill {
+	.main__Fill,
+	.main__Fill--black,
+	.main__Fill--top {
 		width: 100%;
 		
 		&:first-child {
-			min-height: calc(100vh - #{$headerheight});}
+			min-height: calc(100vh - #{$headerheight});
+		}
 
 		&:not(:first-child){
-			min-height: 100vh;}
+			min-height: 100vh;
+		}
 
 		& h1 {
-			padding: 5rem 0 0 10rem;
+			padding-top: 5rem;
+			padding-left: 10rem;
 			margin: 0;
-			font-size: 3rem;
-			font-weight: normal;}
+		}
+	}
 
-		&--black {
-			background-color: $subcolor;
+	.main__Fill--black {
+		background-color: $subcolor;
+
+		& * {
 			color: white;
+		}
+	}
 
-			& p {color: white;}
-			}
+	.main__Fill--top {
+		& ul {
+			margin-top: 5rem;
+			margin-left: 10rem;
+			padding-inline-start:0;
+			list-style: none;
+		}
 
-		&--top {
-			& ul {
-				margin: 5rem 0 0 10rem;
-				padding-inline-start:0;
-				list-style: none;}
+		& li {
+			margin: 0.5rem 0;
+		}
 
-			& li {
-				margin: 0.5rem 0; }
-
-			@for $i from 1 through 4{
-				& li:not(.list--fixed):nth-child(#{$i}) {
-					opacity: 0;
-					padding-left: $i*1rem;
-					animation: op_appear 1s ease-in-out forwards (1+$i)*0.75s;}
+		@for $i from 1 through 4{
+			& li:not(.list--fixed):nth-child(#{$i}) {
+				opacity: 0;
+				padding-left: $i*1rem;
+				animation: op_appear 1s ease-in-out forwards (1+$i)*0.75s;
 			}
 		}
 	}
@@ -222,26 +252,12 @@ header {
 		}
 	}	
 }
-.__detail {
+
+.detail--normal,
+.detail--white {
 	display: block;
 	width: 11rem;
 	margin: 1rem auto;
-
-	&--normal {
-		.bottun__proceed {
-			border-bottom: 1px solid $maincolor;
-		}
-	}
-
-	&--white {
-		a {
-			color: white;
-		}
-
-		.bottun__proceed {
-			border-bottom: 1px solid white;
-		}
-	}
 
 	a {
 		line-height: 2rem;
@@ -258,6 +274,21 @@ header {
 		width: 10%;
 		margin-left: auto;
 		transition: 0.5s;
+	}
+}
+
+.detail--normal {
+	.bottun__proceed {
+		border-bottom: 1px solid $maincolor;
+	}
+}
+
+.detail--white {
+	a {
+		color: white;
+	}
+	.bottun__proceed {
+		border-bottom: 1px solid white;
 	}
 }
 
@@ -372,7 +403,8 @@ footer {
 		margin: 0 auto;
 
 		& h3 {
-			margin: 1rem 0 0 0;
+			margin-top: 1rem;
+			margin-bottom: 0;
 			font-weight: normal;}
 
 		& p {

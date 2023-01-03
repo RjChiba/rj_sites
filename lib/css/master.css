@@ -12,7 +12,18 @@ p,
 li {
   color: black; }
 
+h1,
+h2 {
+  font-weight: normal; }
+
+h1 {
+  font-size: 2.5rem; }
+
+h2 {
+  font-size: 1.5rem; }
+
 h3 {
+  font-weight: bold;
   font-size: 1.2rem; }
 
 a {
@@ -31,7 +42,7 @@ header {
   padding: 0 2rem;
   border-top: 1px solid white; }
   header h1 {
-    font-weight: normal; }
+    font-size: 2rem; }
   header ul {
     height: auto;
     margin: auto 0;
@@ -107,44 +118,51 @@ header {
 .main {
   position: relative;
   z-index: 0; }
-  .main .main__Fill {
+  .main .main__Fill,
+  .main .main__Fill--black,
+  .main .main__Fill--top {
     width: 100%; }
-    .main .main__Fill:first-child {
+    .main .main__Fill:first-child,
+    .main .main__Fill--black:first-child,
+    .main .main__Fill--top:first-child {
       min-height: calc(100vh - 6rem); }
-    .main .main__Fill:not(:first-child) {
+    .main .main__Fill:not(:first-child),
+    .main .main__Fill--black:not(:first-child),
+    .main .main__Fill--top:not(:first-child) {
       min-height: 100vh; }
-    .main .main__Fill h1 {
-      padding: 5rem 0 0 10rem;
-      margin: 0;
-      font-size: 3rem;
-      font-weight: normal; }
-    .main .main__Fill--black {
-      background-color: #05131a;
+    .main .main__Fill h1,
+    .main .main__Fill--black h1,
+    .main .main__Fill--top h1 {
+      padding-top: 5rem;
+      padding-left: 10rem;
+      margin: 0; }
+  .main .main__Fill--black {
+    background-color: #05131a; }
+    .main .main__Fill--black * {
       color: white; }
-      .main .main__Fill--black p {
-        color: white; }
-    .main .main__Fill--top ul {
-      margin: 5rem 0 0 10rem;
-      padding-inline-start: 0;
-      list-style: none; }
-    .main .main__Fill--top li {
-      margin: 0.5rem 0; }
-    .main .main__Fill--top li:not(.list--fixed):nth-child(1) {
-      opacity: 0;
-      padding-left: 1rem;
-      animation: op_appear 1s ease-in-out forwards 1.5s; }
-    .main .main__Fill--top li:not(.list--fixed):nth-child(2) {
-      opacity: 0;
-      padding-left: 2rem;
-      animation: op_appear 1s ease-in-out forwards 2.25s; }
-    .main .main__Fill--top li:not(.list--fixed):nth-child(3) {
-      opacity: 0;
-      padding-left: 3rem;
-      animation: op_appear 1s ease-in-out forwards 3s; }
-    .main .main__Fill--top li:not(.list--fixed):nth-child(4) {
-      opacity: 0;
-      padding-left: 4rem;
-      animation: op_appear 1s ease-in-out forwards 3.75s; }
+  .main .main__Fill--top ul {
+    margin-top: 5rem;
+    margin-left: 10rem;
+    padding-inline-start: 0;
+    list-style: none; }
+  .main .main__Fill--top li {
+    margin: 0.5rem 0; }
+  .main .main__Fill--top li:not(.list--fixed):nth-child(1) {
+    opacity: 0;
+    padding-left: 1rem;
+    animation: op_appear 1s ease-in-out forwards 1.5s; }
+  .main .main__Fill--top li:not(.list--fixed):nth-child(2) {
+    opacity: 0;
+    padding-left: 2rem;
+    animation: op_appear 1s ease-in-out forwards 2.25s; }
+  .main .main__Fill--top li:not(.list--fixed):nth-child(3) {
+    opacity: 0;
+    padding-left: 3rem;
+    animation: op_appear 1s ease-in-out forwards 3s; }
+  .main .main__Fill--top li:not(.list--fixed):nth-child(4) {
+    opacity: 0;
+    padding-left: 4rem;
+    animation: op_appear 1s ease-in-out forwards 3.75s; }
   .main__profile {
     opacity: 0;
     height: calc(100vh - 5rem);
@@ -171,28 +189,34 @@ header {
         box-shadow: 0 0 2rem white;
         border-radius: 0.5rem; }
 
-.__detail {
+.detail--normal,
+.detail--white {
   display: block;
   width: 11rem;
   margin: 1rem auto; }
-  .__detail--normal .bottun__proceed {
-    border-bottom: 1px solid #165e83; }
-  .__detail--white a {
-    color: white; }
-  .__detail--white .bottun__proceed {
-    border-bottom: 1px solid white; }
-  .__detail a {
+  .detail--normal a,
+  .detail--white a {
     line-height: 2rem;
     padding: 0.5rem;
     display: inline-block;
     width: 10rem;
     text-align: center; }
-    .__detail a:hover {
+    .detail--normal a:hover,
+    .detail--white a:hover {
       text-decoration: none; }
-  .__detail:hover .bottun__proceed {
+  .detail--normal:hover .bottun__proceed,
+  .detail--white:hover .bottun__proceed {
     width: 10%;
     margin-left: auto;
     transition: 0.5s; }
+
+.detail--normal .bottun__proceed {
+  border-bottom: 1px solid #165e83; }
+
+.detail--white a {
+  color: white; }
+.detail--white .bottun__proceed {
+  border-bottom: 1px solid white; }
 
 span.smallFont {
   font-size: 0.8rem;
@@ -277,7 +301,8 @@ footer address {
   height: calc(100vh - 11rem - 2px);
   margin: 0 auto; }
   footer address h3 {
-    margin: 1rem 0 0 0;
+    margin-top: 1rem;
+    margin-bottom: 0;
     font-weight: normal; }
   footer address p {
     padding-left: 0.85rem;
