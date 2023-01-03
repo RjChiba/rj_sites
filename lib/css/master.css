@@ -189,6 +189,10 @@ header {
         box-shadow: 0 0 2rem white;
         border-radius: 0.5rem; }
 
+.container {
+  width: 80%;
+  margin: 0 10%; }
+
 .detail--normal,
 .detail--white {
   display: block;
