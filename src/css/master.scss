@@ -125,7 +125,7 @@ header {
 		}
 
 		li {
-			border: none !important;
+			border: 0px !important;
 
 			a {
 				font-size: 0.75rem;
@@ -214,6 +214,11 @@ header {
 			padding-top: 5%;
 			padding-left: 10%;
 			margin: 0;
+
+			@media screen and (max-width: 1000px) {
+				padding-left: 0;
+				text-align: center;
+			}
 		}
 	}
 
@@ -231,6 +236,10 @@ header {
 			margin-left: 10%;
 			padding-inline-start:0;
 			list-style: none;
+
+			@media screen and (max-width: 1000px) {
+				margin: 1rem;
+			}
 		}
 
 		& li {
@@ -242,6 +251,10 @@ header {
 				opacity: 0;
 				padding-left: $i*1rem;
 				animation: op_appear 1s ease-in-out forwards (1+$i)*0.75s;
+
+				@media screen and (max-width: 1000px) {
+					padding-left: 0;
+				}
 			}
 		}
 	}

@@ -85,7 +85,7 @@ header {
       font-size: 1rem;
       text-align: center; }
     header li {
-      border: none !important; }
+      border: 0px !important; }
       header li a {
         font-size: 0.75rem; } }
 .bottom_extention:after {
@@ -149,6 +149,12 @@ header {
       padding-top: 5%;
       padding-left: 10%;
       margin: 0; }
+      @media screen and (max-width: 1000px) {
+        .main .main__Fill h1,
+        .main .main__Fill--black h1,
+        .main .main__Fill--top h1 {
+          padding-left: 0;
+          text-align: center; } }
   .main .main__Fill--black {
     background-color: #05131a; }
     .main .main__Fill--black * {
@@ -158,24 +164,39 @@ header {
     margin-left: 10%;
     padding-inline-start: 0;
     list-style: none; }
+    @media screen and (max-width: 1000px) {
+      .main .main__Fill--top ul {
+        margin: 1rem; } }
   .main .main__Fill--top li {
     margin: 0.5rem 0; }
   .main .main__Fill--top li:not(.list--fixed):nth-child(1) {
     opacity: 0;
     padding-left: 1rem;
     animation: op_appear 1s ease-in-out forwards 1.5s; }
+    @media screen and (max-width: 1000px) {
+      .main .main__Fill--top li:not(.list--fixed):nth-child(1) {
+        padding-left: 0; } }
   .main .main__Fill--top li:not(.list--fixed):nth-child(2) {
     opacity: 0;
     padding-left: 2rem;
     animation: op_appear 1s ease-in-out forwards 2.25s; }
+    @media screen and (max-width: 1000px) {
+      .main .main__Fill--top li:not(.list--fixed):nth-child(2) {
+        padding-left: 0; } }
   .main .main__Fill--top li:not(.list--fixed):nth-child(3) {
     opacity: 0;
     padding-left: 3rem;
     animation: op_appear 1s ease-in-out forwards 3s; }
+    @media screen and (max-width: 1000px) {
+      .main .main__Fill--top li:not(.list--fixed):nth-child(3) {
+        padding-left: 0; } }
   .main .main__Fill--top li:not(.list--fixed):nth-child(4) {
     opacity: 0;
     padding-left: 4rem;
     animation: op_appear 1s ease-in-out forwards 3.75s; }
+    @media screen and (max-width: 1000px) {
+      .main .main__Fill--top li:not(.list--fixed):nth-child(4) {
+        padding-left: 0; } }
   .main__profile {
     opacity: 0;
     height: calc(100vh - 5rem);
