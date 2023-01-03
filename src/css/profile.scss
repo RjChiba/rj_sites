@@ -1,0 +1,84 @@
+.profile {
+	width: 80%;
+	margin: 0 auto;
+
+	&__about {
+		margin: 2rem auto 1rem auto;
+		border-bottom: 1px solid gray;
+		font-weight: normal;
+		padding-left: 1rem;}
+
+	&__description {
+		text-indent: 1rem;}
+
+	&__box {
+		display: flex;
+		flex-direction: column;
+		justify-content: start;
+		align-content: flex-end;
+
+	 h3 {
+		display: block;
+		width: calc(70% - 1rem);
+		margin-left: auto;
+		margin-bottom: 2rem;
+		padding-left: 1rem;
+		border-bottom: 1px solid gray;}
+	}
+
+	&__more {
+		width: 70%;
+		margin-left: 30%;
+		text-align: right;}
+
+	&__element {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		align-content: center;
+
+		&__left {
+			margin: 0;
+			margin-right: 1rem;
+			padding-right: 1rem;
+			width: calc(30% - 2rem);
+			text-align: right;}
+
+		&__right {
+			width: 70%;
+
+			h4 {margin: 0;}
+
+			span {
+				display: inline-block;}
+
+			p,
+			span {
+			 	font-size: .85rem;}
+		}
+	}
+
+	@media screen and (max-width:1000px) {
+		&__box {
+			h3 {
+				width: 100%;
+				margin: 1rem 0;
+			}
+		}
+
+		&__element {
+			flex-direction: column;
+
+			&__left {
+				width: 100%;
+				padding: 0;
+				margin: 0;
+				font-size: 0.75rem;
+			}
+
+			&__right {
+				width: 100%;
+			}
+		}
+	}
+}

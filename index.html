@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
 	<!-- Google tag (gtag.js) -->
+	<!-- 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-PMSJSE1YFE"></script>
 	<script>
 	  window.dataLayer = window.dataLayer || [];
@@ -9,174 +10,79 @@
 	  gtag('js', new Date());
 	  gtag('config', 'G-PMSJSE1YFE');
 	</script>
+	-->
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="./css/master.css">
+	<link rel="stylesheet" type="text/css" href="/lib/css/master.css">
+	<script type="text/javascript" src="/lib/js/main.js"></script>
+	<script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
 	<title>TOP - Rj.CHIBA's Web Site</title>
-	<meta name="google-site-verification" content="mtsGXT1YIn5iihmr50gM6J3igA4bMG7LLPRpJDjoq2U" />
+	<!-- meta name="google-site-verification" content="mtsGXT1YIn5iihmr50gM6J3igA4bMG7LLPRpJDjoq2U" /-->
 </head>
 <body>
-	<header>
-		<ul>
-			<li><a href="/" class="current">HOME</a></li>
-			<li><a href="/article/index.html?category=physics" id="phys">PHYSICS</a></li>
-			<li><a href="/article/index.html?category=tech" id="tech">TECH.</a></li>
-			<li><a href="/article/index.html?category=news" id="news">NEWS</a></li>
-		</ul> 
-	</header>
+	<header id="header"></header>
+	<div class="bottom_extention bottom_extention--main"></div>
+	<script>header_show();</script>
 
-	<div class="main">
-		<div class="mainHead">
-			<h1>Rj.CHIBA</h1>
-		</div>
-		<div class="mainBody" id="CAREER">
-			<div class="mainBody__Title">
-				<h2>
-					略歴<span>CAREER</span>
-				</h2>
-			</div>
-
-			<div class="mainBody__Content">
-				<h3>学歴</h3>
-				<table class="history">
-					<tbody><tr>
-						<td class="td1">2015年4月-2018年3月</td>
-						<td class="td2"><a href="http://www.takaoka-h.tym.ed.jp/" target="brank">富山県立高岡高等学校</a></td>
-					</tr>
-					<tr class="sub">
-						<td class="td1">2015年4月-2016年3月</td>
-						<td class="td2">探究科学科</td>
-					</tr>
-					<tr class="sub">
-						<td class="td1">2016年4月-2018年3月</td>
-						<td class="td2">理数科学科（学科配属による所属変更）</td>
-					</tr>
-					<tr>
-						<td class="td1">2018年4月-2022年3月</td>
-						<td class="td2"><a href="https://www.sci.tohoku.ac.jp" target="brank">東北大学 理学部</a></td>
-					</tr>
-					<tr class="sub">
-						<td class="td1">2018年4月-2019年9月</td>
-						<td class="td2">物理系</td>
-					</tr>
-					<tr class="sub">
-						<td class="td1">2019年10月-2022年3月</td>
-						<td class="td2">物理学科（学科配属による所属変更）</td>
-					</tr>
-					<tr class="sub">
-						<td class="td1">2021年4月-2022年3月</td>
-						<td class="td2"><a href="http://lambda.phys.tohoku.ac.jp" target="brank">原子核物理研究室 ストレンジネス核物理グループ</a></td>
-					</tr>
-					<tr>
-						<td class="td1">2022年4月-現在</td>
-						<td class="td2"><a href="http://www.phys.tohoku.ac.jp" target="brank">東北大学 大学院理学研究科 物理学専攻</a></td>
-					</tr>
-					<tr class="sub">
-						<td class="td1">2022年4月-現在</td>
-						<td class="td2"><a href="http://www.nucl.phys.tohoku.ac.jp" target="brank">量子基礎物理学講座 原子核理論研究室</a></td>
-					</tr>
-					</tbody>
-				</table>
-
-				<h3>職歴</h3>
-				<table class="history">
-					<tbody>
-						<tr>
-							<td class="td1">2018年4月-2021年3月</td>
-							<td class="td2">東北大学SCRUM</td>
-						</tr>
-						<tr class="sub">
-							<td class="td1"></td>
-							<td class="td2">（<a href="http://www.ihe.tohoku.ac.jp/?page_id=7395" target="brank">東北大学 高度教養教育・学生支援機構 課外・ボランティア活動支援センター</a>の学生組織）</td>
-						</tr>
-						<tr>
-							<td class="td1">2021年4月-現在</td>
-							<td class="td2">東北大学 高度教養教育・学生支援機構 課外・ボランティア活動支援センター</td>
-						</tr>
-						<tr class="sub">
-							<td class="td1"></td>
-							<td class="td2">アドミニストレイティブ・アシスタント</td>
-						</tr>
-						<tr>
-							<td class="td1">2022年4月-現在</td>
-							<td class="td2">東北大学 大学院理学研究科・理学部 キャンパスライフ支援室</td>
-						</tr>
-						<tr class="sub">
-							<td class="td1"></td>
-							<td class="td2">ティーチング・アシスタント</td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
+	<div class="main ani_appear">
+		<div class="main__Fill main__Fill--top">
+			<h1>Rj.Chiba's WebSite</h1>
+			<ul>
+				<li>Bachelor of Science (Physics)</li>
+				<li>Master-Degree Student in Tohoku University</li>
+				<li>Programing-Lover</li>
+				<li>Researcher of Historical Sociology</li>
+			</ul>
 		</div>
 
-		<div class="mainBody" id="PHYSICS">
-			<div class="mainBody__Title">
-				<h2>
-					物理関連<span>PHYSICS</span>
-				</h2>
+		<div class="main__Fill--black">
+			<div id="about" class="titleBox">
+				<h2>About</h2>
 			</div>
-			<div class="mainBody__Content">
-				<p>
-					東北大学 大学院理学研究科 物理学専攻（原子核理論研究室ハドロンサブグループ）に所属し、ハドロン物理の研究を行なっています。
-				</p>
-			</div>
-			<a class="mainBody__More" href="/article/index.html?category=physics">SEE MORE >></a>
-		</div>
-
-		<div class="mainBody" id="TECH">
-			<div class="mainBody__Title">
-				<h2>
-					IT関連<span>TECH.</span>
-				</h2>
-			</div>
-			<div class="mainBody__Content">
-				<p>
-					初めてプログラムに触れたのは高校1年の冬。VBAを使った数値計算を行いました。<br>それ以来、数値計算（C++, Python, Julia）やフロントエンド（JavaScript, HTML/CSS）、バックエンド（PHP,  SQL）やいくつかの特殊な言語（VBA、GAS）などを扱ってきました。
-				</p>
-			</div>
-			<a class="mainBody__More" href="/article/index.html?category=tech">SEE MORE >></a>
-		</div>
-
-		<div class="mainBody mainBody--BottomHalf">
-			<div class="mainBody__Title">
-				<h2>
-					お問い合わせ
-					<span>CONTACT</span>
-				</h2>
-			</div>
-			<address class="mainBody__Content">
-				<h3>東北大学 大学院理学研究科 物理学専攻 原子核理論研究室</h3>
-				<p>Location : 宮城県仙台市青葉区荒巻字青葉6番3号 理学合同B棟</p>
-				<p>E-Mail : rjchiba [at] nucl.phys.tohoku.ac.jp</p>
-			</address>
-		</div>
-		<div class="mainBody mainBody--BottomHalf">
-			<div class="mainBody__Title">
-				<h2>
-					リンク
-					<span>LINKS</span>
-				</h2>
-			</div>
-			<div class="mainBody__Content">
-				<div class="mainBody__iconList">
-					<a href="https://github.com/RjChiba" target="brank">
-						<img src="/img/icons/github.png">
-					</a>
-					<a href="https://www.wantedly.com/id/rjchiba" target="brank">
-						<img src="/img/icons/wantedly.png">
-					</a>
-					<a href="http://qiita.com/rjChiba" target="brank">
-						<img src="/img/icons/qiita.png">
-					</a>
+			<div id="profile" class="main__profile">
+				<div class="main__profile__minipage">
+					<img src="/img/face.JPG" alt="profile image"/>
+				</div>
+				<div class="main__profile__minipage">
+					<h3>千葉 隆司</h3>
+					<p>
+						2000年生まれ。東北大学理学部を卒業し、現在は理学研究科物理学専攻の修士課程所属。PythonやC++、Juliaでの数値計算に加え、HTML/CSS、JavaScriptやPHPの開発経験もある。趣味は移民社会学の調査研究とサイクリング、写真。
+					</p>
+					<div class="detail--white ">
+						<a href="/profile">See More</a>
+						<span class="bottun__proceed"></span>
+					</div>
 				</div>
 			</div>
 		</div>
 	</div>
 
-	<footer>
-		<p>Rj.CHIBA</p>
-		<p>2022 (C) All Copyrights Reserved</p>
+	<footer class="main__Fill">
+		<div id ="contact" class="titleBox">
+			<h2>所属</h2>
+		</div>
+		<p style="text-align: center; font-size:0.75rem;">いかなる発言等も所属機関を代表するものではありません。</p>
+		<address>
+			<h3>東北大学 大学院理学研究科 物理学専攻 原子核理論研究室</h3>
+			<p>宮城県仙台市青葉区 荒巻字青葉6番3号</p>
+			<p>E-mail : ryuji.chiba.t1 [at] dc.tohoku.ac.jp</p>
+			<p>Web : <a href="http://www.nucl.phys.tohoku.ac.jp" target="brank">www.nucl.phys.tohoku.ac.jp</a></p>
+
+			<h3>満洲開拓資料館</h3>
+			<p>E-mail : manchuria.museum [at] gmail.com</p>
+		</address>
+
+		<div class="copyrights">
+			<p>Rj.CHIBA</p>
+			<p>2022 (C) All Copyrights Reserved</p>
+		</div>
 	</footer>
 </body>
 </html>
+
+<script type="text/javascript">
+	pt1 = new PositionTriger(`about`,80,`bottom_extention`,`bottom_extention--backcolor`);
+	pt2 = new PositionTriger(`profile`, -200, 'ani_appear');
+	pt3 = new PositionTriger(`contact`, 80, `bottom_extention`, `bottom_extention--main`);
+	scroll_triger_v2(pt1,pt2,pt3);
+</script>
