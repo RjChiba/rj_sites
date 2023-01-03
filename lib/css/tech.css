@@ -5,6 +5,10 @@
   margin: 0 15%; }
   .tech__container h2 {
     font-weight: normal; }
+  @media screen and (max-width: 1000px) {
+    .tech__container {
+      width: 90%;
+      margin: 0 5%; } }
 .tech__product {
   width: 100%;
   margin: 2rem 0; }
@@ -20,5 +24,10 @@
     list-style: none;
     line-height: 2rem;
     color: gray; }
+  @media screen and (max-width: 1000px) {
+    .tech__product {
+      margin: 0; }
+      .tech__product ul {
+        padding-inline-start: 1rem; } }
 
 /*# sourceMappingURL=tech.css.map */

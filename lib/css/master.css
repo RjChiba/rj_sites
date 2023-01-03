@@ -26,6 +26,9 @@ h3 {
   font-weight: bold;
   font-size: 1.2rem; }
 
+@media screen and (max-width: 1000px) {
+  h1 {
+    font-size: 2rem; } }
 a {
   color: #165e83;
   text-decoration: none; }
@@ -75,6 +78,16 @@ header {
       transition: 0.5s all;
       text-decoration: none; }
 
+@media screen and (max-width: 1000px) {
+  header {
+    flex-direction: column; }
+    header h1 {
+      font-size: 1rem;
+      text-align: center; }
+    header li {
+      border: none !important; }
+      header li a {
+        font-size: 0.75rem; } }
 .bottom_extention:after {
   display: block;
   position: relative;
@@ -133,16 +146,16 @@ header {
     .main .main__Fill h1,
     .main .main__Fill--black h1,
     .main .main__Fill--top h1 {
-      padding-top: 5rem;
-      padding-left: 10rem;
+      padding-top: 5%;
+      padding-left: 10%;
       margin: 0; }
   .main .main__Fill--black {
     background-color: #05131a; }
     .main .main__Fill--black * {
       color: white; }
   .main .main__Fill--top ul {
-    margin-top: 5rem;
-    margin-left: 10rem;
+    margin-top: 5%;
+    margin-left: 10%;
     padding-inline-start: 0;
     list-style: none; }
   .main .main__Fill--top li {
@@ -188,6 +201,11 @@ header {
         object-fit: contain;
         box-shadow: 0 0 2rem white;
         border-radius: 0.5rem; }
+  @media screen and (max-width: 1000px) {
+    .main__profile {
+      flex-direction: column; }
+      .main__profile__minipage {
+        width: 90%; } }
 
 .container {
   width: 80%;
@@ -225,6 +243,9 @@ header {
 span.smallFont {
   font-size: 0.8rem;
   font-weight: normal; }
+  @media screen and (max-width: 1000px) {
+    span.smallFont {
+      display: block; } }
 
 .bottun__proceed {
   display: block;
@@ -261,6 +282,9 @@ span.smallFont {
     left: 12.5rem;
     margin-left: -2px;
     border-radius: 50%; }
+    @media screen and (max-width: 1000px) {
+      .timeline::after {
+        left: 7.5rem; } }
   .timeline__item {
     position: relative;
     display: flex;
@@ -291,18 +315,29 @@ span.smallFont {
         top: 0.5rem;
         border-radius: 50%;
         z-index: 1; }
+      .timeline__item__date h3 {
+        font-size: 1rem; }
       .timeline__item__date--warn::after {
         border-color: #ec6d51; }
       .timeline__item__date--system::after {
         border-color: #007b43; }
+      @media screen and (max-width: 1000px) {
+        .timeline__item__date {
+          width: 6rem;
+          padding-right: 4rem; }
+          .timeline__item__date h3 {
+            font-size: 0.75rem; } }
     .timeline__item__content {
       max-width: calc(100% - 15rem); }
+      @media screen and (max-width: 1000px) {
+        .timeline__item__content {
+          max-width: calc(100% - 10rem); } }
 
 footer.main__Fill {
   height: 100vh; }
 footer address {
   width: 80%;
-  height: calc(100vh - 11rem - 2px);
+  height: calc(100vh - 11rem - 2px - 2.75rem);
   margin: 0 auto; }
   footer address h3 {
     margin-top: 1rem;

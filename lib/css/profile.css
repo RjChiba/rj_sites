@@ -44,5 +44,18 @@
       .profile__element__right p,
       .profile__element__right span {
         font-size: .85rem; }
+  @media screen and (max-width: 1000px) {
+    .profile__box h3 {
+      width: 100%;
+      margin: 1rem 0; }
+    .profile__element {
+      flex-direction: column; }
+      .profile__element__left {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        font-size: 0.75rem; }
+      .profile__element__right {
+        width: 100%; } }
 
 /*# sourceMappingURL=profile.css.map */

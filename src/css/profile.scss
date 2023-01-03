@@ -57,4 +57,28 @@
 			 	font-size: .85rem;}
 		}
 	}
+
+	@media screen and (max-width:1000px) {
+		&__box {
+			h3 {
+				width: 100%;
+				margin: 1rem 0;
+			}
+		}
+
+		&__element {
+			flex-direction: column;
+
+			&__left {
+				width: 100%;
+				padding: 0;
+				margin: 0;
+				font-size: 0.75rem;
+			}
+
+			&__right {
+				width: 100%;
+			}
+		}
+	}
 }
