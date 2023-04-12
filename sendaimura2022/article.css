@@ -196,7 +196,17 @@ img {
 
 
 /* SNS Share */
-.fab { font-family: "Font Awesome 5 Brands"; }
+.fab {
+	font-family: "Font Awesome 5 Brands";
+}
+
+.fab:before {
+	content: "";
+	display: inline-block;
+	width: 1.5rem;
+	height: 1.5rem;
+	background-size: contain;
+}
 
 .SS {
   height: 10rem;
@@ -215,8 +225,12 @@ img {
 	border: 1px solid white;
 }
 
-.SS .btn { color: #1DA1F2; }
-.SS .btn-f { color: #4267B2; }
+.SS .btn { 
+	color: #1DA1F2; 
+}
+.SS .btn-f { 
+	color: #4267B2; 
+}
 
 .btn:hover,
 .btn-f:hover {
@@ -238,23 +252,17 @@ img {
 	opacity: 1;
 }
 
-.btn i { color: #1DA1F2; }
-.btn-f i { color: #4267B2; }
+.btn i { 
+	color: #1DA1F2; 
+}
+.btn-f i { 
+	color: #4267B2; 
+}
 
 .fa-twitter:before{
-	content: "";
-	display: inline-block;
-	width: 1.5rem;
-	height: 1.5rem;
 	background-image: url("https://cdn.usbrandcolors.com/images/logos/twitter-logo.svg");
-	background-size: contain;
 }
 
 .fa-facebook:before{
-	content: "";
-	display: inline-block;
-	width: 1.5rem;
-	height: 1.5rem;
 	background-image: url("https://cdn.usbrandcolors.com/images/logos/facebook-logo.svg");
-	background-size: contain;
 }
