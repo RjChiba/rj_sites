@@ -19,7 +19,7 @@
 
 	 h3 {
 		display: block;
-		width: calc(70% - 1rem);
+		width: calc(80% - 1rem);
 		margin-left: auto;
 		margin-bottom: 2rem;
 		padding-left: 1rem;
@@ -27,8 +27,8 @@
 	}
 
 	&__more {
-		width: 70%;
-		margin-left: 30%;
+		width: 80%;
+		margin-left: 20%;
 		text-align: right;}
 
 	&__element {
@@ -40,11 +40,11 @@
 		&__left {
 			margin: 0 1rem;
 			padding-right: 1rem;
-			width: calc(30% - 2rem);
+			width: calc(20% - 2rem);
 			text-align: right;}
 
 		&__right {
-			width: 70%;
+			width: 80%;
 
 			h4 {margin: 0;}
 
