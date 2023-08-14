@@ -121,27 +121,20 @@ a {
 	content: '”';
 }
 
-.r_container img {
-	object-fit: cover;
-	margin: 0 auto;
-	max-height: 70vh;
-}
-
-@media (max-width:1000px){
-	.r_container img {
-		padding: 0 10%;
-		max-height: 50vh;
-		width: 80%;
-	}	
-}
-
 .image {
-	width: 100%;
-	min-height: 50vh;
-	display: inline-flex;
+	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	align-content: center;
+}
+
+.image picture {
+	text-align: center;
+	display: block;
+}
+
+.image picture img {
+	height: 50vh;
 }
 
 .image p.img_description {
