@@ -13,8 +13,11 @@ p,
 li {
   color: black; }
 
-ul.no-type {
+.list--none {
   list-style-type: none; }
+
+.list--left {
+  padding-inline-start: 0; }
 
 li {
   margin-bottom: 1rem; }
@@ -24,22 +27,22 @@ h2 {
   font-weight: normal; }
 
 h1 {
-  font-size: 2.5rem; }
-
-h2 {
   font-size: 2.0rem; }
 
-h3 {
-  margin-top: 1rem;
-  margin-bottom: 0;
-  font-weight: normal; }
+h2 {
+  font-size: 1.5rem;
+  margin: 1rem 0 0 0; }
 
-.padding-left-1rem {
-  padding-left: 1rem; }
+h3 {
+  margin: 1rem 0 0 0;
+  font-weight: normal; }
 
 @media screen and (max-width: 1000px) {
   h1 {
-    font-size: 2rem; } }
+    font-size: 1.5rem; }
+
+  h2 {
+    font-size: 1.25rem; } }
 a {
   color: #165e83;
   text-decoration: none; }
@@ -93,21 +96,22 @@ header {
       border: 0px !important; }
       header li a {
         font-size: 0.75rem; } }
-.main {
-  position: relative;
-  z-index: 0; }
-  .main h1 {
-    padding-top: 5%;
-    padding-left: 10%;
-    margin: 0; }
-    @media screen and (max-width: 1000px) {
-      .main h1 {
-        padding-left: 0;
-        text-align: center; } }
+main {
+  min-height: calc(100vh - 14rem); }
 
 .container {
   width: 80%;
   margin: 0 10%; }
+  .container > * {
+    margin-left: 2rem; }
+  .container h2 {
+    margin-left: 0; }
+  @media screen and (max-width: 1000px) {
+    .container {
+      width: 90%;
+      margin: 0 5%; }
+      .container > * {
+        margin-left: 0; } }
 
 span.smallFont {
   font-size: 0.8rem;
@@ -202,16 +206,17 @@ span.smallFont {
         .timeline__item__content {
           max-width: calc(100% - 10rem); } }
 
-footer address {
+address {
   margin: 0 auto; }
-  footer address p {
+  address p {
     padding-left: 0.85rem;
     font-size: 0.85rem;
     margin: 0; }
-footer .copyrights {
+
+footer {
   margin: 2rem 0;
   height: 2rem; }
-  footer .copyrights p {
+  footer p {
     font-size: 0.8rem;
     height: 1rem;
     margin: auto;
