@@ -22,8 +22,12 @@ li {
 	color: black;
 }
 
-ul.no-type {
+.list--none {
 	list-style-type: none;
+}
+
+.list--left {
+	padding-inline-start: 0;
 }
 
 li {
@@ -36,26 +40,27 @@ h2 {
 }
 
 h1 {
-	font-size: 2.5rem;
-}
-
-h2 {
 	font-size: 2.0rem;
 }
 
+h2 {
+	font-size: 1.5rem;
+	margin: 1rem 0 0 0;
+}
+
 h3 {
-	margin-top: 1rem;
-	margin-bottom: 0;
+	margin: 1rem 0 0 0;
 	font-weight: normal;
 }
 
-.padding-left-1rem {
-	padding-left: 1rem; 
-}
 
 @media screen and (max-width:1000px) {
 	h1 {
-		font-size: 2rem;
+		font-size: 1.5rem;
+	}
+
+	h2 {
+		font-size: 1.25rem;
 	}
 	
 }
@@ -139,25 +144,30 @@ header {
 	
 }
 
-.main {
-	position: relative;
-	z-index: 0;
-
-	& h1 {
-		padding-top: 5%;
-		padding-left: 10%;
-		margin: 0;
-
-		@media screen and (max-width: 1000px) {
-			padding-left: 0;
-			text-align: center;
-		}
-	}
+main {
+	min-height: calc(100vh - 14rem);
 }
 
 .container {
 	width: 80%;
 	margin: 0 10%;
+
+	& > * {
+		margin-left: 2rem;
+	}
+
+	& h2 {
+		margin-left: 0;
+	}
+
+	@media screen and (max-width: 1000px){
+		width: 90%;
+		margin: 0 5%;
+
+		& > * {
+			margin-left: 0;
+		}
+	}
 }
 
 span.smallFont {
@@ -287,25 +297,23 @@ span.smallFont {
 	}
 }
 
+address {
+	margin: 0 auto;
+
+	& p {
+		padding-left: 0.85rem;
+		font-size: 0.85rem;
+		margin: 0;}
+}
+
 footer {
+	margin: 2rem 0;
+	height: 2rem;
 
-	& address {
-		margin: 0 auto;
-
-		& p {
-			padding-left: 0.85rem;
-			font-size: 0.85rem;
-			margin: 0;}
-	}
-
-	& .copyrights {
-		margin: 2rem 0;
-		height: 2rem;
-
-		& p {
-			font-size: 0.8rem;
-			height: 1rem;
-			margin:  auto;
-			text-align: center;}
+	& p {
+		font-size: 0.8rem;
+		height: 1rem;
+		margin:  auto;
+		text-align: center;
 	}
 }
