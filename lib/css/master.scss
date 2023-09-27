@@ -297,6 +297,42 @@ span.smallFont {
 	}
 }
 
+.newsitem {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-contnt: center;
+	padding: 2rem;
+
+	.l-news,
+	.r-news {
+		display: block;
+		width: 50%;
+	}
+
+	img {
+		width: 80%;
+		margin: 2rem 10% 0 10%;
+		object-fit: contain;
+	}
+
+	@media screen and (max-width: 1000px){
+		flex-direction: column;
+		padding: 2rem 0;
+
+		.l-news,
+		.r-news {
+			display: block;
+			width: 100%;
+		}
+
+		img {
+			margin: 1rem 10% 0 10%;
+		}
+	}
+}
+
+
 address {
 	margin: 0 auto;
 
