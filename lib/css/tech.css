@@ -13,12 +13,14 @@
   width: 100%;
   margin: 2rem 0; }
   .tech__product h3 {
+    width: 70%;
+    text-align: right;
     font-weight: normal;
-    padding-left: 2rem;
-    font: italic 1.2rem serif;
-    border-bottom: 1px solid;
-    border-image: linear-gradient(to right, #165e83 10%, white 80%);
-    border-image-slice: 1; }
+    font: italic 1.2rem serif; }
+  .tech__product .detail--normal {
+    width: 70%;
+    margin-right: 30%;
+    text-align: right; }
   .tech__product ul {
     padding-inline-start: 4rem;
     list-style: none;
@@ -27,6 +29,11 @@
   @media screen and (max-width: 1000px) {
     .tech__product {
       margin: 0; }
+      .tech__product h3 {
+        width: 90%;
+        margin: 1rem 5% 0rem 5%; }
+      .tech__product .detail--normal {
+        width: 90%; }
       .tech__product ul {
         padding-inline-start: 1rem; } }
 

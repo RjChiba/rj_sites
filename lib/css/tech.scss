@@ -31,12 +31,16 @@ $footerheight: 5rem;
 		margin: 2rem 0;
 
 		h3 {
+			width: 70%;
+			text-align: right;
 			font-weight: normal;
-			padding-left: 2rem;
 			font: italic 1.2rem serif;
-			border-bottom: 1px solid;
-			border-image: linear-gradient(to right, $maincolor 10%, white 80%);
-			border-image-slice: 1;
+		}
+
+		.detail--normal {
+			width: 70%;
+			margin-right: 30%;
+			text-align: right;
 		}
 
 		ul {
@@ -48,6 +52,14 @@ $footerheight: 5rem;
 
 		@media screen and (max-width: 1000px) {
 			margin: 0;
+
+			h3 {
+				width: 90%;
+				margin: 1rem 5% 0rem 5%;
+			}
+			.detail--normal {
+				width: 90%;
+			}
 
 			ul {
 				padding-inline-start: 1rem;
