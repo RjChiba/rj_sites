@@ -134,7 +134,8 @@ a {
 }
 
 .image picture img {
-	height: 50vh;
+	max-height: 50vh;
+	max-width: 90vw;
 }
 
 .image p.img_description {
