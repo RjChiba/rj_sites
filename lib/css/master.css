@@ -84,6 +84,15 @@ header .breadcrumb li {
   padding: 0 0.5rem;
   text-align: center;
 }
+header .breadcrumb li.current {
+  background-color: #05131a;
+  color: white;
+}
+@media screen and (max-width: 1000px) {
+  header .breadcrumb li {
+    width: auto;
+  }
+}
 header .breadcrumb li a {
   border-bottom: none;
 }
