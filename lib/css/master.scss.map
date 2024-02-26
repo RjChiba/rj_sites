@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AAQA,iBAGC;EADA,IAAK;IAAE,KAAK,EAAE,IAAI;AAGnB,qBAGC;EADA,IAAK;IAAC,KAAK,EAAE,kBAAkB;AAGhC,oBAGC;EADA,IAAK;IAAE,OAAO,EAAE,CAAC;AAGlB,oBAGC;EADA,IAAK;IAAE,WAAW,EAAE,iBAAoB;AAGzC,oBAGC;EADA,IAAK;IAAE,YAAY,EAAE,iBAAoB",
+"sources": ["animation.scss"],
+"names": [],
+"file": "master.scss"
+}
