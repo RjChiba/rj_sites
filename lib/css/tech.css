@@ -1,21 +1,5 @@
-.tech__container {
-  display: flex;
-  flex-direction: column;
-  width: 70%;
-  margin: 0 15%;
-}
-.tech__container h2 {
-  font-weight: normal;
-}
-@media screen and (max-width: 1000px) {
-  .tech__container {
-    width: 90%;
-    margin: 0 5%;
-  }
-}
 .tech__product {
   width: 100%;
-  margin: 2rem 1rem;
 }
 .tech__product__description {
   font-size: 0.8rem;
@@ -27,25 +11,9 @@
   font: italic 1.2rem serif;
   margin: 0;
 }
-.tech__product .detail--normal {
-  width: 70%;
-  margin-right: 30%;
-}
-.tech__product ul {
-  padding-inline-start: 4rem;
-  list-style: none;
-  line-height: 2rem;
-  color: gray;
-}
 @media screen and (max-width: 1000px) {
   .tech__product h3 {
     width: 90%;
-  }
-  .tech__product .detail--normal {
-    width: 90%;
-  }
-  .tech__product ul {
-    padding-inline-start: 1rem;
   }
 }
 
