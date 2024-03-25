@@ -9,8 +9,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<!-- reset.css destyle -->
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"/>
-	<link rel="stylesheet" type="text/css" href="/lib/css/master.css">
-	<link rel="stylesheet" type="text/css" href="/lib/css/tech.css">
+	<script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 	<title>IT - 千葉隆司のウェブサイト</title>
 	<style>
@@ -19,24 +18,24 @@
 		}
 	</style>
 </head>
-<body>
+<body class="font-[serif]">
 	<header id="header"></header>
-	<h1>IT</h1>
-	<main>
+	<main class="min-h-[calc(100vh-10rem)]">
+		<h1 class="text-4xl p-8">IT</h1>
 		<div class="container">
-			<div class="panel">
-				<div class="panel__header">
-					<h2>プロダクト</h2>
+			<div class="w-10/12 mx-auto pb-4">
+				<div class="p-1 border-b border-slate-950">
+					<h2 class="text-2xl">プロダクト</h2>
 				</div>
-				<div class="panel__main">
-					<div class="tech__product">
-						<span class="tech__product__description">東北大学理学研究科 物理学専攻</span> 
-						<h3>原子核理論研究室 ウェブサイト</h3>
-						<table class="panel__table">
+				<div class="w-full">
+					<div class="w-full py-4">
+						<span class="text-sm">東北大学理学研究科 物理学専攻</span> 
+						<h3 class="text-xl">原子核理論研究室 ウェブサイト</h3>
+						<table class="table-fixed border-collapse">
 							<tbody>
 								<tr>
-									<th>言語</th>
-									<td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">言語</th>
+									<td class="p-2 min-w-40">
 										HTML5<i class="devicon-html5-plain colored"></i>,
 										CSS3<i class="devicon-css3-plain colored"></i>,
 										SASS<i class="devicon-sass-original colored"></i>,
@@ -46,25 +45,25 @@
 									</td>
 								</tr>
 								<tr>
-									<th>開発主体</th>
-									<td>原子核理論研究室</td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">開発主体</th>
+									<td class="p-2 min-w-40">原子核理論研究室</td>
 								</tr>
 								<tr>
-									<th>リンク</th>
-									<td><a href="http://www.nucl.phys.tohoku.ac.jp" target="brank">Website</a></td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">リンク</th>
+									<td class="p-2 min-w-40"><a class="border-b border-slate-950 hover:border-slate-500 hover:text-slate-500" href="http://www.nucl.phys.tohoku.ac.jp" target="brank">Website</a></td>
 								</tr>
 							</tbody>
 						</table>
 					</div>
 				</div>
-				<div class="panel__main">
-					<div class="tech__product">
-						<h3>満洲開拓資料館 ウェブサイト</h3>
-						<table class="panel__table">
+				<div class="w-full">
+					<div class="w-full py-4">
+						<h3 class="text-xl">満洲開拓資料館 ウェブサイト</h3>
+						<table class="table-fixed border-collapse">
 							<tbody>
 								<tr>
-									<th>言語</th>
-									<td>HTML5<i class="devicon-html5-plain colored"></i>,
+									<th class="p-2 min-w-40 font-bold text-slate-950">言語</th>
+									<td class="p-2 min-w-40">HTML5<i class="devicon-html5-plain colored"></i>,
 										CSS3<i class="devicon-css3-plain colored"></i>,
 										SASS<i class="devicon-sass-original colored"></i>,
 										JavaScript<i class="devicon-javascript-plain colored"></i>,
@@ -72,60 +71,60 @@
 									</td>
 								</tr>
 								<tr>
-									<th>開発主体</th>
-									<td>満洲開拓資料館</td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">開発主体</th>
+									<td class="p-2 min-w-40">満洲開拓資料館</td>
 								</tr>
 								<tr>
-									<th>リンク</th>
-									<td><a href="https://www.mus-manchuria.com/" target="brank">Website</a></td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">リンク</th>
+									<td class="p-2 min-w-40"><a class="border-b border-slate-950 hover:border-slate-500 hover:text-slate-500" href="https://www.mus-manchuria.com/" target="brank">Website</a></td>
 								</tr>
 							</tbody>
 						</table>
 					</div>
 				</div>
-				<div class="panel__main">
-					<div class="tech__product">
-						<h3>SlackMsgSaver</h3>
-						<table class="panel__table">
+				<div class="w-full">
+					<div class="w-full py-4">
+						<h3 class="text-xl">SlackMsgSaver</h3>
+						<table class="table-fixed border-collapse">
 							<tbody>
 								<tr>
-									<th>言語</th>
-									<td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">言語</th>
+									<td class="p-2 min-w-40">
 										Google Apps Script<i class="devicon-google-plain colored"></i>
 									</td>
 								</tr>
 								<tr>
-									<th>開発主体</th>
-									<td>個人</td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">開発主体</th>
+									<td class="p-2 min-w-40">個人</td>
 								</tr>
 								<tr>
-									<th>リンク</th>
-									<td><a href="https://github.com/RjChiba/slackMsgSaver" target="brank">GitHub</a></td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">リンク</th>
+									<td class="p-2 min-w-40"><a class="border-b border-slate-950 hover:border-slate-500 hover:text-slate-500" href="https://github.com/RjChiba/slackMsgSaver" target="brank">GitHub</a></td>
 								</tr>
 							</tbody>
 						</table>
 					</div>
 				</div>
-				<div class="panel__main">
-					<div class="tech__product">
-						<span class="tech__product__description">新型コロナウイルス感染症 情報配信Bot</span>
-						<h3>COVID19 Japan Info.</h3>
-						<table class="panel__table">
+				<div class="w-full">
+					<div class="w-full py-4">
+						<span class="text-sm">新型コロナウイルス感染症 情報配信Bot</span>
+						<h3 class="text-xl">COVID19 Japan Info.</h3>
+						<table class="table-fixed border-collapse">
 							<tbody>
 								<tr>
-									<th>言語</th>
-									<td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">言語</th>
+									<td class="p-2 min-w-40">
 										Python3<i class="devicon-python-plain colored"></i>,
 										Google Apps Script<i class="devicon-google-plain colored"></i>
 									</td>
 								</tr>
 								<tr>
-									<th>開発主体</th>
-									<td>個人</td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">開発主体</th>
+									<td class="p-2 min-w-40">個人</td>
 								</tr>
 								<tr>
-									<th>リンク</th>
-									<td><a href="/tech/covid19japaninfo.html">詳細ページ</a></td>
+									<th class="p-2 min-w-40 font-bold text-slate-950">リンク</th>
+									<td class="p-2 min-w-40"><a class="border-b border-slate-950 hover:border-slate-500 hover:text-slate-500" href="/tech/covid19japaninfo.html">詳細ページ</a></td>
 								</tr>
 							</tbody>
 						</table>
@@ -135,11 +134,9 @@
 		</div>
 	</main>
 
-	<footer>
-		<div class="copyrights">
-			<p>Rj.CHIBA</p>
-			<p>2022 (C) All Copyrights Reserved</p>
-		</div>
+	<footer class="h-16 w-screen flex flex-col content-center justify-center">
+		<p class="text-center">Rj.CHIBA</p>
+		<p class="text-center">2022 (C) All Copyrights Reserved</p>
 	</footer>
 </body>
 </html>
