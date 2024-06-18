@@ -5,7 +5,7 @@ let windowHalfY = window.innerHeight / 2;
 
 // シーンを追加 
 const scene = new THREE.Scene(); 
-scene.background = new THREE.Color(0x000000); 
+scene.background = new THREE.Color(); 
 
 // ライトを追加 
 // 環境光 
@@ -59,7 +59,7 @@ objLoader.load(OBJFILE, (obj) => {
     if ( child instanceof THREE.Mesh ) {
       child.material = material;
       child.material.transparent = true;
-      child.material.opacity = 0.1;
+      child.material.opacity = 0.5;
       child.geometry.center();
       objheight = child.geometry.boundingBox.min.z;
     }
