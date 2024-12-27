@@ -1,0 +1,128 @@
+[
+	{
+		"subject": ["物理学", "学術論文"],
+		"title": "Isospin QCD as a laboratory for dense QCD",
+		"creator": ["Toru Kojo", "Daiki Suenaga", "Ryuji Chiba"],
+		"seeAlso": [
+			{
+				"literal": "Universe 2024, 10, 293.",
+				"resource": "https://doi.org/10.3390/universe10070293"
+			},
+			{
+				"literal": "arXiv:2406.11059 [hep-ph]",
+				"resource": "https://arxiv.org/abs/2406.11059"
+			}
+		]
+	},
+	{
+		"subject": ["物理学", "学術論文"],
+		"title": "Thermal effects on sound velocity peak and conformality in isospin QCD",
+		"creator": ["Ryuji Chiba", "Toru Kojo", "Daiki Suenaga"],
+		"seeAlso": [
+			{
+				"literal": "Phys. Rev. D 110, 054037",
+				"resource": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.110.054037"
+			},
+			{
+				"literal": "arXiv:2403.02538 [hep-ph]",
+				"resource": "https://arxiv.org/abs/2403.02538"
+			}
+		]
+	},
+	{
+		"subject": ["物理学", "学術論文"],
+		"title": "Sound velocity peak and conformality in isospin QCD",
+		"creator": ["Ryuji Chiba", "Toru Kojo"],
+		"seeAlso": [
+			{
+				"literal": "Phys. Rev. D 109, 076006",
+				"resource": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.109.076006"
+			},
+			{
+				"literal": "arXiv:2304.13920 [hep-ph]",
+				"resource": "https://arxiv.org/abs/2304.13920"
+			}
+		]
+	},
+	{
+		"subject": ["物理学", "学術論文", "修士論文"],
+		"title": "Analysis of QCD at finite isospin density: on the relationship between quark degrees of freedom in hadrons and equation of state",
+		"creator": ["Ryuji Chiba"],
+		"seeAlso": [
+			{
+				"literal": "arXiv:2404.12397 [hep-ph]",
+				"resource": "https://arxiv.org/abs/2404.12397"
+			},
+			{
+				"literal": "Japanese abstract (Tohoku University Repository)",
+				"resource": "https://tohoku.repo.nii.ac.jp/records/2001528"
+			}
+		]
+	},
+	{
+        "subject": ["物理学", "口頭発表"],
+        "title": "QCD物質の音速のピーク構造と高密度極限 quark mesonモデルによる解析",
+        "creator": ["Rj.Chiba", "Toru Kojo"],
+        "seeAlso": [
+            {
+                "literal": "KEK研究会 「熱場の量子論とその応用」, Aug. 28-30, 2023 (Day2)",
+                "resource": "https://www.riise.hiroshima-u.ac.jp/TQFT/html2023/tqft2023.html"
+            }
+        ]
+    },
+    {
+        "subject": ["物理学", "口頭発表"],
+        "title": "Sound velocity peak and conformality in isospin QCD",
+        "creator": ["Rj.Chiba", "Toru Kojo"],
+        "seeAlso": [
+            {
+                "literal": "RIKEN-Tohoku Joint Workshop, RIKEN, May. 11-12, 2023 (Day1)",
+                "resource": ""
+            }
+        ]
+    },
+    {
+        "subject": ["物理学", "MISC", "セミナー"],
+        "title": "Analysis of QCD at finite isospin density: on the relationship between quark degrees of freedom in hadrons and equation of state",
+        "creator": ["Rj.Chiba", "Toru Kojo"],
+        "seeAlso": [
+            {
+                "literal": "原子核理論セミナーNo.302, 東北大学 原子核理論研究室, Dec. 19, 2023",
+                "resource": ""
+            }
+        ]
+    },
+    {
+        "subject": ["物理学", "MISC", "セミナー"],
+        "title": "アイソスピンQCDにおける音速のピーク構造と高密度極限",
+        "creator": ["Rj.Chiba", "Toru Kojo"],
+        "seeAlso": [
+            {
+                "literal": "原子核理論セミナーNo.294, 東北大学 原子核理論研究室, Jul. 7, 2023",
+                "resource": ""
+            }
+        ]
+    },
+    {
+        "subject": ["物理学", "MISC", "セミナー"],
+        "title": "中性子星の物理学 〜古典力学から量子論・相対論まで〜",
+        "creator": ["千葉隆司"],
+        "seeAlso": [
+            {
+                "literal": "理学研究科・理学部 キャンパスライフ支援室 理学の交差点（2023年6月22日）",
+                "resource": ""
+            }
+        ]
+    },
+    {
+        "subject": ["物理学", "MISC", "寄稿"],
+        "title": "物理学で扱える天体~中性子星~",
+        "creator": ["千葉隆司"],
+        "seeAlso": [
+            {
+                "literal": "物理の会 月報 Vol.9（2022年12月）",
+                "resource": "/pdf/phys/月報_Vol.9_2022年12月.pdf"
+            }
+        ]
+    }
+]
