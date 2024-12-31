@@ -13,7 +13,9 @@ export default function Header() {
 			<div className="sticky top-0 left-0 w-full max-h-[4rem]">
 				<div className="flex flex-row justify-between items-center px-4 py-2 bg-athena-900 text-white">
 					<div className="flex flex-row">
-						<img src="/img/face.jpg" alt="" className="clip--circle w-[40px] aspect-square object-cover"/>
+						<a href="/">
+							<img src="/img/face.jpg" alt="" className="clip--circle w-[40px] aspect-square object-cover"/>
+						</a>
 						<h2 className="hidden sm:block text-2xl leading-[40px] px-4">Ryuji Chiba</h2>
 					</div>
 					<div className="hidden sm:block flex flex-row gap-4">
