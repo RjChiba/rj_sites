@@ -1,6 +1,5 @@
 'use client';
 import React from 'react';
-
 import UserHeader from 'src/app/components/UserHeader.jsx';
 import LinkChip from 'src/app/components/LinkChip.jsx';
 import Separator from 'src/app/components/Separator.jsx';
@@ -31,6 +30,7 @@ export default function Home() {
           <h2 className="text-xl text-center">System Engineer / Web Creator</h2>
         </div>
       </div>
+      <UserHeader />
       <div className="w-full grid grid-cols-12 bg-athena-900">
         <div className="w-full col-start-2 col-span-10 pt-8 pb-4">
           {/*<ul className="flex flex-row justify-center item-center gap-8">*/}

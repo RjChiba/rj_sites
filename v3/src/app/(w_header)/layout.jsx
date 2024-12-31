@@ -1,8 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "src/app/globals.css";
-
-import UserHeader from 'src/app/components/UserHeader';
-import UserFooter from 'src/app/components/UserFooter';
+import UserHeader from 'src/app/components/UserHeader.jsx';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
