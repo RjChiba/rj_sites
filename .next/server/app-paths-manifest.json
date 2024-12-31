@@ -1,0 +1,7 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/sendaimura2022/page": "app/sendaimura2022/page.js",
+  "/(w_header)/output/[tag]/page": "app/(w_header)/output/[tag]/page.js",
+  "/(w_header)/outreach/[tag]/page": "app/(w_header)/outreach/[tag]/page.js"
+}
