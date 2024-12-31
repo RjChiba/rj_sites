@@ -8,7 +8,7 @@ import Topic from 'src/app/components/Topic.jsx';
 export default function Home() {
   return (
     <>
-      <div className="w-full h-[100vh] p-4 bg-gray-100 flex flex-col gap-8 items-center justify-center">
+      <div className="w-full h-[100vh] p-4 bg-gray-100 flex flex-col gap-8 items-center justify-center bg-[url('/img/hero2.jpg')] bg-cover bg-center text-white">
         <div className="w-full grid grid-cols-12">
           <h1 className="text-6xl sm:text-7xl col-start-2 sm:col-start-3 leading-normal tracking-wider opacity-[0.6]">
             Empower
