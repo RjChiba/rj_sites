@@ -4,12 +4,16 @@ import HorList from 'src/app/(w_header)/components/HorList';
 import dataset from 'src/app/(w_header)/data/outreach.json';
 import Separator from 'src/app/components/Separator';
 
-export default function Output() {
+export default function Output({params}) {
 
 	const list = [
-		<a className="" href="/outreach/all/">すべて</a>,
-		<a className="" href="/outreach/media/">メディア</a>,
+		"すべて",
+		"メディア",
 	];
+
+	const { tag } = React.use(params);
+	const decodedTag = decodeURI(tag);
+	const filtered = decodedTag == "すべて" ? dataset : dataset.filter(data => data.subject.includes(decodedTag));
 
 	return (
 		<div className="grid grid-cols-12 mt-4">
@@ -19,7 +23,7 @@ export default function Output() {
 				<HorList list={list}/>
 			</div>
 			<div className="col-start-2 sm:col-start-3 col-span-10 sm:col-span-8 my-8 flex flex-col gap-4">
-				{dataset.map((data, i) => (
+				{filtered.map((data, i) => (
 					<div key={i} className="w-full px-4 sm:px-8 py-4 bg-white rounded-xl shadow-md">
 						<p className="my-1 text-base text-teal-800">{data.subject.join(" / ")}</p>
 						<p className="my-1 text-xl font-bold">{data.title}</p>

@@ -19,7 +19,9 @@ export default function HorList({list}) {
 				<ul className="flex flex-row justify-center item-center gap-8">
 					{list.map((item, index) => {
 						return (
-							<li className="pointer" key={index}>{item}</li>
+							<li className="pointer" key={index}>
+								<a href={`./${item}/`}>{item}</a>
+							</li>
 						);
 					})}
 				</ul>
