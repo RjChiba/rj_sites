@@ -9,6 +9,9 @@ export default function Output({params}) {
 	const list = [
 		"すべて",
 		"メディア",
+		"執筆",
+		"編集",
+		"講演"
 	];
 
 	const { tag } = React.use(params);
