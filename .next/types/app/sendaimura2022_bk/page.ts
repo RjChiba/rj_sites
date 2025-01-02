@@ -1,8 +1,8 @@
-// File: /Users/rjchiba/Sites/rj-chiba/src/app/sendaimura2022/page.jsx
-import * as entry from '../../../../src/app/sendaimura2022/page.js'
+// File: /Users/rjchiba/Sites/rj-chiba/src/app/sendaimura2022_bk/page.jsx
+import * as entry from '../../../../src/app/sendaimura2022_bk/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
-type TEntry = typeof import('../../../../src/app/sendaimura2022/page.js')
+type TEntry = typeof import('../../../../src/app/sendaimura2022_bk/page.js')
 
 type SegmentParams<T extends Object = any> = T extends Record<string, any>
   ? { [K in keyof T]: T[K] extends string ? string | string[] | undefined : never }
