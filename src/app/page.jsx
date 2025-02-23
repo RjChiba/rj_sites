@@ -99,6 +99,11 @@ export default function Home() {
           <Separator sx="border-2 border-white"/>
           <div className="p-2 sm:p-8">
             <h3 className="text-2xl py-2 tracking-wider">Career Highlight</h3>
+            <p className="py-2 sm:py-0 sm:leading-9">2024.03
+              <span className="hidden sm:inline"> : </span>
+              <span className="inline sm:hidden"><br/></span>
+              東北大学理学研究科 物理学専攻 修士（理学）
+            </p>
             <p className="py-2 sm:py-0 sm:leading-9">2022.04 ~ 2024.03
               <span className="hidden sm:inline"> : </span>
               <span className="inline sm:hidden"><br/></span>
@@ -108,11 +113,6 @@ export default function Home() {
               <span className="hidden sm:inline"> : </span>
               <span className="inline sm:hidden"><br/></span>
               東北大学課外・ボランティア活動支援センター<wbr/>（学生スタッフ・准職員）
-            </p>
-            <p className="py-2 sm:py-0 sm:leading-9">2024.03
-              <span className="hidden sm:inline"> : </span>
-              <span className="inline sm:hidden"><br/></span>
-              東北大学理学研究科 物理学専攻 修士（理学）
             </p>
             <p className="py-2 sm:py-0 sm:leading-9">2022.03
               <span className="hidden sm:inline"> : </span>
