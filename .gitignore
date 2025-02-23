@@ -6,6 +6,7 @@
 
 # node system
 /node_modules
+.next
 
 # tailwindcss system
 tailwind.config.js
