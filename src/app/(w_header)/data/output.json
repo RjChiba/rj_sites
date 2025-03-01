@@ -223,5 +223,115 @@
     			"resource": "/pdf/sendai/昭和初期の仙台における商工失業者.pdf"
     		}
     	]
-    }
+    },
+	{
+		"subject": ["移民政策", "メディア"],
+		"title": "「なぜ父は祖父と話すとき中国語なのか」自分のルーツは満州“仙台村”だった 22歳青年の葛藤と決意とは",
+		"creator": [""],
+		"date": "2022年08月16日",
+		"seeAlso": [
+			{
+				"literal": "ｔｂｃ東北放送「Nスタみやぎ」",
+				"resource": "https://newsdig.tbs.co.jp/articles/-/126254"
+			}
+		]
+	},
+	{
+		"subject": ["移民政策", "メディア"],
+		"title": "7月9日の戦災復興展でのコメントが記事の一部として掲載されました",
+		"creator": ["河北新報社"],
+		"date": "2022年07月10日",
+		"seeAlso": []
+	},
+	{
+		"subject": ["物理学","講演"],
+		"title": "理学の交差点（2023年6月22日）「中性子星の物理学 〜古典力学から量子論・相対論まで〜」",
+		"creator": ["東北大学理学研究科・理学部 キャンパスライフ支援室"],
+		"date": "2023年06月22日",
+		"seeAlso": []
+	},
+	{
+		"subject": ["物理学","執筆"],
+		"title": "月報 Vol.9（2022年12月）「物理学で扱える天体~中性子星~」",
+		"creator": ["東北大学物理の会"],
+		"date": "2022年12月",
+		"seeAlso": [
+			{
+				"literal": "月報 Vol.9（2022年12月）「物理学で扱える天体~中性子星~」",
+				"resource": "https://rjchiba.vercel.app/pdf/phys/月報_Vol.9_2022年12月.pdf"
+			}
+		]
+	},
+	{
+		"subject": ["物理学","一部執筆"],
+		"title": "東北大学 理学部案内 2023",
+		"creator": ["東北大学 大学院理学研究科・理学部"],
+		"date": "2023年",
+		"seeAlso": [
+			{
+				"literal": "東北大学 理学部案内 2023",
+				"resource": "https://www.sci.tohoku.ac.jp/about/pdf/sci_annai2023.pdf"
+			}
+		]
+	},
+	{
+		"subject": ["ボランティア", "一部執筆"],
+		"title": "2019年度ボランティアセンター 紀要",
+		"creator": ["東北大学 課外・ボランティア活動支援センター"],
+		"date": "2019年",
+		"seeAlso": [
+			{
+				"literal": "2019年度ボランティアセンター 紀要",
+				"resource": "https://sites.google.com/view/vol-tohoku/publication/bulletin"
+			}
+		]
+	},
+	{
+		"subject": ["企画", "編集"],
+		"title": "「戦中戦後の仙臺を歩く〜仙臺と歴史の道標〜」",
+		"creator": ["個人"],
+		"date": "2023年",
+		"seeAlso": [
+			{
+				"literal": "「戦中戦後の仙臺を歩く〜仙臺と歴史の道標〜」",
+				"resource":"https://rjchiba.vercel.app/pdf/news/戦中戦後の仙臺を歩く〜仙臺と歴史の道標〜.pdf"
+			}
+		]
+	},
+	{
+		"subject": ["ボランティア", "編集"],
+		"title": "Volunteer Seminar Journal Vol.18",
+		"creator": ["東北大学 課外・ボランティア活動支援センター"],
+		"date": "2022年",
+		"seeAlso": [
+			{
+				"literal": "Volunteer Seminar Journal Vol.18",
+				"resource":"https://sites.google.com/view/vol-tohoku/publication/journal"
+			}
+		]
+	},
+	{
+		"subject": ["移民政策", "企画", "編集"],
+		"title": "ウェブ記事「満洲仙台村 80年間の記憶 1942-2022」",
+		"creator": ["個人"],
+		"date": "2022年",
+		"seeAlso": [
+			{
+				"literal": "ウェブ記事「満洲仙台村 80年間の記憶 1942-2022」",
+				"resource":"https://rjchiba.vercel.app/sendaimura2022/"
+			}
+		]
+	},
+	{
+		"subject": ["ボランティア", "編集"],
+		"title": "Volunteer Seminar Journal Vol.17",
+		"creator": ["東北大学 課外・ボランティア活動支援センター"],
+		"date": "2021年",
+		"seeAlso": [
+			{
+				"literal": "Volunteer Seminar Journal Vol.17",
+				"resource":"https://sites.google.com/view/vol-tohoku/publication/journal"
+			}
+		]
+	}
 ]

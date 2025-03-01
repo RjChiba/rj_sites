@@ -21,7 +21,6 @@ export default function Header() {
 					<div className="hidden sm:block flex flex-row gap-4">
 						<a href="/" className="mx-2">トップページ</a>
 						<a href="/output/すべて" className="mx-2">アウトプット</a>
-						<a href="/outreach/すべて" className="mx-2">アウトリーチ</a>
 					</div>
 					<div className="block sm:hidden">
 						<button
@@ -36,7 +35,6 @@ export default function Header() {
 					<ul className="flex flex-col gap-4 bg-athena-900 text-white p-2">
 						<li><a href="/" className="block text-end mx-2">トップページ</a></li>
 						<li><a href="/output/すべて" className="block text-end mx-2">アウトプット</a></li>
-						<li><a href="/outreach/すべて" className="block text-end mx-2">アウトリーチ</a></li>
 					</ul>
 				</div>
 			</div>

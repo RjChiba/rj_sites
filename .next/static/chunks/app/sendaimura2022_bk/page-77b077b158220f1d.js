@@ -1,1 +1,0 @@
-(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[816],{8915:(e,n,s)=>{Promise.resolve().then(s.bind(s,3921))},3921:(e,n,s)=>{"use strict";function i(){window.location.href="/sendaimura2022/index.html"}s.r(n),s.d(n,{default:()=>i}),s(2115)}},e=>{var n=n=>e(e.s=n);e.O(0,[441,517,358],()=>n(8915)),_N_E=e.O()}]);
