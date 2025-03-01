@@ -1,4 +1,0 @@
-{
-  "/page": "app/page.js",
-  "/(w_header)/output/[tag]/page": "app/(w_header)/output/[tag]/page.js"
-}
