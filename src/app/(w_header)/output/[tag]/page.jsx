@@ -25,29 +25,31 @@ export default function Output({params}) {
 	return (
 		<div className="grid grid-cols-12 mt-4">
 			<div className="col-start-2 col-span-10 mt-4">
-				<h1 className="text-4xl">Outputs</h1>
-				<Separator sx="border-2 border-black my-4"/>
+				<h1 className="text-4xl font-serif font-normal">Outputs</h1>
+				<Separator sx="border-b border-gray-400 my-4"/>
 			</div>
 			<div className="col-start-2 col-span-10 sm:col-start-2 sm:col-span-2 my-8">
 				<VertList list={count}/>
 			</div>
-			<div className="col-start-2 col-span-10 sm:col-start-4 sm:col-span-8 my-8 flex flex-col gap-4">
+			<div className="col-start-2 col-span-10 sm:col-start-4 sm:col-span-8 my-8 flex flex-col">
 				{filtered.map((data, i) => (
-					<div key={i} className="w-full px-4 sm:px-8 py-4 bg-white rounded-xl shadow-md">
-						<p className="my-1 text-base text-teal-800">{data.subject.join(" / ")}</p>
-						<p className="my-1 text-xl font-bold">{data.title}</p>
-						<p className="my-1 text-base">{data.creator.join(", ")}</p>
-						{data.seeAlso.map((see, j) => (
-							<p key={j}>
-								<a 
-									className="my-1 text-base underline underline-offset-4" 
-									href={see.resource}
-									target="_blank"
-								>
-									{see.literal}
-								</a>
-							</p>
-						))}
+					<div key={i} className="w-full px-4 sm:px-8 py-6 border-b border-gray-300">
+						<p className="mb-1 text-sm font-serif text-gray-600">{data.subject.join(" / ")}</p>
+						<p className="mb-2 text-xl font-serif font-semibold">{data.title}</p>
+						<p className="mb-3 text-base font-serif text-gray-800">{data.creator.join(", ")}</p>
+						<div className="pl-4 border-l-2 border-gray-200">
+							{data.seeAlso.map((see, j) => (
+								<p key={j} className="mb-1">
+									<a 
+										className="text-base font-serif text-gray-700 hover:text-black" 
+										href={see.resource}
+										target="_blank"
+									>
+										{see.literal}
+									</a>
+								</p>
+							))}
+						</div>
 					</div>
 				))}
 			</div>

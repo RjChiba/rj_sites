@@ -3,10 +3,19 @@ import React from 'react';
 
 export default function LinkChip({href, target, imgSrc, imgAlt, text}) {
 	return (
-		<div className={"rounded rounded-4 w-36 h-9 bg-athena-100"}>
-			<a href={href} className="flex flex-row px-2 h-9 w-36 gap-1 justify-start content-center" target={target}>
-				<img src={imgSrc} alt={imgAlt} className="my-auto h-8"/>
-	              <span className="align-middle leading-9">{text}</span>
+		<div className="font-serif rounded-lg w-auto md:w-36 py-1 bg-athena-100 shadow-md">
+			<a 
+				href={href} 
+				className="flex flex-row px-3 py-1 w-auto md:w-36 gap-2 items-center" 
+				target={target}
+				rel="noopener noreferrer"
+			>
+				<img 
+					src={imgSrc} 
+					alt={imgAlt} 
+					className="h-6 transition-transform duration-300 group-hover:scale-110 w-auto"
+				/>
+				<span className="font-medium text-athena-900 hidden md:inline">{text}</span>
 			</a>
 		</div>
 	)
