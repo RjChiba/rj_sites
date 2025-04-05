@@ -1,5 +1,6 @@
 'use client';
 import React from 'react';
+import Separator from 'src/app/components/Separator.jsx';
 
 // Single reusable Topic component
 function TopicItem({ title, subtitle, items }) {
@@ -7,18 +8,19 @@ function TopicItem({ title, subtitle, items }) {
 
   return (
     <div className="p-4 sm:p-10 bg-athena-800/50 my-6 rounded-lg shadow-lg">
-      <h3 className="text-2xl sm:text-3xl py-2 tracking-wider font-bold mb-4 border-b border-teal-500/30 pb-2">
+      <h3 className="text-4xl font-serif font-normal mb-4">
         {title}
-        <span className="text-sm text-gray-400"> ({subtitle})</span>
+        <span className="text-sm text-gray-400 font-serif"> ({subtitle})</span>
       </h3>
+      <Separator sx="border-b border-gray-400 my-4"/>
 
       <div className="space-y-4 pl-6">
         {items.map((item, index) => (
           <div className="timeline-item" key={index}>
-            <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+            <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
               {item.heading}
             </p>
-            <p className="text-gray-400">{item.description}</p>
+            <p className="text-gray-400 font-serif">{item.description}</p>
           </div>
         ))}
       </div>
@@ -91,7 +93,8 @@ export default function Topic() {
 
   return (
     <>
-      <h2 className="text-4xl sm:text-5xl text-left font-bold pt-10">Interests & Skills</h2>
+      <h2 className="text-4xl font-serif font-normal pt-10">Interests & Skills</h2>
+      <Separator sx="border-b border-gray-400 my-4"/>
       {topicData.map((topic, index) => (
         <TopicItem
           key={index}

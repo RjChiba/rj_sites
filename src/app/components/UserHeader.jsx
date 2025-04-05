@@ -10,7 +10,7 @@ export default function Header() {
 
 	return (
 		<>
-			<div className="sticky top-0 left-0 w-full max-h-[4rem]">
+			<div className="font-serif sticky top-0 left-0 w-full max-h-[4rem]">
 				<div className="flex flex-row justify-between items-center px-4 py-2 bg-athena-900 text-white">
 					<div className="flex flex-row">
 						<a href="/">

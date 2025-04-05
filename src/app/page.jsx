@@ -23,15 +23,15 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60 z-0"></div>
         
         <div className="relative z-10 w-full grid grid-cols-12 animate-on-load opacity-0 transition-all duration-700">
-          <h1 className="text-6xl sm:text-7xl col-start-2 sm:col-start-3 leading-normal tracking-wider font-bold text-shadow">
-            <span className="block hover:text-teal-300 transition-colors duration-300">Empower</span>
-            <span className="block hover:text-teal-300 transition-colors duration-300">Through</span>
-            <span className="block hover:text-teal-300 transition-colors duration-300">Technology</span>
+          <h1 className="text-6xl sm:text-7xl col-start-2 sm:col-start-3 leading-normal tracking-wider font-serif font-bold text-shadow">
+            <span className="block">Empower</span>
+            <span className="block">Through</span>
+            <span className="block">Technology</span>
           </h1>
         </div>
         
         <div className="relative z-10 w-full animate-on-load opacity-0 transition-all duration-700">
-          <h2 className="text-xl sm:text-2xl text-center font-light tracking-wide">
+          <h2 className="text-xl sm:text-2xl text-center font-serif font-light tracking-wide">
             社会全体の課題をITで解決し
             <br/>一人ひとりの尊厳が守られる持続可能な社会を作る
           </h2>
@@ -49,8 +49,8 @@ export default function Home() {
         </div>
         
         <div className="relative z-10 w-full flex flex-col py-4 items-center justify-center gap-4 animate-on-load opacity-0 transition-all duration-700">
-          <h1 className="text-5xl sm:text-6xl text-center font-bold">Ryuji Chiba</h1>
-          <h2 className="text-xl sm:text-2xl text-center font-light tracking-wider">System Engineer / Web Creator</h2>
+          <h1 className="text-5xl sm:text-6xl text-center font-serif font-bold">Ryuji Chiba</h1>
+          <h2 className="text-xl sm:text-2xl text-center font-serif font-light tracking-wider">System Engineer / Product Designer</h2>
         </div>
       </div>
       <style jsx global>{`
@@ -92,16 +92,17 @@ export default function Home() {
         <div className="col-start-2 col-span-10 py-8 text-white">
           <Separator sx="border-2 border-white"/>
           <div className="p-4 sm:p-10 bg-athena-800/50 my-6 rounded-lg shadow-lg">
-            <h3 className="text-2xl sm:text-3xl py-2 tracking-wider font-bold mb-4 border-b border-teal-500/30 pb-2">Current Position</h3>
+            <h3 className="text-4xl font-serif font-normal mb-4">Current Position</h3>
+            <Separator sx="border-b border-gray-400 my-4"/>
             <div className="space-y-4 pl-6">
               <div className="timeline-item">
-                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
                   <span className="font-semibold text-teal-300 mr-4">2024.04〜</span>
                   <span className="flex-1">■■■ Co., Ltd. システムエンジニア</span>
                 </p>
               </div>
               <div className="timeline-item">
-                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
                   <span className="font-semibold text-teal-300 mr-4">2021.12〜</span>
                   <span className="flex-1">満洲開拓資料館 ディレクター</span>
                 </p>
@@ -112,34 +113,35 @@ export default function Home() {
           <Separator sx="border-2 border-white"/>
           
           <div className="p-4 sm:p-10 bg-athena-800/50 my-6 rounded-lg shadow-lg">
-            <h3 className="text-2xl sm:text-3xl py-2 tracking-wider font-bold mb-4 border-b border-teal-500/30 pb-2">Career Highlight</h3>
+            <h3 className="text-4xl font-serif font-normal mb-4">Career Highlight</h3>
+            <Separator sx="border-b border-gray-400 my-4"/>
             <div className="space-y-4 pl-6">
               <div className="timeline-item">
-                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
                   <span className="font-semibold text-teal-300 mr-4">2024.03</span>
                   <span className="flex-1">東北大学理学研究科 物理学専攻 修士（理学）</span>
                 </p>
               </div>
               <div className="timeline-item">
-                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
                   <span className="font-semibold text-teal-300 mr-4">2022.04 ~ 2024.03</span>
                   <span className="flex-1">東北大学大学院理学研究科・理学部<wbr/>キャンパスライフ支援室 TA</span>
                 </p>
               </div>
               <div className="timeline-item">
-                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
                   <span className="font-semibold text-teal-300 mr-4">2022.03</span>
                   <span className="flex-1">東北大学理学部 物理学科 卒業</span>
                 </p>
               </div>
               <div className="timeline-item">
-                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
                   <span className="font-semibold text-teal-300 mr-4">2018.04 ~ 2024.03</span>
                   <span className="flex-1">東北大学課外・ボランティア活動支援センター<wbr/>（学生スタッフ・准職員）</span>
                 </p>
               </div>
               <div className="timeline-item">
-                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center">
+                <p className="py-2 sm:py-0 sm:leading-9 flex flex-col sm:flex-row sm:items-center font-serif">
                   <span className="font-semibold text-teal-300 mr-4">2018.03</span>
                   <span className="flex-1">富山県立高岡高等学校 理数科学科 卒業</span>
                 </p>

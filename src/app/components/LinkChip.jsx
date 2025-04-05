@@ -3,7 +3,7 @@ import React from 'react';
 
 export default function LinkChip({href, target, imgSrc, imgAlt, text}) {
 	return (
-		<div className="rounded-lg w-auto md:w-36 py-1 bg-gradient-to-r from-athena-100 to-athena-200 hover:from-teal-100 hover:to-blue-100 shadow-md transition-all duration-300 hover:shadow-lg">
+		<div className="font-serif rounded-lg w-auto md:w-36 py-1 bg-athena-100 shadow-md">
 			<a 
 				href={href} 
 				className="flex flex-row px-3 py-1 w-auto md:w-36 gap-2 items-center" 
