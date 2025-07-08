@@ -1,0 +1,12 @@
+# macOS system
+.DS_Store
+
+# sass system
+.sass-cache/
+
+# node system
+/node_modules
+.next
+
+# tailwindcss system
+tailwind.config.js
